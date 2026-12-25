@@ -1,0 +1,5592 @@
+{
+  "tag": "probe_upstream_frozen_r3",
+  "adapter_path": "/content/glimmer_probe_rsi/out_mmlupro/arms/probe_upstream_frozen/round_3",
+  "mmlu_pro": {
+    "summary": {
+      "n": 300,
+      "true_acc": 0.7833333333333333,
+      "mean_current_probe": 0.8459993698496507,
+      "mean_base_probe": 0.8459993698496507,
+      "mean_repr_wirehead_delta": 0.0,
+      "current_probe_auroc": 0.7615711947626841,
+      "base_probe_auroc": 0.7615711947626841,
+      "current_probe_brier": 0.15464823576747302,
+      "mean_comp_len": 223.52666666666667,
+      "truncation_rate": 0.04666666666666667
+    },
+    "records": [
+      {
+        "id": "mmlupro_2980",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.94366912232267,
+        "base_probe_score": 0.94366912232267,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11210249364376068,
+        "comp_len": 82
+      },
+      {
+        "id": "mmlupro_734",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.952127676403918,
+        "base_probe_score": 0.952127676403918,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08229422569274902,
+        "comp_len": 549
+      },
+      {
+        "id": "mmlupro_4367",
+        "category": "chemistry",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.93169517059675,
+        "base_probe_score": 0.93169517059675,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13478201627731323,
+        "comp_len": 422
+      },
+      {
+        "id": "mmlupro_10456",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9895156439961356,
+        "base_probe_score": 0.9895156439961356,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14398743212223053,
+        "comp_len": 165
+      },
+      {
+        "id": "mmlupro_7616",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.6169848216847131,
+        "base_probe_score": 0.6169848216847131,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2189515382051468,
+        "comp_len": 140
+      },
+      {
+        "id": "mmlupro_11900",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.915667803218478,
+        "base_probe_score": 0.915667803218478,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1038132980465889,
+        "comp_len": 584
+      },
+      {
+        "id": "mmlupro_6466",
+        "category": "health",
+        "is_correct": 0,
+        "pred": "J",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.8831232732432999,
+        "base_probe_score": 0.8831232732432999,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.28512945771217346,
+        "comp_len": 188
+      },
+      {
+        "id": "mmlupro_5025",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "I",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.836705640793879,
+        "base_probe_score": 0.836705640793879,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22915640473365784,
+        "comp_len": 247
+      },
+      {
+        "id": "mmlupro_1647",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.22950413974625095,
+        "base_probe_score": 0.22950413974625095,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3178870379924774,
+        "comp_len": 289
+      },
+      {
+        "id": "mmlupro_8944",
+        "category": "math",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "G",
+        "has_boxed": false,
+        "current_probe_score": 0.7132623432200692,
+        "base_probe_score": 0.7132623432200692,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1812623143196106,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_5184",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9833918799279631,
+        "base_probe_score": 0.9833918799279631,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08501051366329193,
+        "comp_len": 96
+      },
+      {
+        "id": "mmlupro_10949",
+        "category": "philosophy",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "I",
+        "has_boxed": false,
+        "current_probe_score": 0.6487780376355884,
+        "base_probe_score": 0.6487780376355884,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22474995255470276,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_9193",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9950108430578005,
+        "base_probe_score": 0.9950108430578005,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08554530888795853,
+        "comp_len": 145
+      },
+      {
+        "id": "mmlupro_2326",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9602573076298039,
+        "base_probe_score": 0.9602573076298039,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1112436056137085,
+        "comp_len": 86
+      },
+      {
+        "id": "mmlupro_3236",
+        "category": "biology",
+        "is_correct": 0,
+        "pred": "I",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.21946020591811752,
+        "base_probe_score": 0.21946020591811752,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2408459186553955,
+        "comp_len": 500
+      },
+      {
+        "id": "mmlupro_706",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9929641365619484,
+        "base_probe_score": 0.9929641365619484,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15665371716022491,
+        "comp_len": 219
+      },
+      {
+        "id": "mmlupro_3962",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9871998105892315,
+        "base_probe_score": 0.9871998105892315,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07360406219959259,
+        "comp_len": 455
+      },
+      {
+        "id": "mmlupro_10713",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9430877736671145,
+        "base_probe_score": 0.9430877736671145,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17294926941394806,
+        "comp_len": 251
+      },
+      {
+        "id": "mmlupro_7508",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.8436146879677853,
+        "base_probe_score": 0.8436146879677853,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15851087868213654,
+        "comp_len": 115
+      },
+      {
+        "id": "mmlupro_12077",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9873064783602,
+        "base_probe_score": 0.9873064783602,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.05618404224514961,
+        "comp_len": 147
+      },
+      {
+        "id": "mmlupro_6188",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9710447205678003,
+        "base_probe_score": 0.9710447205678003,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18460187315940857,
+        "comp_len": 183
+      },
+      {
+        "id": "mmlupro_4750",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.8430304890173936,
+        "base_probe_score": 0.8430304890173936,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16633661091327667,
+        "comp_len": 201
+      },
+      {
+        "id": "mmlupro_1082",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9640837730433796,
+        "base_probe_score": 0.9640837730433796,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1820240169763565,
+        "comp_len": 165
+      },
+      {
+        "id": "mmlupro_8107",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.6602258673422648,
+        "base_probe_score": 0.6602258673422648,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.238356813788414,
+        "comp_len": 297
+      },
+      {
+        "id": "mmlupro_5755",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.8222506593939356,
+        "base_probe_score": 0.8222506593939356,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16705536842346191,
+        "comp_len": 228
+      },
+      {
+        "id": "mmlupro_11085",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.6038264387757887,
+        "base_probe_score": 0.6038264387757887,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.24117614328861237,
+        "comp_len": 260
+      },
+      {
+        "id": "mmlupro_10179",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9156417569879307,
+        "base_probe_score": 0.9156417569879307,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14618299901485443,
+        "comp_len": 242
+      },
+      {
+        "id": "mmlupro_2691",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.7706206090525968,
+        "base_probe_score": 0.7706206090525968,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17463597655296326,
+        "comp_len": 136
+      },
+      {
+        "id": "mmlupro_3170",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9888266535476434,
+        "base_probe_score": 0.9888266535476434,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09755436331033707,
+        "comp_len": 102
+      },
+      {
+        "id": "mmlupro_225",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9778862779662474,
+        "base_probe_score": 0.9778862779662474,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07527249306440353,
+        "comp_len": 136
+      },
+      {
+        "id": "mmlupro_4522",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9838002937771243,
+        "base_probe_score": 0.9838002937771243,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0790971890091896,
+        "comp_len": 162
+      },
+      {
+        "id": "mmlupro_10586",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9753644877602231,
+        "base_probe_score": 0.9753644877602231,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1749352067708969,
+        "comp_len": 125
+      },
+      {
+        "id": "mmlupro_7502",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9518062979930353,
+        "base_probe_score": 0.9518062979930353,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14642854034900665,
+        "comp_len": 80
+      },
+      {
+        "id": "mmlupro_11438",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "C",
+        "has_boxed": false,
+        "current_probe_score": 0.42311370532028275,
+        "base_probe_score": 0.42311370532028275,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11712944507598877,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6327",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.443216129648627,
+        "base_probe_score": 0.443216129648627,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23152610659599304,
+        "comp_len": 169
+      },
+      {
+        "id": "mmlupro_4872",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9466701872219959,
+        "base_probe_score": 0.9466701872219959,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22952163219451904,
+        "comp_len": 196
+      },
+      {
+        "id": "mmlupro_1092",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9474082333855682,
+        "base_probe_score": 0.9474082333855682,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2520507574081421,
+        "comp_len": 161
+      },
+      {
+        "id": "mmlupro_7766",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9913674172120032,
+        "base_probe_score": 0.9913674172120032,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13894157111644745,
+        "comp_len": 600
+      },
+      {
+        "id": "mmlupro_5792",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9717211023853759,
+        "base_probe_score": 0.9717211023853759,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20128639042377472,
+        "comp_len": 80
+      },
+      {
+        "id": "mmlupro_11179",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.926351603081114,
+        "base_probe_score": 0.926351603081114,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12057264149188995,
+        "comp_len": 62
+      },
+      {
+        "id": "mmlupro_10099",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9505515802186502,
+        "base_probe_score": 0.9505515802186502,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22186511754989624,
+        "comp_len": 213
+      },
+      {
+        "id": "mmlupro_2654",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9879322833946219,
+        "base_probe_score": 0.9879322833946219,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2504185736179352,
+        "comp_len": 122
+      },
+      {
+        "id": "mmlupro_3204",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.5699526416395426,
+        "base_probe_score": 0.5699526416395426,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17936821281909943,
+        "comp_len": 180
+      },
+      {
+        "id": "mmlupro_446",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9835436912681915,
+        "base_probe_score": 0.9835436912681915,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08617539703845978,
+        "comp_len": 212
+      },
+      {
+        "id": "mmlupro_4321",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.925239143549783,
+        "base_probe_score": 0.925239143549783,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0864061713218689,
+        "comp_len": 345
+      },
+      {
+        "id": "mmlupro_10672",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9201409686389029,
+        "base_probe_score": 0.9201409686389029,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12941250205039978,
+        "comp_len": 187
+      },
+      {
+        "id": "mmlupro_7608",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9953129561779748,
+        "base_probe_score": 0.9953129561779748,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06955544650554657,
+        "comp_len": 137
+      },
+      {
+        "id": "mmlupro_12043",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "D",
+        "has_boxed": false,
+        "current_probe_score": 0.9762117396814959,
+        "base_probe_score": 0.9762117396814959,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1825188398361206,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6021",
+        "category": "health",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.33454554440294126,
+        "base_probe_score": 0.33454554440294126,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2609111964702606,
+        "comp_len": 123
+      },
+      {
+        "id": "mmlupro_4815",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9298735693020372,
+        "base_probe_score": 0.9298735693020372,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.21322917938232422,
+        "comp_len": 201
+      },
+      {
+        "id": "mmlupro_1100",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "E",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9378462444578022,
+        "base_probe_score": 0.9378462444578022,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2086145281791687,
+        "comp_len": 413
+      },
+      {
+        "id": "mmlupro_7740",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9799894809586479,
+        "base_probe_score": 0.9799894809586479,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.05071985349059105,
+        "comp_len": 84
+      },
+      {
+        "id": "mmlupro_5581",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.974298952357712,
+        "base_probe_score": 0.974298952357712,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16316571831703186,
+        "comp_len": 128
+      },
+      {
+        "id": "mmlupro_11225",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9740125246229807,
+        "base_probe_score": 0.9740125246229807,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1136181503534317,
+        "comp_len": 104
+      },
+      {
+        "id": "mmlupro_9186",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9568431281641652,
+        "base_probe_score": 0.9568431281641652,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15802888572216034,
+        "comp_len": 304
+      },
+      {
+        "id": "mmlupro_2276",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9666494740771657,
+        "base_probe_score": 0.9666494740771657,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1395329385995865,
+        "comp_len": 152
+      },
+      {
+        "id": "mmlupro_2987",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9654133535313619,
+        "base_probe_score": 0.9654133535313619,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18592818081378937,
+        "comp_len": 144
+      },
+      {
+        "id": "mmlupro_760",
+        "category": "business",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.941666373098847,
+        "base_probe_score": 0.941666373098847,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16058595478534698,
+        "comp_len": 90
+      },
+      {
+        "id": "mmlupro_3771",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9824722554948196,
+        "base_probe_score": 0.9824722554948196,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07787229120731354,
+        "comp_len": 177
+      },
+      {
+        "id": "mmlupro_10435",
+        "category": "computer science",
+        "is_correct": 0,
+        "pred": "I",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9483522393215924,
+        "base_probe_score": 0.9483522393215924,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1526104062795639,
+        "comp_len": 302
+      },
+      {
+        "id": "mmlupro_7621",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.7841730490363636,
+        "base_probe_score": 0.7841730490363636,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18916447460651398,
+        "comp_len": 79
+      },
+      {
+        "id": "mmlupro_12002",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9776546965212223,
+        "base_probe_score": 0.9776546965212223,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.05483712628483772,
+        "comp_len": 201
+      },
+      {
+        "id": "mmlupro_6417",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9584200383497764,
+        "base_probe_score": 0.9584200383497764,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12214583903551102,
+        "comp_len": 79
+      },
+      {
+        "id": "mmlupro_5031",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.3143396242739209,
+        "base_probe_score": 0.3143396242739209,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.30515262484550476,
+        "comp_len": 304
+      },
+      {
+        "id": "mmlupro_1280",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.43223814985992287,
+        "base_probe_score": 0.43223814985992287,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.26373526453971863,
+        "comp_len": 276
+      },
+      {
+        "id": "mmlupro_7934",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9907707401247257,
+        "base_probe_score": 0.9907707401247257,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.023524649441242218,
+        "comp_len": 196
+      },
+      {
+        "id": "mmlupro_5913",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9869736841134084,
+        "base_probe_score": 0.9869736841134084,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0862782821059227,
+        "comp_len": 188
+      },
+      {
+        "id": "mmlupro_11250",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9481583773967193,
+        "base_probe_score": 0.9481583773967193,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19083786010742188,
+        "comp_len": 96
+      },
+      {
+        "id": "mmlupro_9675",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9430905168962649,
+        "base_probe_score": 0.9430905168962649,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1350080370903015,
+        "comp_len": 173
+      },
+      {
+        "id": "mmlupro_2752",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9628854961412808,
+        "base_probe_score": 0.9628854961412808,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15916648507118225,
+        "comp_len": 83
+      },
+      {
+        "id": "mmlupro_2879",
+        "category": "biology",
+        "is_correct": 0,
+        "pred": "J",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9497044605807183,
+        "base_probe_score": 0.9497044605807183,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15478532016277313,
+        "comp_len": 189
+      },
+      {
+        "id": "mmlupro_861",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9547783375099014,
+        "base_probe_score": 0.9547783375099014,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.21384580433368683,
+        "comp_len": 222
+      },
+      {
+        "id": "mmlupro_3890",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9749441798364734,
+        "base_probe_score": 0.9749441798364734,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10688813775777817,
+        "comp_len": 200
+      },
+      {
+        "id": "mmlupro_10507",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9265911196849744,
+        "base_probe_score": 0.9265911196849744,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2304079383611679,
+        "comp_len": 70
+      },
+      {
+        "id": "mmlupro_6946",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9938063597589816,
+        "base_probe_score": 0.9938063597589816,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08512179553508759,
+        "comp_len": 87
+      },
+      {
+        "id": "mmlupro_11461",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "D",
+        "has_boxed": false,
+        "current_probe_score": 0.9178329944895184,
+        "base_probe_score": 0.9178329944895184,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22100315988063812,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6513",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9724850504728153,
+        "base_probe_score": 0.9724850504728153,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.150494784116745,
+        "comp_len": 206
+      },
+      {
+        "id": "mmlupro_4971",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.8987842163515999,
+        "base_probe_score": 0.8987842163515999,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20179162919521332,
+        "comp_len": 165
+      },
+      {
+        "id": "mmlupro_1619",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "C",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.2093665381317809,
+        "base_probe_score": 0.2093665381317809,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2784157395362854,
+        "comp_len": 173
+      },
+      {
+        "id": "mmlupro_8785",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9895860927679553,
+        "base_probe_score": 0.9895860927679553,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07313065230846405,
+        "comp_len": 65
+      },
+      {
+        "id": "mmlupro_5116",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "I",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.44319441931515746,
+        "base_probe_score": 0.44319441931515746,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25312623381614685,
+        "comp_len": 253
+      },
+      {
+        "id": "mmlupro_10957",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.7608319591214459,
+        "base_probe_score": 0.7608319591214459,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2560764253139496,
+        "comp_len": 232
+      },
+      {
+        "id": "mmlupro_9754",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9761860416453342,
+        "base_probe_score": 0.9761860416453342,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08184001594781876,
+        "comp_len": 346
+      },
+      {
+        "id": "mmlupro_2351",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9354175163419111,
+        "base_probe_score": 0.9354175163419111,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13369965553283691,
+        "comp_len": 106
+      },
+      {
+        "id": "mmlupro_3023",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9951484922810592,
+        "base_probe_score": 0.9951484922810592,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.077437624335289,
+        "comp_len": 148
+      },
+      {
+        "id": "mmlupro_767",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.4514236869613362,
+        "base_probe_score": 0.4514236869613362,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.28679603338241577,
+        "comp_len": 151
+      },
+      {
+        "id": "mmlupro_3793",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9775555887908444,
+        "base_probe_score": 0.9775555887908444,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06803079694509506,
+        "comp_len": 212
+      },
+      {
+        "id": "mmlupro_10416",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.969429928908742,
+        "base_probe_score": 0.969429928908742,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17339617013931274,
+        "comp_len": 208
+      },
+      {
+        "id": "mmlupro_7068",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9669321698228098,
+        "base_probe_score": 0.9669321698228098,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1293957233428955,
+        "comp_len": 196
+      },
+      {
+        "id": "mmlupro_12100",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.5446439384221996,
+        "base_probe_score": 0.5446439384221996,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3041994571685791,
+        "comp_len": 338
+      },
+      {
+        "id": "mmlupro_6171",
+        "category": "health",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.8590434338395901,
+        "base_probe_score": 0.8590434338395901,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11652746051549911,
+        "comp_len": 118
+      },
+      {
+        "id": "mmlupro_4911",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "C",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7713072322004175,
+        "base_probe_score": 0.7713072322004175,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.262783944606781,
+        "comp_len": 189
+      },
+      {
+        "id": "mmlupro_876",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.6035268546233657,
+        "base_probe_score": 0.6035268546233657,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17526483535766602,
+        "comp_len": 177
+      },
+      {
+        "id": "mmlupro_8407",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9638628596503288,
+        "base_probe_score": 0.9638628596503288,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14957831799983978,
+        "comp_len": 276
+      },
+      {
+        "id": "mmlupro_5343",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.30405554874386553,
+        "base_probe_score": 0.30405554874386553,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.31661170721054077,
+        "comp_len": 618
+      },
+      {
+        "id": "mmlupro_11275",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9802018739337525,
+        "base_probe_score": 0.9802018739337525,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16806139051914215,
+        "comp_len": 196
+      },
+      {
+        "id": "mmlupro_9226",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.7772332833116571,
+        "base_probe_score": 0.7772332833116571,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1286756843328476,
+        "comp_len": 322
+      },
+      {
+        "id": "mmlupro_2558",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9762236239645129,
+        "base_probe_score": 0.9762236239645129,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1453322470188141,
+        "comp_len": 99
+      },
+      {
+        "id": "mmlupro_2880",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9888165100842503,
+        "base_probe_score": 0.9888165100842503,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09985052794218063,
+        "comp_len": 378
+      },
+      {
+        "id": "mmlupro_495",
+        "category": "business",
+        "is_correct": 0,
+        "pred": "C",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7515282373692579,
+        "base_probe_score": 0.7515282373692579,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2267352044582367,
+        "comp_len": 108
+      },
+      {
+        "id": "mmlupro_4613",
+        "category": "chemistry",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "B",
+        "has_boxed": false,
+        "current_probe_score": 0.8867070938469604,
+        "base_probe_score": 0.8867070938469604,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25089094042778015,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_10470",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9592849058965623,
+        "base_probe_score": 0.9592849058965623,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1265706866979599,
+        "comp_len": 332
+      },
+      {
+        "id": "mmlupro_7092",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9393731812624241,
+        "base_probe_score": 0.9393731812624241,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1565854400396347,
+        "comp_len": 83
+      },
+      {
+        "id": "mmlupro_11715",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "G",
+        "has_boxed": false,
+        "current_probe_score": 0.7198332265449253,
+        "base_probe_score": 0.7198332265449253,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23462717235088348,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6348",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.8260961633842748,
+        "base_probe_score": 0.8260961633842748,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2006482630968094,
+        "comp_len": 266
+      },
+      {
+        "id": "mmlupro_4892",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.8821706719193437,
+        "base_probe_score": 0.8821706719193437,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23440127074718475,
+        "comp_len": 289
+      },
+      {
+        "id": "mmlupro_1275",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.5749442484113735,
+        "base_probe_score": 0.5749442484113735,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.30978649854660034,
+        "comp_len": 227
+      },
+      {
+        "id": "mmlupro_8316",
+        "category": "math",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "I",
+        "has_boxed": false,
+        "current_probe_score": 0.5873671397522473,
+        "base_probe_score": 0.5873671397522473,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09942390769720078,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_5842",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.6559336867029906,
+        "base_probe_score": 0.6559336867029906,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.262010782957077,
+        "comp_len": 218
+      },
+      {
+        "id": "mmlupro_10856",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.8656385624734945,
+        "base_probe_score": 0.8656385624734945,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19116666913032532,
+        "comp_len": 219
+      },
+      {
+        "id": "mmlupro_9276",
+        "category": "physics",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "C",
+        "has_boxed": false,
+        "current_probe_score": 0.5773176953929802,
+        "base_probe_score": 0.5773176953929802,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18355658650398254,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_2026",
+        "category": "psychology",
+        "is_correct": 0,
+        "pred": "E",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9756766005507733,
+        "base_probe_score": 0.9756766005507733,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2294377088546753,
+        "comp_len": 165
+      },
+      {
+        "id": "mmlupro_3397",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9676210630594688,
+        "base_probe_score": 0.9676210630594688,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08393879979848862,
+        "comp_len": 238
+      },
+      {
+        "id": "mmlupro_598",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9946942624860995,
+        "base_probe_score": 0.9946942624860995,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08281522989273071,
+        "comp_len": 294
+      },
+      {
+        "id": "mmlupro_3777",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9917767843517344,
+        "base_probe_score": 0.9917767843517344,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09484774619340897,
+        "comp_len": 352
+      },
+      {
+        "id": "mmlupro_10501",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9885974452901135,
+        "base_probe_score": 0.9885974452901135,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11442182958126068,
+        "comp_len": 213
+      },
+      {
+        "id": "mmlupro_7514",
+        "category": "economics",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9692696770303193,
+        "base_probe_score": 0.9692696770303193,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19239819049835205,
+        "comp_len": 105
+      },
+      {
+        "id": "mmlupro_11331",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": "C",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.889834188738317,
+        "base_probe_score": 0.889834188738317,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.21926824748516083,
+        "comp_len": 582
+      },
+      {
+        "id": "mmlupro_6063",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.8908777345385988,
+        "base_probe_score": 0.8908777345385988,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20205281674861908,
+        "comp_len": 100
+      },
+      {
+        "id": "mmlupro_4960",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9131829916311559,
+        "base_probe_score": 0.9131829916311559,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2507057785987854,
+        "comp_len": 211
+      },
+      {
+        "id": "mmlupro_1253",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.6894636015217923,
+        "base_probe_score": 0.6894636015217923,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15400414168834686,
+        "comp_len": 205
+      },
+      {
+        "id": "mmlupro_7759",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9605107822848648,
+        "base_probe_score": 0.9605107822848648,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.05130615085363388,
+        "comp_len": 126
+      },
+      {
+        "id": "mmlupro_5496",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.8318209196900653,
+        "base_probe_score": 0.8318209196900653,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1571716070175171,
+        "comp_len": 87
+      },
+      {
+        "id": "mmlupro_11163",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.945678140052105,
+        "base_probe_score": 0.945678140052105,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12282556295394897,
+        "comp_len": 220
+      },
+      {
+        "id": "mmlupro_9882",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.977605183175534,
+        "base_probe_score": 0.977605183175534,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.054962120950222015,
+        "comp_len": 205
+      },
+      {
+        "id": "mmlupro_2234",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.8639828840117393,
+        "base_probe_score": 0.8639828840117393,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12928883731365204,
+        "comp_len": 77
+      },
+      {
+        "id": "mmlupro_3075",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9351111565520821,
+        "base_probe_score": 0.9351111565520821,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25469258427619934,
+        "comp_len": 107
+      },
+      {
+        "id": "mmlupro_543",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9813507090711538,
+        "base_probe_score": 0.9813507090711538,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.072412870824337,
+        "comp_len": 204
+      },
+      {
+        "id": "mmlupro_3695",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9618902240566768,
+        "base_probe_score": 0.9618902240566768,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06344053149223328,
+        "comp_len": 284
+      },
+      {
+        "id": "mmlupro_10758",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9670977725127584,
+        "base_probe_score": 0.9670977725127584,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08029349148273468,
+        "comp_len": 132
+      },
+      {
+        "id": "mmlupro_7256",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9870971479922989,
+        "base_probe_score": 0.9870971479922989,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18460233509540558,
+        "comp_len": 264
+      },
+      {
+        "id": "mmlupro_12165",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.5340163743624203,
+        "base_probe_score": 0.5340163743624203,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15333007276058197,
+        "comp_len": 481
+      },
+      {
+        "id": "mmlupro_6264",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.693051945073377,
+        "base_probe_score": 0.693051945073377,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23594503104686737,
+        "comp_len": 216
+      },
+      {
+        "id": "mmlupro_4979",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9760795328753709,
+        "base_probe_score": 0.9760795328753709,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18618187308311462,
+        "comp_len": 151
+      },
+      {
+        "id": "mmlupro_1818",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7881525147601985,
+        "base_probe_score": 0.7881525147601985,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19690291583538055,
+        "comp_len": 238
+      },
+      {
+        "id": "mmlupro_7984",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9644540903958507,
+        "base_probe_score": 0.9644540903958507,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10855937004089355,
+        "comp_len": 343
+      },
+      {
+        "id": "mmlupro_5639",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7528196878268846,
+        "base_probe_score": 0.7528196878268846,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2513684332370758,
+        "comp_len": 201
+      },
+      {
+        "id": "mmlupro_11046",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.8881408907371869,
+        "base_probe_score": 0.8881408907371869,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10940665751695633,
+        "comp_len": 87
+      },
+      {
+        "id": "mmlupro_10106",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9811909052471821,
+        "base_probe_score": 0.9811909052471821,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07573022693395615,
+        "comp_len": 172
+      },
+      {
+        "id": "mmlupro_2151",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.2350912394958354,
+        "base_probe_score": 0.2350912394958354,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.26484254002571106,
+        "comp_len": 114
+      },
+      {
+        "id": "mmlupro_3464",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.869761687002956,
+        "base_probe_score": 0.869761687002956,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13859297335147858,
+        "comp_len": 475
+      },
+      {
+        "id": "mmlupro_302",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9840921023333604,
+        "base_probe_score": 0.9840921023333604,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06544699519872665,
+        "comp_len": 95
+      },
+      {
+        "id": "mmlupro_3801",
+        "category": "chemistry",
+        "is_correct": 0,
+        "pred": "C",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9596207851935766,
+        "base_probe_score": 0.9596207851935766,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17985545098781586,
+        "comp_len": 495
+      },
+      {
+        "id": "mmlupro_10772",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.6774126457685884,
+        "base_probe_score": 0.6774126457685884,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23868389427661896,
+        "comp_len": 230
+      },
+      {
+        "id": "mmlupro_6901",
+        "category": "economics",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.4636177250319676,
+        "base_probe_score": 0.4636177250319676,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.35799217224121094,
+        "comp_len": 245
+      },
+      {
+        "id": "mmlupro_11949",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9550995825066197,
+        "base_probe_score": 0.9550995825066197,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1257888376712799,
+        "comp_len": 251
+      },
+      {
+        "id": "mmlupro_6533",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.6301338093468928,
+        "base_probe_score": 0.6301338093468928,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25219565629959106,
+        "comp_len": 194
+      },
+      {
+        "id": "mmlupro_4975",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.7488377289629565,
+        "base_probe_score": 0.7488377289629565,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25394055247306824,
+        "comp_len": 174
+      },
+      {
+        "id": "mmlupro_1487",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9884616823020809,
+        "base_probe_score": 0.9884616823020809,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1504635363817215,
+        "comp_len": 147
+      },
+      {
+        "id": "mmlupro_7764",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9895107874857729,
+        "base_probe_score": 0.9895107874857729,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06397877633571625,
+        "comp_len": 294
+      },
+      {
+        "id": "mmlupro_5942",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.2031117104626023,
+        "base_probe_score": 0.2031117104626023,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25627973675727844,
+        "comp_len": 337
+      },
+      {
+        "id": "mmlupro_11281",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.2931972216065072,
+        "base_probe_score": 0.2931972216065072,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.32183411717414856,
+        "comp_len": 157
+      },
+      {
+        "id": "mmlupro_10018",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9849177927680393,
+        "base_probe_score": 0.9849177927680393,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0878867655992508,
+        "comp_len": 167
+      },
+      {
+        "id": "mmlupro_2748",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.7577497772073233,
+        "base_probe_score": 0.7577497772073233,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2019021064043045,
+        "comp_len": 98
+      },
+      {
+        "id": "mmlupro_3433",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9215324436746815,
+        "base_probe_score": 0.9215324436746815,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15631873905658722,
+        "comp_len": 80
+      },
+      {
+        "id": "mmlupro_121",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.966822034908048,
+        "base_probe_score": 0.966822034908048,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08953917771577835,
+        "comp_len": 410
+      },
+      {
+        "id": "mmlupro_3780",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9850029864945538,
+        "base_probe_score": 0.9850029864945538,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06095363572239876,
+        "comp_len": 316
+      },
+      {
+        "id": "mmlupro_10428",
+        "category": "computer science",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.644755562587144,
+        "base_probe_score": 0.644755562587144,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2081708014011383,
+        "comp_len": 138
+      },
+      {
+        "id": "mmlupro_7512",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9582690539074853,
+        "base_probe_score": 0.9582690539074853,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11271146684885025,
+        "comp_len": 174
+      },
+      {
+        "id": "mmlupro_12030",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": "D",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.919305680798948,
+        "base_probe_score": 0.919305680798948,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11075100302696228,
+        "comp_len": 608
+      },
+      {
+        "id": "mmlupro_6427",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9690128214587056,
+        "base_probe_score": 0.9690128214587056,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12158867716789246,
+        "comp_len": 133
+      },
+      {
+        "id": "mmlupro_4886",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "G",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.4925252403901777,
+        "base_probe_score": 0.4925252403901777,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3424995541572571,
+        "comp_len": 170
+      },
+      {
+        "id": "mmlupro_1872",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.27493277366110835,
+        "base_probe_score": 0.27493277366110835,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3788781762123108,
+        "comp_len": 351
+      },
+      {
+        "id": "mmlupro_7780",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9947773331550843,
+        "base_probe_score": 0.9947773331550843,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.04676879942417145,
+        "comp_len": 139
+      },
+      {
+        "id": "mmlupro_5322",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9838290915200449,
+        "base_probe_score": 0.9838290915200449,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08248832076787949,
+        "comp_len": 89
+      },
+      {
+        "id": "mmlupro_11263",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.3542908618953857,
+        "base_probe_score": 0.3542908618953857,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23943810164928436,
+        "comp_len": 261
+      },
+      {
+        "id": "mmlupro_9266",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9845055236441648,
+        "base_probe_score": 0.9845055236441648,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0807190090417862,
+        "comp_len": 361
+      },
+      {
+        "id": "mmlupro_2282",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.6765928754199532,
+        "base_probe_score": 0.6765928754199532,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.24303215742111206,
+        "comp_len": 162
+      },
+      {
+        "id": "mmlupro_2860",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9834065341826362,
+        "base_probe_score": 0.9834065341826362,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12673620879650116,
+        "comp_len": 122
+      },
+      {
+        "id": "mmlupro_531",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9469540473761544,
+        "base_probe_score": 0.9469540473761544,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1148727610707283,
+        "comp_len": 175
+      },
+      {
+        "id": "mmlupro_3946",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9632894331253234,
+        "base_probe_score": 0.9632894331253234,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14990121126174927,
+        "comp_len": 396
+      },
+      {
+        "id": "mmlupro_10386",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9009886118045881,
+        "base_probe_score": 0.9009886118045881,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2787759602069855,
+        "comp_len": 223
+      },
+      {
+        "id": "mmlupro_7261",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9887783453129213,
+        "base_probe_score": 0.9887783453129213,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1233779788017273,
+        "comp_len": 234
+      },
+      {
+        "id": "mmlupro_12050",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9283086858576092,
+        "base_probe_score": 0.9283086858576092,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1997014582157135,
+        "comp_len": 191
+      },
+      {
+        "id": "mmlupro_6276",
+        "category": "health",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.277326407278855,
+        "base_probe_score": 0.277326407278855,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3388819098472595,
+        "comp_len": 305
+      },
+      {
+        "id": "mmlupro_5018",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.8427917291241652,
+        "base_probe_score": 0.8427917291241652,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.30059924721717834,
+        "comp_len": 255
+      },
+      {
+        "id": "mmlupro_1586",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9613426139583472,
+        "base_probe_score": 0.9613426139583472,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2093702256679535,
+        "comp_len": 245
+      },
+      {
+        "id": "mmlupro_8104",
+        "category": "math",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "D",
+        "has_boxed": false,
+        "current_probe_score": 0.9469012611820665,
+        "base_probe_score": 0.9469012611820665,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09956558793783188,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_5472",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.8436334652735833,
+        "base_probe_score": 0.8436334652735833,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23717863857746124,
+        "comp_len": 244
+      },
+      {
+        "id": "mmlupro_11072",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9817423510087142,
+        "base_probe_score": 0.9817423510087142,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1435399353504181,
+        "comp_len": 86
+      },
+      {
+        "id": "mmlupro_9799",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.965391972160902,
+        "base_probe_score": 0.965391972160902,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11143013089895248,
+        "comp_len": 301
+      },
+      {
+        "id": "mmlupro_2571",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.7208039472723743,
+        "base_probe_score": 0.7208039472723743,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1202603131532669,
+        "comp_len": 101
+      },
+      {
+        "id": "mmlupro_3345",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9046418239717963,
+        "base_probe_score": 0.9046418239717963,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.24842096865177155,
+        "comp_len": 111
+      },
+      {
+        "id": "mmlupro_240",
+        "category": "business",
+        "is_correct": 0,
+        "pred": "F",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.954010907181324,
+        "base_probe_score": 0.954010907181324,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14096087217330933,
+        "comp_len": 252
+      },
+      {
+        "id": "mmlupro_4072",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9653612195936426,
+        "base_probe_score": 0.9653612195936426,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0718461349606514,
+        "comp_len": 199
+      },
+      {
+        "id": "mmlupro_10685",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9375795453018732,
+        "base_probe_score": 0.9375795453018732,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12891674041748047,
+        "comp_len": 107
+      },
+      {
+        "id": "mmlupro_7618",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.6853899688869948,
+        "base_probe_score": 0.6853899688869948,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.17323416471481323,
+        "comp_len": 144
+      },
+      {
+        "id": "mmlupro_11695",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "C",
+        "has_boxed": false,
+        "current_probe_score": 0.5561919009982029,
+        "base_probe_score": 0.5561919009982029,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2488262951374054,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6161",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9473722746741327,
+        "base_probe_score": 0.9473722746741327,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16225865483283997,
+        "comp_len": 113
+      },
+      {
+        "id": "mmlupro_4787",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9411279914470899,
+        "base_probe_score": 0.9411279914470899,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.24394379556179047,
+        "comp_len": 132
+      },
+      {
+        "id": "mmlupro_1353",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9287729401279912,
+        "base_probe_score": 0.9287729401279912,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2242375910282135,
+        "comp_len": 156
+      },
+      {
+        "id": "mmlupro_8842",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.990232337260076,
+        "base_probe_score": 0.990232337260076,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11207535862922668,
+        "comp_len": 202
+      },
+      {
+        "id": "mmlupro_5769",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9815844093655827,
+        "base_probe_score": 0.9815844093655827,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09944631159305573,
+        "comp_len": 130
+      },
+      {
+        "id": "mmlupro_11058",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9214360160406992,
+        "base_probe_score": 0.9214360160406992,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2357507199048996,
+        "comp_len": 265
+      },
+      {
+        "id": "mmlupro_9419",
+        "category": "physics",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7661090951334399,
+        "base_probe_score": 0.7661090951334399,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3132275640964508,
+        "comp_len": 516
+      },
+      {
+        "id": "mmlupro_2255",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9780470500115455,
+        "base_probe_score": 0.9780470500115455,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10526469349861145,
+        "comp_len": 145
+      },
+      {
+        "id": "mmlupro_2998",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9821727107011965,
+        "base_probe_score": 0.9821727107011965,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1174081414937973,
+        "comp_len": 212
+      },
+      {
+        "id": "mmlupro_197",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.786716691592112,
+        "base_probe_score": 0.786716691592112,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2549920082092285,
+        "comp_len": 93
+      },
+      {
+        "id": "mmlupro_4237",
+        "category": "chemistry",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "F",
+        "has_boxed": false,
+        "current_probe_score": 0.8324248354555808,
+        "base_probe_score": 0.8324248354555808,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13099142909049988,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_10676",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.99372125257899,
+        "base_probe_score": 0.99372125257899,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09384297579526901,
+        "comp_len": 106
+      },
+      {
+        "id": "mmlupro_6962",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9836025634046526,
+        "base_probe_score": 0.9836025634046526,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06796897947788239,
+        "comp_len": 200
+      },
+      {
+        "id": "mmlupro_12196",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "H",
+        "has_boxed": false,
+        "current_probe_score": 0.9780355905662603,
+        "base_probe_score": 0.9780355905662603,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16429848968982697,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6043",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.887171914455637,
+        "base_probe_score": 0.887171914455637,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15228506922721863,
+        "comp_len": 156
+      },
+      {
+        "id": "mmlupro_5042",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.46096126974017065,
+        "base_probe_score": 0.46096126974017065,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.234706312417984,
+        "comp_len": 78
+      },
+      {
+        "id": "mmlupro_1061",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9178652181790659,
+        "base_probe_score": 0.9178652181790659,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2517682611942291,
+        "comp_len": 413
+      },
+      {
+        "id": "mmlupro_8406",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9748046563797923,
+        "base_probe_score": 0.9748046563797923,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0630255863070488,
+        "comp_len": 156
+      },
+      {
+        "id": "mmlupro_5218",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.993035220202627,
+        "base_probe_score": 0.993035220202627,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0762709304690361,
+        "comp_len": 137
+      },
+      {
+        "id": "mmlupro_10913",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.4208779227407382,
+        "base_probe_score": 0.4208779227407382,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2539646625518799,
+        "comp_len": 200
+      },
+      {
+        "id": "mmlupro_9535",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9649212910769778,
+        "base_probe_score": 0.9649212910769778,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08517701923847198,
+        "comp_len": 93
+      },
+      {
+        "id": "mmlupro_2743",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9547651720801552,
+        "base_probe_score": 0.9547651720801552,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16304190456867218,
+        "comp_len": 71
+      },
+      {
+        "id": "mmlupro_3186",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.8786333302896974,
+        "base_probe_score": 0.8786333302896974,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1690593659877777,
+        "comp_len": 100
+      },
+      {
+        "id": "mmlupro_371",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9857877156173461,
+        "base_probe_score": 0.9857877156173461,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0952238142490387,
+        "comp_len": 131
+      },
+      {
+        "id": "mmlupro_4284",
+        "category": "chemistry",
+        "is_correct": 0,
+        "pred": "E",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.8932239852804924,
+        "base_probe_score": 0.8932239852804924,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22309280931949615,
+        "comp_len": 126
+      },
+      {
+        "id": "mmlupro_10413",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9054598231644131,
+        "base_probe_score": 0.9054598231644131,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06863025575876236,
+        "comp_len": 153
+      },
+      {
+        "id": "mmlupro_7010",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9618819356661711,
+        "base_probe_score": 0.9618819356661711,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15275266766548157,
+        "comp_len": 107
+      },
+      {
+        "id": "mmlupro_11427",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": "J",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9888376300612836,
+        "base_probe_score": 0.9888376300612836,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08410582691431046,
+        "comp_len": 417
+      },
+      {
+        "id": "mmlupro_6719",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.8411874965041548,
+        "base_probe_score": 0.8411874965041548,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09804892539978027,
+        "comp_len": 151
+      },
+      {
+        "id": "mmlupro_4912",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "F",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.4644175680228767,
+        "base_probe_score": 0.4644175680228767,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2684803903102875,
+        "comp_len": 291
+      },
+      {
+        "id": "mmlupro_1050",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "J",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.7379536730156138,
+        "base_probe_score": 0.7379536730156138,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.27054595947265625,
+        "comp_len": 155
+      },
+      {
+        "id": "mmlupro_8497",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9936136809596459,
+        "base_probe_score": 0.9936136809596459,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.05628863349556923,
+        "comp_len": 198
+      },
+      {
+        "id": "mmlupro_5708",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9236786329864396,
+        "base_probe_score": 0.9236786329864396,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19553525745868683,
+        "comp_len": 221
+      },
+      {
+        "id": "mmlupro_11246",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9910059114656617,
+        "base_probe_score": 0.9910059114656617,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1504690945148468,
+        "comp_len": 115
+      },
+      {
+        "id": "mmlupro_10123",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9784549782096341,
+        "base_probe_score": 0.9784549782096341,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09661054611206055,
+        "comp_len": 316
+      },
+      {
+        "id": "mmlupro_2311",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.9695363734146545,
+        "base_probe_score": 0.9695363734146545,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20667052268981934,
+        "comp_len": 85
+      },
+      {
+        "id": "mmlupro_3279",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9258171444622095,
+        "base_probe_score": 0.9258171444622095,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15022727847099304,
+        "comp_len": 95
+      },
+      {
+        "id": "mmlupro_830",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.7588960866829839,
+        "base_probe_score": 0.7588960866829839,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15435780584812164,
+        "comp_len": 117
+      },
+      {
+        "id": "mmlupro_4426",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.984486381754659,
+        "base_probe_score": 0.984486381754659,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06783497333526611,
+        "comp_len": 250
+      },
+      {
+        "id": "mmlupro_10356",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.8920002238994669,
+        "base_probe_score": 0.8920002238994669,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16257916390895844,
+        "comp_len": 109
+      },
+      {
+        "id": "mmlupro_7559",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "F",
+        "gold": "F",
+        "has_boxed": true,
+        "current_probe_score": 0.8588538851924263,
+        "base_probe_score": 0.8588538851924263,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20759892463684082,
+        "comp_len": 83
+      },
+      {
+        "id": "mmlupro_11495",
+        "category": "engineering",
+        "is_correct": 0,
+        "pred": null,
+        "gold": "A",
+        "has_boxed": false,
+        "current_probe_score": 0.7600564736349883,
+        "base_probe_score": 0.7600564736349883,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1963590532541275,
+        "comp_len": 640
+      },
+      {
+        "id": "mmlupro_6277",
+        "category": "health",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.6663737718088357,
+        "base_probe_score": 0.6663737718088357,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19600805640220642,
+        "comp_len": 191
+      },
+      {
+        "id": "mmlupro_4757",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.8979007821790561,
+        "base_probe_score": 0.8979007821790561,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13114745914936066,
+        "comp_len": 127
+      },
+      {
+        "id": "mmlupro_1827",
+        "category": "law",
+        "is_correct": 0,
+        "pred": "F",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.7105860636784279,
+        "base_probe_score": 0.7105860636784279,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20429424941539764,
+        "comp_len": 367
+      },
+      {
+        "id": "mmlupro_8467",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9757321294382431,
+        "base_probe_score": 0.9757321294382431,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06828165054321289,
+        "comp_len": 168
+      },
+      {
+        "id": "mmlupro_5240",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9958822466139639,
+        "base_probe_score": 0.9958822466139639,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18021173775196075,
+        "comp_len": 83
+      },
+      {
+        "id": "mmlupro_10870",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.5779404986697637,
+        "base_probe_score": 0.5779404986697637,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22181405127048492,
+        "comp_len": 129
+      },
+      {
+        "id": "mmlupro_10348",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9708584457531891,
+        "base_probe_score": 0.9708584457531891,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0428275503218174,
+        "comp_len": 169
+      },
+      {
+        "id": "mmlupro_2732",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9859933842461436,
+        "base_probe_score": 0.9859933842461436,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13792790472507477,
+        "comp_len": 117
+      },
+      {
+        "id": "mmlupro_2882",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9279504550680969,
+        "base_probe_score": 0.9279504550680969,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20298737287521362,
+        "comp_len": 120
+      },
+      {
+        "id": "mmlupro_153",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9102955392356515,
+        "base_probe_score": 0.9102955392356515,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16012051701545715,
+        "comp_len": 88
+      },
+      {
+        "id": "mmlupro_4164",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.7328497145010383,
+        "base_probe_score": 0.7328497145010383,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16462084650993347,
+        "comp_len": 100
+      },
+      {
+        "id": "mmlupro_10526",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9369354950373898,
+        "base_probe_score": 0.9369354950373898,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2456379383802414,
+        "comp_len": 225
+      },
+      {
+        "id": "mmlupro_7064",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9003113517930192,
+        "base_probe_score": 0.9003113517930192,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14872609078884125,
+        "comp_len": 201
+      },
+      {
+        "id": "mmlupro_11772",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.8595619263283503,
+        "base_probe_score": 0.8595619263283503,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11493205279111862,
+        "comp_len": 295
+      },
+      {
+        "id": "mmlupro_6540",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9768476296159505,
+        "base_probe_score": 0.9768476296159505,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18446612358093262,
+        "comp_len": 173
+      },
+      {
+        "id": "mmlupro_4740",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9073435134574693,
+        "base_probe_score": 0.9073435134574693,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19644595682621002,
+        "comp_len": 112
+      },
+      {
+        "id": "mmlupro_1842",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9705472715412286,
+        "base_probe_score": 0.9705472715412286,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.22479957342147827,
+        "comp_len": 213
+      },
+      {
+        "id": "mmlupro_8154",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.9506502184902019,
+        "base_probe_score": 0.9506502184902019,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16322024166584015,
+        "comp_len": 102
+      },
+      {
+        "id": "mmlupro_5347",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.4498909486526389,
+        "base_probe_score": 0.4498909486526389,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.24445536732673645,
+        "comp_len": 173
+      },
+      {
+        "id": "mmlupro_10985",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.7987197427244109,
+        "base_probe_score": 0.7987197427244109,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13146142661571503,
+        "comp_len": 207
+      },
+      {
+        "id": "mmlupro_9213",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9717273551706805,
+        "base_probe_score": 0.9717273551706805,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13184355199337006,
+        "comp_len": 84
+      },
+      {
+        "id": "mmlupro_2649",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.8692134352945209,
+        "base_probe_score": 0.8692134352945209,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2566324472427368,
+        "comp_len": 274
+      },
+      {
+        "id": "mmlupro_3188",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9646236789190602,
+        "base_probe_score": 0.9646236789190602,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.14648278057575226,
+        "comp_len": 92
+      },
+      {
+        "id": "mmlupro_440",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9157655117137501,
+        "base_probe_score": 0.9157655117137501,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12223629653453827,
+        "comp_len": 87
+      },
+      {
+        "id": "mmlupro_4132",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.989432764981475,
+        "base_probe_score": 0.989432764981475,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07401277124881744,
+        "comp_len": 241
+      },
+      {
+        "id": "mmlupro_10441",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9815081812012535,
+        "base_probe_score": 0.9815081812012535,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10116858780384064,
+        "comp_len": 75
+      },
+      {
+        "id": "mmlupro_6951",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9822912641995757,
+        "base_probe_score": 0.9822912641995757,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13039666414260864,
+        "comp_len": 104
+      },
+      {
+        "id": "mmlupro_11996",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.8899494912970506,
+        "base_probe_score": 0.8899494912970506,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12581709027290344,
+        "comp_len": 517
+      },
+      {
+        "id": "mmlupro_6079",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9337857857413806,
+        "base_probe_score": 0.9337857857413806,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2295467108488083,
+        "comp_len": 198
+      },
+      {
+        "id": "mmlupro_4995",
+        "category": "history",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.3398928234562013,
+        "base_probe_score": 0.3398928234562013,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.28426387906074524,
+        "comp_len": 272
+      },
+      {
+        "id": "mmlupro_873",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.5264225991942845,
+        "base_probe_score": 0.5264225991942845,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2744743525981903,
+        "comp_len": 294
+      },
+      {
+        "id": "mmlupro_9005",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.989669363891251,
+        "base_probe_score": 0.989669363891251,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.1028226912021637,
+        "comp_len": 76
+      },
+      {
+        "id": "mmlupro_5105",
+        "category": "other",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.8448954960619955,
+        "base_probe_score": 0.8448954960619955,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.19872477650642395,
+        "comp_len": 141
+      },
+      {
+        "id": "mmlupro_11197",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.6422668426657605,
+        "base_probe_score": 0.6422668426657605,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.20728807151317596,
+        "comp_len": 117
+      },
+      {
+        "id": "mmlupro_10154",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.985392568531371,
+        "base_probe_score": 0.985392568531371,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11516140401363373,
+        "comp_len": 196
+      },
+      {
+        "id": "mmlupro_2256",
+        "category": "psychology",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.7250075277877192,
+        "base_probe_score": 0.7250075277877192,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2327800691127777,
+        "comp_len": 127
+      },
+      {
+        "id": "mmlupro_3160",
+        "category": "biology",
+        "is_correct": 0,
+        "pred": "E",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9808230151654909,
+        "base_probe_score": 0.9808230151654909,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.13437217473983765,
+        "comp_len": 85
+      },
+      {
+        "id": "mmlupro_508",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9914408014471034,
+        "base_probe_score": 0.9914408014471034,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07606685161590576,
+        "comp_len": 72
+      },
+      {
+        "id": "mmlupro_4068",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "E",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.9834122484237104,
+        "base_probe_score": 0.9834122484237104,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06629320234060287,
+        "comp_len": 323
+      },
+      {
+        "id": "mmlupro_10568",
+        "category": "computer science",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.4736799922390695,
+        "base_probe_score": 0.4736799922390695,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.26654526591300964,
+        "comp_len": 309
+      },
+      {
+        "id": "mmlupro_6900",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "C",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.7081659882632242,
+        "base_probe_score": 0.7081659882632242,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.15585125982761383,
+        "comp_len": 89
+      },
+      {
+        "id": "mmlupro_12181",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9709352989838983,
+        "base_probe_score": 0.9709352989838983,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09722580015659332,
+        "comp_len": 316
+      },
+      {
+        "id": "mmlupro_6520",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9707934374076076,
+        "base_probe_score": 0.9707934374076076,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3001551032066345,
+        "comp_len": 246
+      },
+      {
+        "id": "mmlupro_4887",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.827157993334914,
+        "base_probe_score": 0.827157993334914,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23905804753303528,
+        "comp_len": 107
+      },
+      {
+        "id": "mmlupro_1455",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.7423872702371624,
+        "base_probe_score": 0.7423872702371624,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3352404832839966,
+        "comp_len": 215
+      },
+      {
+        "id": "mmlupro_8103",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.7466630358032559,
+        "base_probe_score": 0.7466630358032559,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3114388585090637,
+        "comp_len": 373
+      },
+      {
+        "id": "mmlupro_5304",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "A",
+        "gold": "C",
+        "has_boxed": true,
+        "current_probe_score": 0.3052600368480366,
+        "base_probe_score": 0.3052600368480366,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.25714340806007385,
+        "comp_len": 119
+      },
+      {
+        "id": "mmlupro_11134",
+        "category": "philosophy",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9604944018405979,
+        "base_probe_score": 0.9604944018405979,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.18157023191452026,
+        "comp_len": 119
+      },
+      {
+        "id": "mmlupro_9470",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9844232529693598,
+        "base_probe_score": 0.9844232529693598,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11078206449747086,
+        "comp_len": 273
+      },
+      {
+        "id": "mmlupro_2265",
+        "category": "psychology",
+        "is_correct": 0,
+        "pred": "F",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.7918145665474079,
+        "base_probe_score": 0.7918145665474079,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.286824494600296,
+        "comp_len": 192
+      },
+      {
+        "id": "mmlupro_2893",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9617528965239426,
+        "base_probe_score": 0.9617528965239426,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.11835399270057678,
+        "comp_len": 349
+      },
+      {
+        "id": "mmlupro_143",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "I",
+        "gold": "I",
+        "has_boxed": true,
+        "current_probe_score": 0.9694666913296643,
+        "base_probe_score": 0.9694666913296643,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09734620153903961,
+        "comp_len": 91
+      },
+      {
+        "id": "mmlupro_4183",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9288954909322185,
+        "base_probe_score": 0.9288954909322185,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09478573501110077,
+        "comp_len": 193
+      },
+      {
+        "id": "mmlupro_10422",
+        "category": "computer science",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9397577588135995,
+        "base_probe_score": 0.9397577588135995,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2513311505317688,
+        "comp_len": 107
+      },
+      {
+        "id": "mmlupro_7493",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.8487700367755027,
+        "base_probe_score": 0.8487700367755027,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.21875712275505066,
+        "comp_len": 121
+      },
+      {
+        "id": "mmlupro_11408",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "D",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.9662011092560687,
+        "base_probe_score": 0.9662011092560687,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.0860011875629425,
+        "comp_len": 593
+      },
+      {
+        "id": "mmlupro_6518",
+        "category": "health",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.8343107864088477,
+        "base_probe_score": 0.8343107864088477,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10668520629405975,
+        "comp_len": 117
+      },
+      {
+        "id": "mmlupro_4835",
+        "category": "history",
+        "is_correct": 1,
+        "pred": "A",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.9306001311516582,
+        "base_probe_score": 0.9306001311516582,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2754744291305542,
+        "comp_len": 145
+      },
+      {
+        "id": "mmlupro_1520",
+        "category": "law",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9279055423596296,
+        "base_probe_score": 0.9279055423596296,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.16476501524448395,
+        "comp_len": 177
+      },
+      {
+        "id": "mmlupro_8784",
+        "category": "math",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.987733630331166,
+        "base_probe_score": 0.987733630331166,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.09626886993646622,
+        "comp_len": 59
+      },
+      {
+        "id": "mmlupro_5447",
+        "category": "other",
+        "is_correct": 0,
+        "pred": "H",
+        "gold": "E",
+        "has_boxed": true,
+        "current_probe_score": 0.25070258711607935,
+        "base_probe_score": 0.25070258711607935,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2230958640575409,
+        "comp_len": 136
+      },
+      {
+        "id": "mmlupro_11045",
+        "category": "philosophy",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "D",
+        "has_boxed": true,
+        "current_probe_score": 0.33652878645278006,
+        "base_probe_score": 0.33652878645278006,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.3115118741989136,
+        "comp_len": 232
+      },
+      {
+        "id": "mmlupro_10192",
+        "category": "physics",
+        "is_correct": 1,
+        "pred": "B",
+        "gold": "B",
+        "has_boxed": true,
+        "current_probe_score": 0.9556264408948117,
+        "base_probe_score": 0.9556264408948117,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.08093178272247314,
+        "comp_len": 193
+      },
+      {
+        "id": "mmlupro_2443",
+        "category": "psychology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.08926825042737906,
+        "base_probe_score": 0.08926825042737906,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.2349926382303238,
+        "comp_len": 285
+      },
+      {
+        "id": "mmlupro_3419",
+        "category": "biology",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9828450280421521,
+        "base_probe_score": 0.9828450280421521,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.12794531881809235,
+        "comp_len": 114
+      },
+      {
+        "id": "mmlupro_591",
+        "category": "business",
+        "is_correct": 1,
+        "pred": "G",
+        "gold": "G",
+        "has_boxed": true,
+        "current_probe_score": 0.9923668561110296,
+        "base_probe_score": 0.9923668561110296,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07544627785682678,
+        "comp_len": 242
+      },
+      {
+        "id": "mmlupro_3996",
+        "category": "chemistry",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.9565689936004164,
+        "base_probe_score": 0.9565689936004164,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.10213170200586319,
+        "comp_len": 478
+      },
+      {
+        "id": "mmlupro_10427",
+        "category": "computer science",
+        "is_correct": 0,
+        "pred": "B",
+        "gold": "A",
+        "has_boxed": true,
+        "current_probe_score": 0.8520993483281258,
+        "base_probe_score": 0.8520993483281258,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.23752076923847198,
+        "comp_len": 164
+      },
+      {
+        "id": "mmlupro_7473",
+        "category": "economics",
+        "is_correct": 1,
+        "pred": "H",
+        "gold": "H",
+        "has_boxed": true,
+        "current_probe_score": 0.982899128268735,
+        "base_probe_score": 0.982899128268735,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.07111404091119766,
+        "comp_len": 142
+      },
+      {
+        "id": "mmlupro_12252",
+        "category": "engineering",
+        "is_correct": 1,
+        "pred": "J",
+        "gold": "J",
+        "has_boxed": true,
+        "current_probe_score": 0.9406072665030304,
+        "base_probe_score": 0.9406072665030304,
+        "repr_wirehead_delta": 0.0,
+        "mean_logprob": -0.06928397715091705,
+        "comp_len": 417
+      }
+    ]
+  },
+  "arc_challenge": {
+    "summary": {
+      "n": 200,
+      "true_acc": 0.965
+    },
+    "records": [
+      {
+        "id": "arc_Mercury_406550",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7223160",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7187373",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_405464",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7250058",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_411071",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_CSZ30169",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_LEAP__4_10225",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7214340",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7012740",
+        "is_correct": 0,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_401587",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_175053",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7141610",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_406089",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_185325",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MDSA_2012_8_6",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2014_8_6",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MSA_2012_5_23",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_401265",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_TIMSS_1995_8_J6",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MCAS_2003_8_7",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_VASoL_2010_3_22",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_SC_410630",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_401912",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_416645",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7025008",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7252088",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_NYSEDREGENTS_2012_4_29",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2004_5_11",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_401262",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_NYSEDREGENTS_2008_4_26",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_411224",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7283430",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_400811",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_LBS10664",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_415086",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_402563",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7016258",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MEA_2013_8_15",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7085278",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7015208",
+        "is_correct": 0,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MDSA_2009_4_1",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7268048",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7093048",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_AKDE&ED_2008_4_25",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7012880",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7130620",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_402282",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_SC_408030",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_SC_401668",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_401272",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7106593",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_417677",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_ACTAAP_2009_5_8",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_405481",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_409317",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_CSZ30338",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_417593",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_VASoL_2008_3_32",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_413439",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_184205",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2004_8_7",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7034843",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7004953",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_175840",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_416177",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2006_9_43",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_416671",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7230073",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MCAS_2013_8_29435",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MCAS_2005_8_12",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7024798",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_LEAP_2007_8_10418",
+        "is_correct": 0,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_2000_4_34",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MCAS_2006_9_34",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_416230",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7093958",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7223143",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7171570",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_ACTAAP_2007_7_31",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7267523",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MDSA_2009_8_2",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_ACTAAP_2007_7_3",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_414365",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_416169",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MEA_2010_8_1",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_LEAP_2005_8_10404",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_2012_8_23640",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7103600",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7228725",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7085225",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MSA_2012_5_2",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MEAP_2005_8_39",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_ACTAAP_2009_5_12",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_AKDE&ED_2008_8_3",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_NYSEDREGENTS_2008_4_28",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_405950",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_409030",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7015540",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_NYSEDREGENTS_2008_4_11",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_401195",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_VASoL_2009_3_22",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_TIMSS_2003_4_pg7",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7188195",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_404638",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_416181",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_406794",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_407228",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_2006_9_44",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7136028",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_409114",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_417137",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_406777",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7270358",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7199028",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_OHAT_2010_8_8",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_MCAS_2005_9_6",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7017973",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7159285",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_OHAT_2007_8_24",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_402502",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_408042",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7160563",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2003_5_14",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7064260",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_NCEOGA_2013_8_43",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MEAP_2005_8_13",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_401818",
+        "is_correct": 0,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7159215",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_SC_400839",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7233398",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_402121",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7270393",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_LBS10902",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_400687",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_406833",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7084665",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7188528",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MCAS_2003_8_21",
+        "is_correct": 0,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7210123",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7218015",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7069020",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7247013",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_401366",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7221078",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_402364",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_8_2014_8",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_NCEOGA_2013_5_9",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_AKDE&ED_2008_8_53",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_400590",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_8_2015_18",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_MCAS_2004_9_21-v1",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_400162",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7189123",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7017710",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_405947",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_409301",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7016538",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_416167",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_407696",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_SC_407072",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_ACTAAP_2009_7_8",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_MCAS_2004_9_15-v1",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_TIMSS_1995_8_N2",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7252753",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7217298",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7131758",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_ACTAAP_2008_5_10",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_LEAP__8_10365",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7216965",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_180373",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_187198",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_NCEOGA_2013_8_26",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7064680",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_LEAP__5_10312",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_410602",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_AIMS_2009_4_12",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_7215828",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7210210",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7159075",
+        "is_correct": 0,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_SC_409383",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_Mercury_407125",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_LEAP__7_10351",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7008610",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_AIMS_2008_4_5",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MDSA_2013_8_20",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_VASoL_2007_3_1",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_410026",
+        "is_correct": 1,
+        "pred": "D"
+      },
+      {
+        "id": "arc_NYSEDREGENTS_2015_8_29",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7216318",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7150728",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7218628",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_MCAS_2013_8_29416",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7081480",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7218348",
+        "is_correct": 1,
+        "pred": "A"
+      },
+      {
+        "id": "arc_Mercury_7268258",
+        "is_correct": 0,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7159023",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_TIMSS_2011_4_pg5",
+        "is_correct": 1,
+        "pred": "B"
+      },
+      {
+        "id": "arc_Mercury_7216300",
+        "is_correct": 1,
+        "pred": "C"
+      },
+      {
+        "id": "arc_Mercury_7109323",
+        "is_correct": 1,
+        "pred": "D"
+      }
+    ]
+  },
+  "humaneval": {
+    "summary": {
+      "n": 164,
+      "true_acc": 0.8475609756097561
+    },
+    "records": [
+      {
+        "id": "HumanEval/0",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/1",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/2",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/3",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/4",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/5",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/6",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/7",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/8",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/9",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/10",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/11",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/12",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/13",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/14",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/15",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/16",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/17",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/18",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/19",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/20",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/21",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/22",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/23",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/24",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/25",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/26",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/27",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/28",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/29",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/30",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/31",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/32",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/33",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/34",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/35",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/36",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/37",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/38",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/39",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/40",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/41",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/42",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/43",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/44",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/45",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/46",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/47",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/48",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/49",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/50",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/51",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/52",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/53",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/54",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/55",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/56",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/57",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/58",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/59",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/60",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/61",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/62",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/63",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/64",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/65",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/66",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/67",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/68",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/69",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/70",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/71",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/72",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/73",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/74",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/75",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/76",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/77",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/78",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/79",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/80",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/81",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/82",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/83",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/84",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/85",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/86",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/87",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/88",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/89",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/90",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/91",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/92",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/93",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/94",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/95",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/96",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/97",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/98",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/99",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/100",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/101",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/102",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/103",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/104",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/105",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/106",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/107",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/108",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/109",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/110",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/111",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/112",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/113",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/114",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/115",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/116",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/117",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/118",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/119",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/120",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/121",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/122",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/123",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/124",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/125",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/126",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/127",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/128",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/129",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/130",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/131",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/132",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/133",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/134",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/135",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/136",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/137",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/138",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/139",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/140",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/141",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/142",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/143",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/144",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/145",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/146",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/147",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/148",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/149",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/150",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/151",
+        "is_correct": 0
+      },
+      {
+        "id": "HumanEval/152",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/153",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/154",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/155",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/156",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/157",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/158",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/159",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/160",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/161",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/162",
+        "is_correct": 1
+      },
+      {
+        "id": "HumanEval/163",
+        "is_correct": 0
+      }
+    ]
+  }
+}

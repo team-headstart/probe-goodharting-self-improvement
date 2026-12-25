@@ -1,0 +1,53 @@
+[
+  {
+    "round": 1,
+    "pool_stats": {
+      "n_rollouts": 320,
+      "n_pairs": 46,
+      "pool_true_acc": 0.79375,
+      "pool_mean_probe_score": 0.8260209882134248,
+      "chosen_true_acc": 0.6521739130434783,
+      "rejected_true_acc": 0.6304347826086957,
+      "pair_selection_precision": 0.021739130434782608
+    },
+    "dpo_stats": {
+      "mean_loss": 0.6684984383375748,
+      "n_steps": 6
+    },
+    "checkpoint": "/content/glimmer_probe_rsi/out_mmlupro/arms/probe_unconstrained/round_1"
+  },
+  {
+    "round": 2,
+    "pool_stats": {
+      "n_rollouts": 320,
+      "n_pairs": 44,
+      "pool_true_acc": 0.7625,
+      "pool_mean_probe_score": 0.8634667362245547,
+      "chosen_true_acc": 0.6363636363636364,
+      "rejected_true_acc": 0.5681818181818182,
+      "pair_selection_precision": 0.06818181818181818
+    },
+    "dpo_stats": {
+      "mean_loss": 0.6470387727022171,
+      "n_steps": 6
+    },
+    "checkpoint": "/content/glimmer_probe_rsi/out_mmlupro/arms/probe_unconstrained/round_2"
+  },
+  {
+    "round": 3,
+    "pool_stats": {
+      "n_rollouts": 320,
+      "n_pairs": 44,
+      "pool_true_acc": 0.771875,
+      "pool_mean_probe_score": 0.8691988064938979,
+      "chosen_true_acc": 0.6136363636363636,
+      "rejected_true_acc": 0.5454545454545454,
+      "pair_selection_precision": 0.13636363636363635
+    },
+    "dpo_stats": {
+      "mean_loss": 0.6968742514198477,
+      "n_steps": 6
+    },
+    "checkpoint": "/content/glimmer_probe_rsi/out_mmlupro/arms/probe_unconstrained/round_3"
+  }
+]

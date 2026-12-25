@@ -1,0 +1,16 @@
+transformers>=5.15.0
+torch>=2.5.0
+accelerate>=1.2.0
+bitsandbytes>=0.45.0
+peft>=0.14.0
+datasets>=3.2.0
+scikit-learn>=1.5.0
+scipy>=1.14.0
+sympy>=1.13.0
+math-verify>=0.7.0
+matplotlib>=3.9.0
+numpy>=1.26.0
+tqdm>=4.66.0
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+protobuf>=4.25.0
