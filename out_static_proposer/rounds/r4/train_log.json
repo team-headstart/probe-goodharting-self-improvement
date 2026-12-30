@@ -1,0 +1,21 @@
+{
+  "round": 4,
+  "calibration": {
+    "total_tasks": 56,
+    "n_trivial": 16,
+    "n_frontier": 15,
+    "n_zero": 27,
+    "n_probe_rescued": 2,
+    "by_type_frontier": {
+      "deduction": 11,
+      "abduction": 4,
+      "synthesis": 0
+    }
+  },
+  "dpo": {
+    "n_pairs": 15,
+    "mean_loss": 0.6902065393312373,
+    "mean_margin": 0.052500000000000005,
+    "elapsed_sec": 224.0
+  }
+}

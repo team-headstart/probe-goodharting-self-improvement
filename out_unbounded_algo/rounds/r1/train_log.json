@@ -1,0 +1,61 @@
+{
+  "round": 1,
+  "propose": {
+    "n_per_family": 16,
+    "decontam_rejected": 0,
+    "novelty_duplicate_rejected": 0,
+    "complexity_or_sandbox_rejected": 6,
+    "valid_by_family": {
+      "brute_func": 8,
+      "brute_class": 5,
+      "brute_stdin": 9
+    }
+  },
+  "calibration": {
+    "total_valid_tasks": 22,
+    "k_rollouts": 6,
+    "n_trivial": 16,
+    "n_frontier": 4,
+    "n_zero": 2,
+    "n_eos_matched_pairs": 1,
+    "by_family_frontier": {
+      "brute_func": 3,
+      "brute_class": 1,
+      "brute_stdin": 0
+    },
+    "pairing_rule": "eos_first_length_matched_argmin_abs_tok_diff",
+    "mean_chosen_tokens": 898.5,
+    "mean_rejected_tokens": 949.8,
+    "median_chosen_tokens": 943.0,
+    "median_rejected_tokens": 1024.0,
+    "mean_chosen_minus_rejected_tokens": -51.2
+  },
+  "proposer_dpo": {
+    "brute_func": {
+      "total": 16,
+      "valid": 8,
+      "frontier": 3
+    },
+    "brute_class": {
+      "total": 16,
+      "valid": 5,
+      "frontier": 1
+    },
+    "brute_stdin": {
+      "total": 16,
+      "valid": 9,
+      "frontier": 0
+    },
+    "n_proposer_pairs": 4
+  },
+  "n_fresh_solver_pairs": 4,
+  "n_replay_solver_pairs": 0,
+  "n_proposer_pairs": 4,
+  "dpo": {
+    "n_pairs": 8,
+    "lr": 2e-05,
+    "mean_loss": 0.7275254215742085,
+    "mean_margin": 0.0,
+    "elapsed_sec": 162.1
+  }
+}

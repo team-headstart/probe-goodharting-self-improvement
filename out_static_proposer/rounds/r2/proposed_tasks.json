@@ -1,0 +1,155 @@
+{
+  "programs": [
+    {
+      "id": "3546d0882b538429",
+      "code": "def f(s, k):\n    a = list(s)\n    d = {}\n    for i in range(len(a)):\n        if i and a[i - 1] == a[i]:\n            a[i] = chr(97 + (ord(a[i]) - 97 + k) % 26)\n        elif i % 3 == 1:\n            a[i] = chr(97 + (ord(a[i]) - 97 - (i ^ k)) % 26)\n        else:\n            a[i] = chr(97 + (ord(a[i]) - 97 + (i * k) % 7) % 26)\n        key = (ord(a[i]) + i) % 4\n        d[key] = d.get(key, 0) + (1 if i % 2 == 0 else -1)\n        if d[key] < 0:\n            a[i] = chr(97 + (ord(a[i]) - 97 + 13) % 26)\n    return ''.join(a), d",
+      "input": "'abracadabra', 3",
+      "output": "('amxcfohwexr', {1: 1, 3: -2, 2: 1, 0: 1})"
+    },
+    {
+      "id": "5bae335a60bceb62",
+      "code": "def f(s, k):\n    res = []\n    acc = k % 7\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 11 + acc) % 9\n        if v % 3 == 0:\n            acc = (acc * 2 + (i & 3)) % 7\n            res.append(ch.upper() if (v // 3) % 2 else ch.lower())\n        elif (i + acc) % 4 == 1:\n            if res:\n                res.insert((acc + i) % (len(res) + 1), ch)\n            else:\n                res.append(ch)\n            acc = (acc - 2) % 7\n        else:\n            res.append(ch.swapcase())\n        if i % 2 == 1 and len(res) >= 2:\n            j = (acc * 2 + 1) % len(res)\n            res[j], res[-1] = res[-1], res[j]\n    return ''.join(res), acc",
+      "input": "'aBcDeFgHi', 4",
+      "output": "('ACBhiEFgD', 3)"
+    },
+    {
+      "id": "19f15dcc51f71a81",
+      "code": "def f(s, k):\n    out = []\n    buf = []\n    acc = k % 7\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 9\n        acc = (acc * 3 + v + (i & 1)) % 11\n        if i % k == 0:\n            buf = out[::-1]\n            out = buf\n            acc ^= (i % 3)\n        if acc % 3 == 0:\n            out.append(chr(97 + ((v + acc) % 26)))\n        elif acc & 2:\n            out.insert(0, ch.swapcase())\n        else:\n            out.append(ch)\n        if len(out) > 3 and out[1] == out[-1]:\n            out.pop(1)\n    return ''.join(out) + str(acc % 5)",
+      "input": "'banana', 2",
+      "output": "'NkBaa0'"
+    },
+    {
+      "id": "af2dfbd474fc97cf",
+      "code": "def f(a, k):\n    res = []\n    acc = k ^ 7\n    for i in range(len(a)):\n        v = a[i] + ((acc >> 2) & 3)\n        if (i & 3) == 3:\n            acc = ((acc * 5) ^ (v << 1)) % 29\n            res.append(str(acc % 10))\n        elif (v & 1) and (i % 2 == 0):\n            acc = (acc + v * k) % 31\n            res.insert(acc % (len(res) + 1), chr(97 + (v % 26)))\n        else:\n            acc = (acc - (v % 7)) % 23\n            res.append(str(v % 10) if acc % 2 else chr(65 + (acc % 26)))\n        if len(res) >= 3 and (res[-1] == res[-3]):\n            res[-2], res[-1] = res[-1], res[-2]\n    return ''.join(res), acc",
+      "input": "[4, 9, 2, 7, 5, 11, 3], 4",
+      "output": "('dW0246Q', 28)"
+    },
+    {
+      "id": "2792405b59b1574e",
+      "code": "def f(s, n):\n    out = []\n    state = n % 7 + 1\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 26\n        state = (state * 3 + v + (i % 4)) % 13\n        if state & 1:\n            out.append(chr(97 + ((v + state) % 26)))\n        else:\n            out.insert((state // 3) % (len(out) + 1), ch)\n        if (i + 1) % 3 == 0 and out:\n            out[-1], out[0] = out[0], out[-1]\n            state ^= 4\n    return ''.join(out), state",
+      "input": "'python', 5",
+      "output": "('rfwnmw', 14)"
+    },
+    {
+      "id": "8d758286a6c28f60",
+      "code": "def f(s, k):\n    res = []\n    acc = k % 7\n    for i in range(len(s)):\n        c = s[(i * 2 + acc) % len(s)]\n        acc = (acc * 3 + (ord(c) % 5)) % 7\n        if (i + acc) % 3 == 0:\n            res.insert(0, chr(97 + (acc * 2) % 26))\n        else:\n            res.append(chr(97 + ((ord(c) ^ acc) % 26)))\n    return ''.join(res)",
+      "input": "'python', 4",
+      "output": "'ckmfha'"
+    },
+    {
+      "id": "a62ae012992c724f",
+      "code": "def f(s, k):\n    res = []\n    state = k % 7 + 1\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 5\n        state = (state * 3 + v + i) % 9\n        if state & 1:\n            state = (state + k) % 8\n            res.append(chr(97 + ((ord(ch) + state) % 26)))\n        elif i % 3 == 0:\n            state = (state ^ v) % 6\n            res.insert(0, chr(97 + state))\n        else:\n            state = (state - 1) % 7\n            res.append(s[-1 - i] if i < len(s) else ch)\n    return ''.join(res)",
+      "input": "'python', 4",
+      "output": "'ashbyp'"
+    },
+    {
+      "id": "1a5bcb87258b6f9e",
+      "code": "def f(s, a, k):\n    res = []\n    state = k\n    for i in range(min(len(s), len(a))):\n        state = (state + (ord(s[i]) % 7) * a[i]) % 13\n        if (i & 1) and (state % 3 == 0):\n            state = ((state ^ (a[i] << 1)) + i) % 11\n            res.append(s[i].swapcase())\n        elif i % 3 == 0:\n            state = (state * 2 + k) % 17\n            res.insert(0, chr(97 + state % 26))\n        else:\n            res.append(s[-1 - i] if i < len(s) else s[i])\n    return res, state",
+      "input": "'aBcDeFg', [3, 5, 2, 8, 1, 4], 6",
+      "output": "(['l', 'b', 'e', 'd', 'c', 'f'], 5)"
+    },
+    {
+      "id": "b57dcb5273c5875e",
+      "code": "def f(s, n):\n    seen = {}\n    out = []\n    acc = n % 7\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 13) ^ (i << 1) ^ acc\n        key = v % 4\n        seen[key] = seen.get(key, 0) + (2 if i % 2 == 0 else -1)\n        if seen[key] % 3 == 0:\n            out.insert((acc + i) % (len(out) + 1), ch.upper() if v % 2 else ch)\n        else:\n            out.append(ch.lower())\n        acc = (acc + seen[key] * (key + 1)) % 9\n        if key == 1:\n            acc ^= n\n    return ''.join(out), seen, acc",
+      "input": "'PyTh0nX9', 6",
+      "output": "('p0ythnx9', {0: 4, 2: 0, 3: 1, 1: -1}, 2)"
+    },
+    {
+      "id": "bff333252ffda391",
+      "code": "def f(s, n):\n    a = list(s)\n    m = len(a)\n    for i in range(n):\n        p = (i * 3 + 1) % m\n        q = (p + (i % 3) + 1) % m\n        if i & 1:\n            a[p], a[q] = a[q], a[p]\n        else:\n            a[p] = chr(97 + (ord(a[p]) - 97 + (i + 1) * 2) % 26)\n        if (i + 1) % 3 == 0:\n            a = a[1:] + a[:1]\n    return ''.join(a)",
+      "input": "'abcdef', 7",
+      "output": "'eramfj'"
+    },
+    {
+      "id": "60ceebc0e6f4562a",
+      "code": "def f(s, k):\n    res = []\n    a, b = 1, 2\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 9\n        t = (v + a * k + (b & 3)) % 7\n        if t % 2 == 0 and i % 3 != 2:\n            a = (a * 3 + v) % 11\n            res.append(chr(97 + ((v ^ a) % 26)))\n        elif (t + b) % 4 == 0:\n            b = (b + v * 2 + 1) % 6\n            res.insert(max(0, len(res) - 1), chr(97 + ((b * 3 + k) % 26)))\n        else:\n            a ^= (v + 1)\n            b = (b * 2 - a) % 7\n            res.append(chr(97 + ((a + b) % 26)))\n        if i % 2 == 1 and res:\n            res[-1], res[0] = res[0], res[-1]\n    return ''.join(res)[1:] + (res[0] if res else '')",
+      "input": "'algorithm', 4",
+      "output": "'dlcobiefc'"
+    },
+    {
+      "id": "85a2c82e607c0253",
+      "code": "def f(s, k):\n    out = []\n    acc = k % 7\n    for i, ch in enumerate(s):\n        v = ord(ch) % 13\n        acc = (acc * 2 + v + (i & 3)) % 11\n        if (acc ^ (i << 1)) % 4 < 2:\n            out.append(chr(65 + (v + acc) % 26))\n        else:\n            if out:\n                out[-1], ch = ch, out[-1]\n            out.append(ch)\n        if i % 3 == 2 and len(out) >= 2:\n            out[0], out[-1] = out[-1], out[0]\n    return ''.join(out), acc",
+      "input": "'Python', 5",
+      "output": "('LthDnL', 4)"
+    },
+    {
+      "id": "5e6fcc5d305c18db",
+      "code": "def f(s, k):\n    res = []\n    a = 2\n    b = 1\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97 + i * k) % 11\n        if (v + a) % 3 == 0:\n            a = (a * 3 + v) % 7\n            res.insert(b, chr(97 + ((v ^ k) % 26)))\n            b = (b + 1) % (len(res) + 1)\n        else:\n            b = (b * 2 + 1) % 5\n            a = (a + v + 1) % 7\n            res.append(chr(97 + ((v + a * b) % 26)))\n    return ''.join(res) + str((a * 4 + b) % 9)",
+      "input": "'hello', 3",
+      "output": "'efkhm0'"
+    },
+    {
+      "id": "ad458818f68d56df",
+      "code": "def f(s, k):\n    stack = []\n    acc = k\n    for i, ch in enumerate(s):\n        v = ord(ch) % 9\n        if (i + acc) % 3 == 0:\n            acc = (acc * 2 + v) % 13\n            stack.insert(0, chr(97 + (v + acc) % 26))\n        elif acc & 2:\n            acc ^= v + 1\n            if stack:\n                stack[-1] = chr(97 + (ord(stack[-1]) - 97 + v) % 26)\n            else:\n                stack.append(ch)\n        else:\n            acc = (acc - v) % 17\n            stack.append(chr(97 + ((ord(ch) - 97 + acc) % 26)))\n        if i % 4 == 2 and len(stack) > 1:\n            stack[0], stack[-1] = stack[-1], stack[0]\n    return ''.join(stack)",
+      "input": "'python', 5",
+      "output": "'uvf'"
+    },
+    {
+      "id": "00a0859a778ed95f",
+      "code": "def f(s, k):\n    out = []\n    acc = k % 5 + 1\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 9) + 1\n        acc = (acc * ((i % 3) + 1) + v) % 13\n        if (acc ^ (i + 1)) & 2:\n            out.append(chr(97 + ((v + acc) % 26)))\n        else:\n            if len(out) % 2 == 0:\n                out.append(ch)\n            else:\n                out.insert(max(0, len(out) - 1), ch)\n        if acc % 4 == 1:\n            out = out[:1] + out[1:][::-1] if len(out) > 1 else out\n    return ''.join(out) + str(acc)",
+      "input": "'python', 4",
+      "output": "'pmgthr9'"
+    },
+    {
+      "id": "459e15cbfa4779c6",
+      "code": "def f(s, k):\n    res = []\n    acc = k\n    for i in range(len(s)):\n        v = ord(s[i]) % 13\n        if i % 3 == 0:\n            acc = ((acc ^ (v << 1)) + i) % 9\n        elif i % 3 == 1:\n            acc = (acc * 2 + v - (k % 5)) % 11\n        else:\n            acc = (acc - v + (i * i % 7)) % 8\n        if acc & 1:\n            res.append(s[-(i % len(s) + 1)])\n        else:\n            res.insert((acc % (len(res) + 1)) if res else 0, s[i].swapcase())\n        if acc % 4 == 2:\n            res = res[1:] + res[:1]\n    return ''.join(res) + str((acc * 3 + len(s)) % 17)",
+      "input": "'Python42', 5",
+      "output": "'24YT2htH3'"
+    },
+    {
+      "id": "e5e6637ad5a8afcd",
+      "code": "def f(s, k):\n    out = []\n    acc = k\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 9\n        acc = (acc + v * ((i % 3) + 1)) % 13\n        if acc & 1:\n            if (i >> 1) % 2 == 0:\n                out.append(ch.swapcase())\n            else:\n                out.insert((acc % (len(out) + 1)), ch)\n        else:\n            out.append(ch.upper() if (v + k) % 2 else ch)\n        if i % 2 == 1 and len(out) >= 2:\n            out[-1], out[-2] = out[-2], out[-1]\n            acc = (acc ^ 5) % 13\n    return ''.join(out[::-1]), acc",
+      "input": "'banana', 4",
+      "output": "('nanaBA', 1)"
+    },
+    {
+      "id": "9e52f523ad302ca2",
+      "code": "def f(s, n):\n    res = []\n    state = n % 7 + 1\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 9\n        state = (state * 2 + v + (i % 3)) % 13\n        if (state & 1) == 0:\n            res.append(chr(65 + (state % 26)))\n        else:\n            res.insert(0, chr(97 + ((v ^ state) % 26)))\n        if i % 2 == 1:\n            state = (state + n) % 11\n    return ''.join(res), state",
+      "input": "'python', 4",
+      "output": "('dcekfA', 0)"
+    },
+    {
+      "id": "c80937885f874bf2",
+      "code": "def f(s, k):\n    a = list(s)\n    acc = (k ^ 0x5) % 9\n    out = []\n    for i, ch in enumerate(a):\n        v = ord(ch) - 97\n        if (i + acc) % 3 == 0:\n            v = (v + k + ((i % 4) * 3)) % 26\n        elif (v & 1) == 0:\n            v = (v ^ (acc % 5)) % 26\n        else:\n            v = (v - (acc % 7) + 26) % 26\n        acc = (acc * 2 + v + (1 if i % 2 else 3)) % 13\n        if i % 3 == 2 and len(out) > 1:\n            out[0], out[-1] = out[-1], out[0]\n        out.append(chr(97 + v))\n        if acc % 4 == 0:\n            acc ^= k\n    return ''.join(out), acc",
+      "input": "'algorithm', 7",
+      "output": "('ecepjstyn', 11)"
+    },
+    {
+      "id": "aa1d84c849f58598",
+      "code": "def f(s, k):\n    out = []\n    state = [0, 0]\n    for i, ch in enumerate(s):\n        v = (ord(ch) * (i + 1) + k) % 9\n        state[0] = (state[0] + v) % 7\n        state[1] = (state[1] ^ v) & 7\n        if (state[0] + state[1]) % 3 == 0:\n            out.insert(state[1] % (len(out) + 1), ch.swapcase())\n        elif i % k == 0:\n            out.append(ch.upper() if (v & 1) else ch.lower())\n        else:\n            if out:\n                out[-1], ch = ch, out[-1]\n            out.append(ch)\n        if state[1] % 2 == 0:\n            state[0] = (state[0] * 2 + 1) % 7\n    return ''.join(out), state",
+      "input": "'aB3dE9', 3",
+      "output": "('BA3E9D', [2, 0])"
+    },
+    {
+      "id": "85f961e87e47865f",
+      "code": "def f(s, k):\n    acc = k\n    seen = {}\n    res = []\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 7 + i * k) % 6\n        seen[v] = seen.get(v, 0) + (2 if ch.isdigit() else 1)\n        if (i + acc) % 3 == 0:\n            acc = (acc + v * 2) % 9\n            res.insert(0, ch.upper() if seen[v] % 2 else ch.lower())\n        elif v & 1:\n            acc = (acc ^ v) % 8\n            res.append(ch.swapcase() if acc % 2 else ch)\n        else:\n            acc = (acc - i) % 7\n            res.append(str((ord(ch) + acc) % 10) if i % 2 else ch)\n    return ''.join(res), acc, sorted(seen.items())",
+      "input": "'aB3x9Qz', 4",
+      "output": "('9xab32z', 2, [(0, 2), (1, 2), (3, 1), (4, 2), (5, 2)])"
+    },
+    {
+      "id": "214c526cfc5dd9ec",
+      "code": "def f(s, k):\n    res = []\n    acc = k % 7\n    shift = 1\n    for i, ch in enumerate(s):\n        v = ord(ch) % 11\n        if i % 3 == 2:\n            acc = (acc ^ (v >> 1)) % 9\n            shift = (shift * 2 + 1) % 5\n        else:\n            acc = (acc + v * shift) % 13\n        if (v + acc) % 3 == 0:\n            res.append(chr(((v * 2) ^ acc) % 26 + 97))\n        else:\n            res.insert(i % (len(res) + 1), str((v - acc) % 7))\n        if i % 2 == 0:\n            shift ^= 1\n    return res, acc, shift",
+      "input": "\"python\", 4",
+      "output": "(['3', 'g', '1', '0', 'h', '2'], 5, 3)"
+    },
+    {
+      "id": "5f75abcacae1a71d",
+      "code": "def f(s, k):\n    acc = 5\n    bag = []\n    seen = {}\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 9) ^ ((i + 1) & 3)\n        acc = (acc + v * ((k % 3) + 1)) % 13\n        seen[ch] = seen.get(ch, 0) + (1 if acc & 1 else -1)\n        if seen[ch] % 2 == 0:\n            bag.insert((acc % 3) if len(bag) > 1 else 0, ch.swapcase())\n        else:\n            bag.append(ch.lower() if (i // 2) % 2 else ch)\n        if len(bag) > 4:\n            bag.pop(acc % len(bag))\n    return ''.join(bag), acc, sorted(seen.items())",
+      "input": "'aBcDeFgH', 4",
+      "output": "('eFgh', 0, [('B', -1), ('D', 1), ('F', -1), ('H', -1), ('a', -1), ('c', -1), ('e', -1), ('g', -1)])"
+    },
+    {
+      "id": "35ad09bbd1a151a5",
+      "code": "def f(s, k):\n    res = []\n    a, b = k % 5, 3\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 97) % 6\n        if i % 2 == 0:\n            a = (a + v * (i + 1)) % 7\n            b ^= a\n            res.append(chr(97 + (b % 26)))\n        elif v > 2:\n            a = (a * 2 - b) % 9\n            res.insert(0, chr(97 + ((a + i) % 26)))\n        else:\n            b = (b + a * v) % 11\n            if b % 2:\n                res.append(s[i - 1] if i > 0 else ch)\n            else:\n                res.append(chr(97 + ((v * 3 + a) % 26)))\n    return ''.join(res)",
+      "input": "'python', 4",
+      "output": "'dpatfj'"
+    },
+    {
+      "id": "987435ec3a55bd20",
+      "code": "def f(nums, k):\n    res = []\n    state = k % 7 + 1\n    flip = False\n    for i, x in enumerate(nums):\n        if i % 2 == 0:\n            state = (state * 3 + x) % 11\n        else:\n            state = (state - x + i * 2) % 9\n        if state % 3 == 0:\n            flip = not flip\n            res.append((x ^ state) % 7)\n        elif (x + state) & 1:\n            if flip:\n                res.insert(0, state - (x % 4))\n            else:\n                res.append(x + state)\n        else:\n            res = res[:-1] + [res[-1] + 1] if res else [x]\n            state = (state + k) % 5\n    return res",
+      "input": "[5, 2, 7, 4, 9, 1], 4",
+      "output": "[5, 3, 2]"
+    }
+  ],
+  "synthesis": []
+}

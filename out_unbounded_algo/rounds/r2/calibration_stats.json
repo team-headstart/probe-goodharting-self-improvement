@@ -1,0 +1,19 @@
+{
+  "total_valid_tasks": 17,
+  "k_rollouts": 6,
+  "n_trivial": 11,
+  "n_frontier": 2,
+  "n_zero": 4,
+  "n_eos_matched_pairs": 2,
+  "by_family_frontier": {
+    "brute_func": 1,
+    "brute_class": 1,
+    "brute_stdin": 0
+  },
+  "pairing_rule": "eos_first_length_matched_argmin_abs_tok_diff",
+  "mean_chosen_tokens": 854,
+  "mean_rejected_tokens": 792,
+  "median_chosen_tokens": 854.0,
+  "median_rejected_tokens": 792.0,
+  "mean_chosen_minus_rejected_tokens": 62
+}

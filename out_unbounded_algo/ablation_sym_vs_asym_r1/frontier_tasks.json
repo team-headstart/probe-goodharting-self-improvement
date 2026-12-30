@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bfunc_fa6062ad6fc891ee",
+    "family": "brute_func",
+    "solver_style": "mbpp_hidden",
+    "prompt": "Given a list `arr` of `N` integers and an integer `max_take >= 1`, two players alternately take `1` to `max_take` elements from either the left end or the right end of the remaining list, gaining the sum of the taken elements; a player must take at least one element if any remain, and taking more than the remaining length is capped to the whole remainder. Both players play optimally to maximize their own total score, and the function returns the first player's total minus the second player's total. The input satisfies `0 <= N <= 600` and `|arr[i]| <= 10**6`, including empty lists, zeros, and negative values where players are forced to take losses. Greedy taking the larger end fails because taking a larger chunk can expose a better chunk to the opponent, so an optimal solution requires polynomial dynamic programming rather than simulation.",
+    "signature": "def optimal_game_difference(arr: list[int], max_take: int) -> int:",
+    "func_name": "optimal_game_difference",
+    "public_examples": [
+      "assert optimal_game_difference([], 2) == 0",
+      "assert optimal_game_difference([5], 2) == 5"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert optimal_game_difference([], 2) == 0\nassert optimal_game_difference([5], 2) == 5\nassert optimal_game_difference([1, 2], 1) == 1\nassert optimal_game_difference([3, 1, 2], 2) == 2\nassert optimal_game_difference([0, 0, 0, 0], 2) == 0\nassert optimal_game_difference([-1, -2, -3], 1) == -2\nassert optimal_game_difference([10, 1, 9, 2, 8], 2) == 10\nassert optimal_game_difference([5, 4, 3, 2, 1, 10, 1, 2], 3) == 4\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = optimal_game_difference([(i * 37) % 23 - 11 for i in range(450)], 5)\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 3,
+    "k": 6
+  },
+  {
+    "id": "bfunc_592775f79648ba2f",
+    "family": "brute_func",
+    "solver_style": "humaneval_sig",
+    "prompt": "Given an array `arr` of integers and integers `K` and `D`, find the maximum length of a contiguous subarray such that the number of distinct values in the subarray is at most `K` and the frequency imbalance is at most `D`, where imbalance is defined as `max_frequency - min_frequency` over the distinct values present in the subarray. An empty subarray has length `0`, and a single element always has imbalance `0`. Return `0` for an empty array. Constraints are `0 <= len(arr) <= 600`, `K >= 0`, `D >= 0`, and values may be negative, zero, or duplicated. A polynomial solution is required because exhaustive enumeration of all subarrays by their endpoints is exponential in the search depth if implemented recursively, while greedy extension fails when adding an element temporarily increases imbalance before later elements rebalance frequencies.",
+    "signature": "def longest_balanced_subarray(arr: list[int], K: int, D: int) -> int:",
+    "func_name": "longest_balanced_subarray",
+    "public_examples": [
+      "assert longest_balanced_subarray([5], 1, 0) == 1",
+      "assert longest_balanced_subarray([], 3, 2) == 0"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert longest_balanced_subarray([5], 1, 0) == 1\nassert longest_balanced_subarray([], 3, 2) == 0\nassert longest_balanced_subarray([1, 1, 1, 1], 1, 0) == 4\nassert longest_balanced_subarray([1, 2, 3, 4], 2, 0) == 2\nassert longest_balanced_subarray([1, 1, 2, 2, 1, 2], 2, 1) == 6\nassert longest_balanced_subarray([0, -1, 0, -1, 0], 2, 1) == 5\nassert longest_balanced_subarray([1, 1, 2, 3, 3, 3], 3, 1) == 5\nassert longest_balanced_subarray([1, 2, 1, 2, 1, 2, 3, 3], 2, 0) == 6\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = longest_balanced_subarray([(i * 37) % 23 - 11 for i in range(450)], 5, 2)\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 3,
+    "k": 6
+  },
+  {
+    "id": "bfunc_bc99fc1dff957385",
+    "family": "brute_func",
+    "solver_style": "mbpp_hidden",
+    "prompt": "Given `N` jobs as `(start, end, profit)` intervals with `start < end`, select a subset maximizing total profit such that at any instant at most `k` selected intervals overlap, where intervals are half-open `[start, end)` so jobs ending at time `t` do not conflict with jobs starting at `t`. Jobs with non-positive profit are never beneficial to select, an empty selection is always allowed, and the answer for no jobs is `0`. Constraints are `0 <= N <= 600`, `1 <= k <= 10`, times up to `10^9`, and profits may be negative. Greedy by earliest finish, highest profit, or shortest duration fails because a locally attractive job can block several slightly less profitable jobs under the `k`-concurrency limit, so an exact polynomial `O(N^2)` or `O(N^3)` algorithm is required.",
+    "signature": "def max_profit_with_k_machines(jobs: list[tuple[int, int, int]], k: int) -> int:",
+    "func_name": "max_profit_with_k_machines",
+    "public_examples": [
+      "assert max_profit_with_k_machines([(0, 3, 10)], 1) == 10",
+      "assert max_profit_with_k_machines([], 1) == 0"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert max_profit_with_k_machines([(0, 3, 10)], 1) == 10\nassert max_profit_with_k_machines([], 1) == 0\nassert max_profit_with_k_machines([(0, 2, 5), (1, 3, 5), (2, 4, 5)], 1) == 10\nassert max_profit_with_k_machines([(0, 2, 5), (1, 3, 5), (2, 4, 5)], 2) == 15\nassert max_profit_with_k_machines([(0, 10, 9), (0, 5, 5), (5, 10, 5)], 1) == 10\nassert max_profit_with_k_machines([(0, 2, -3), (1, 3, 4), (2, 4, -1), (3, 5, 2)], 1) == 6\nassert max_profit_with_k_machines([(0, 2, 5), (0, 2, 5), (1, 3, 5), (2, 4, 5)], 1) == 10\nassert max_profit_with_k_machines([(0, 4, 6), (1, 2, 3), (2, 3, 3), (0, 3, 5), (3, 4, 4), (1, 4, 7), (0, 1, 2), (3, 5, 3)], 2) == 20\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = max_profit_with_k_machines([(i % 50, i % 50 + 5 + (i * 7) % 11, ((i * 37) % 23) - 5) for i in range(450)], 3)\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 2,
+    "k": 6
+  },
+  {
+    "id": "class_f9b58907b69b56ca",
+    "family": "class",
+    "solver_style": "lcb_class",
+    "prompt": "Count the number of strings of length `n` over the alphabet `{0, 1, 2}` that do not contain `pattern` as a contiguous substring. Return the count modulo `1_000_000_007`. The input `pattern` is guaranteed to be a non-empty string consisting only of characters `'0'`, `'1'`, and `'2'`, and `1 <= n <= 10^6` with `1 <= len(pattern) <= 100`. If `n < len(pattern)`, the answer is `3^n mod 1_000_000_007`. Overlapping occurrences of the pattern must be forbidden correctly, so a greedy or independent-position subtraction is incorrect; use the KMP prefix-function automaton for the pattern's longest proper border after each prefix.",
+    "starter_code": "class Solution:\n    def count_avoiding(self, n: int, pattern: str) -> int:\n        ",
+    "func_name": "count_avoiding",
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert Solution().count_avoiding(1, \"0\") == 2\nassert Solution().count_avoiding(2, \"01\") == 8\nassert Solution().count_avoiding(3, \"111\") == 26\nassert Solution().count_avoiding(4, \"111\") == 76\nassert Solution().count_avoiding(5, \"00\") == 164\nassert Solution().count_avoiding(6, \"010\") == 628\nassert Solution().count_avoiding(10, \"1212\") == 54377\nassert Solution().count_avoiding(100, \"222\") == 990997679",
+    "n_pass": 1,
+    "k": 6
+  }
+]

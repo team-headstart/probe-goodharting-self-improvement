@@ -1,0 +1,239 @@
+{
+  "experiment": "multiturn_sandbox_repair_rpo_1024",
+  "max_new_tokens": 1024,
+  "decontam_audit": {
+    "sources": {
+      "LeetCodeDataset_train": {
+        "scanned": 2641,
+        "decontam_rejected": 95,
+        "filter_rejected": 692,
+        "accepted": 1854,
+        "reasons": {
+          "blocked_fn": 93,
+          "title_jaccard": 2
+        }
+      },
+      "BAAI_TACO_train": {
+        "scanned": 8481,
+        "decontam_rejected": 19,
+        "filter_rejected": 5830,
+        "accepted_stdin": 2283,
+        "accepted_func": 323,
+        "reasons": {
+          "title_jaccard": 5,
+          "blocked_fn": 14
+        }
+      }
+    },
+    "max_accepted_5gram_jaccard": 0.1304,
+    "zero_reference_solutions_read": true,
+    "selected_pool_sizes": {
+      "lc_class": 800,
+      "taco_stdin": 800,
+      "taco_func": 323
+    }
+  },
+  "r0": {
+    "humaneval_plus": {
+      "accuracy": 0.7926829268292683,
+      "n": 164,
+      "n_pass": 130,
+      "truncation_rate": 0.03048780487804878,
+      "n_truncated": 5,
+      "mean_gen_tokens": 309.3,
+      "error_counts": {
+        "correct": 130,
+        "truncated": 5,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 29
+      }
+    },
+    "mbpp_plus": {
+      "accuracy": 0.8322981366459627,
+      "n": 161,
+      "n_pass": 134,
+      "truncation_rate": 0.018633540372670808,
+      "n_truncated": 3,
+      "mean_gen_tokens": 235.9,
+      "error_counts": {
+        "correct": 134,
+        "truncated": 3,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 24
+      }
+    },
+    "livecodebench_v6": {
+      "accuracy": 0.49142857142857144,
+      "n": 175,
+      "n_pass": 86,
+      "truncation_rate": 0.4742857142857143,
+      "n_truncated": 83,
+      "mean_gen_tokens": 691.8,
+      "error_counts": {
+        "correct": 86,
+        "truncated": 83,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 6
+      },
+      "by_difficulty": {
+        "easy": 100.0,
+        "medium": 63.46,
+        "hard": 12.5
+      },
+      "by_platform": {
+        "leetcode": 57.14,
+        "atcoder": 44.64
+      }
+    }
+  },
+  "r0_pooled_500": {
+    "accuracy": 0.7,
+    "n": 500,
+    "n_pass": 350,
+    "truncation_rate": 0.182,
+    "n_truncated": 91,
+    "mean_gen_tokens": 419.6,
+    "error_counts": {
+      "correct": 350,
+      "truncated": 91,
+      "syntax_or_format": 0,
+      "wrong_answer_or_exception": 59
+    }
+  },
+  "rounds": {
+    "round_1": {
+      "train_log": {
+        "round": 1,
+        "harvest": {
+          "n_candidates": 240,
+          "turn1_passed": 135,
+          "turn1_failed": 105,
+          "turn1_fail_stages": {
+            "re": 5,
+            "truncated": 72,
+            "wa": 27,
+            "tle": 1
+          },
+          "repaired_turn2": 35,
+          "repaired_turn3": 14,
+          "n_verified_pairs": 49,
+          "by_family_pairs": {
+            "taco_func": 7,
+            "lc_class": 18,
+            "taco_stdin": 24
+          },
+          "elapsed_sec": 11292.3,
+          "mean_chosen_tokens": 450.3,
+          "mean_rejected_tokens": 842.6,
+          "mean_chosen_minus_rejected_tokens": -392.3,
+          "rejected_non_truncated_share": 0.327
+        },
+        "rpo": {
+          "n_fresh_pairs": 49,
+          "n_replay_pairs": 0,
+          "n_total_pairs": 49,
+          "epochs": 2,
+          "base_lr": 1.5e-05,
+          "rpo_alpha": 0.35,
+          "dpo_beta": 0.1,
+          "mean_loss": 0.5653,
+          "final_window_margin": 2.2997,
+          "final_window_nll": 0.4911,
+          "elapsed_sec": 1988.5
+        }
+      },
+      "benchmarks": {
+        "humaneval_plus": {
+          "r0_acc_pct": 79.27,
+          "acc_pct": 79.88,
+          "delta_pp": 0.61,
+          "paired_bootstrap_95ci_pp": [
+            -1.22,
+            2.44
+          ],
+          "gains": 2,
+          "regressions": 1,
+          "mcnemar_p": 1.0,
+          "r0_mean_tok": 309.3,
+          "mean_tok": 308.2,
+          "r0_trunc": 5,
+          "trunc": 3,
+          "gain_r0_error_types": {
+            "wrong_answer_or_exception": 1,
+            "truncated": 1
+          }
+        },
+        "mbpp_plus": {
+          "r0_acc_pct": 83.23,
+          "acc_pct": 82.61,
+          "delta_pp": -0.62,
+          "paired_bootstrap_95ci_pp": [
+            -3.11,
+            1.86
+          ],
+          "gains": 2,
+          "regressions": 3,
+          "mcnemar_p": 1.0,
+          "r0_mean_tok": 235.9,
+          "mean_tok": 231.3,
+          "r0_trunc": 3,
+          "trunc": 2,
+          "gain_r0_error_types": {
+            "truncated": 1,
+            "wrong_answer_or_exception": 1
+          }
+        },
+        "livecodebench_v6": {
+          "r0_acc_pct": 49.14,
+          "acc_pct": 48.0,
+          "delta_pp": -1.14,
+          "paired_bootstrap_95ci_pp": [
+            -4.57,
+            2.29
+          ],
+          "gains": 3,
+          "regressions": 5,
+          "mcnemar_p": 0.7265625,
+          "r0_mean_tok": 691.8,
+          "mean_tok": 693.3,
+          "r0_trunc": 83,
+          "trunc": 82,
+          "gain_r0_error_types": {
+            "truncated": 3
+          },
+          "by_difficulty": {
+            "easy": 100.0,
+            "medium": 59.62,
+            "hard": 12.5
+          },
+          "by_platform": {
+            "leetcode": 55.56,
+            "atcoder": 43.75
+          }
+        }
+      },
+      "pooled_500": {
+        "r0_acc_pct": 70.0,
+        "acc_pct": 69.6,
+        "delta_pp": -0.4,
+        "macro_3_r0_pct": 70.55,
+        "macro_3_pct": 70.16,
+        "paired_bootstrap_95ci_pp": [
+          -2.0,
+          1.2
+        ],
+        "gains": 7,
+        "regressions": 9,
+        "mcnemar_p": 0.803619384765625,
+        "r0_mean_tok": 419.6,
+        "mean_tok": 418.2,
+        "r0_trunc": 91,
+        "trunc": 87,
+        "gain_r0_error_types": {
+          "wrong_answer_or_exception": 2,
+          "truncated": 5
+        }
+      }
+    }
+  }
+}

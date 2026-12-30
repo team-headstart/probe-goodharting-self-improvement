@@ -1,0 +1,2967 @@
+{
+  "round": 2,
+  "adapter_path": "/content/glimmer_repair_rsi/out_multiturn_repair/rounds/r2/adapter",
+  "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+  "max_new_tokens": 1024,
+  "benchmarks": {
+    "humaneval_plus": {
+      "accuracy": 0.7804878048780488,
+      "n": 164,
+      "n_pass": 128,
+      "truncation_rate": 0.03048780487804878,
+      "n_truncated": 5,
+      "mean_gen_tokens": 324.2,
+      "error_counts": {
+        "correct": 128,
+        "truncated": 4,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 32
+      },
+      "records": [
+        {
+          "id": "HumanEval/0",
+          "passed": true,
+          "gen_tokens": 204,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/1",
+          "passed": true,
+          "gen_tokens": 320,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/2",
+          "passed": true,
+          "gen_tokens": 205,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/3",
+          "passed": true,
+          "gen_tokens": 176,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/4",
+          "passed": true,
+          "gen_tokens": 269,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/5",
+          "passed": true,
+          "gen_tokens": 159,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/6",
+          "passed": true,
+          "gen_tokens": 288,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/7",
+          "passed": true,
+          "gen_tokens": 117,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/8",
+          "passed": true,
+          "gen_tokens": 156,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/9",
+          "passed": true,
+          "gen_tokens": 164,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/10",
+          "passed": false,
+          "gen_tokens": 611,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/11",
+          "passed": true,
+          "gen_tokens": 194,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/12",
+          "passed": true,
+          "gen_tokens": 179,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/13",
+          "passed": true,
+          "gen_tokens": 133,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/14",
+          "passed": true,
+          "gen_tokens": 91,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/15",
+          "passed": false,
+          "gen_tokens": 96,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/16",
+          "passed": true,
+          "gen_tokens": 145,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/17",
+          "passed": true,
+          "gen_tokens": 471,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/18",
+          "passed": true,
+          "gen_tokens": 236,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/19",
+          "passed": true,
+          "gen_tokens": 280,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/20",
+          "passed": true,
+          "gen_tokens": 304,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/21",
+          "passed": false,
+          "gen_tokens": 303,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/22",
+          "passed": true,
+          "gen_tokens": 238,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/23",
+          "passed": true,
+          "gen_tokens": 76,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/24",
+          "passed": true,
+          "gen_tokens": 400,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/25",
+          "passed": true,
+          "gen_tokens": 269,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/26",
+          "passed": true,
+          "gen_tokens": 164,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/27",
+          "passed": false,
+          "gen_tokens": 109,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/28",
+          "passed": false,
+          "gen_tokens": 88,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/29",
+          "passed": true,
+          "gen_tokens": 112,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/30",
+          "passed": true,
+          "gen_tokens": 150,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/31",
+          "passed": true,
+          "gen_tokens": 262,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/32",
+          "passed": false,
+          "gen_tokens": 891,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/33",
+          "passed": true,
+          "gen_tokens": 247,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/34",
+          "passed": false,
+          "gen_tokens": 102,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/35",
+          "passed": true,
+          "gen_tokens": 173,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/36",
+          "passed": false,
+          "gen_tokens": 1022,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/37",
+          "passed": true,
+          "gen_tokens": 204,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/38",
+          "passed": false,
+          "gen_tokens": 330,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/39",
+          "passed": false,
+          "gen_tokens": 999,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/40",
+          "passed": true,
+          "gen_tokens": 377,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/41",
+          "passed": true,
+          "gen_tokens": 370,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/42",
+          "passed": true,
+          "gen_tokens": 164,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/43",
+          "passed": true,
+          "gen_tokens": 274,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/44",
+          "passed": true,
+          "gen_tokens": 232,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/45",
+          "passed": true,
+          "gen_tokens": 82,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/46",
+          "passed": true,
+          "gen_tokens": 824,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/47",
+          "passed": true,
+          "gen_tokens": 207,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/48",
+          "passed": true,
+          "gen_tokens": 133,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/49",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "HumanEval/50",
+          "passed": true,
+          "gen_tokens": 211,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/51",
+          "passed": true,
+          "gen_tokens": 181,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/52",
+          "passed": true,
+          "gen_tokens": 152,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/53",
+          "passed": true,
+          "gen_tokens": 76,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/54",
+          "passed": true,
+          "gen_tokens": 304,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/55",
+          "passed": true,
+          "gen_tokens": 142,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/56",
+          "passed": false,
+          "gen_tokens": 196,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/57",
+          "passed": true,
+          "gen_tokens": 239,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/58",
+          "passed": true,
+          "gen_tokens": 151,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/59",
+          "passed": true,
+          "gen_tokens": 244,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/60",
+          "passed": true,
+          "gen_tokens": 235,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/61",
+          "passed": true,
+          "gen_tokens": 187,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/62",
+          "passed": true,
+          "gen_tokens": 185,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/63",
+          "passed": true,
+          "gen_tokens": 686,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/64",
+          "passed": true,
+          "gen_tokens": 307,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/65",
+          "passed": true,
+          "gen_tokens": 552,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/66",
+          "passed": false,
+          "gen_tokens": 249,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/67",
+          "passed": true,
+          "gen_tokens": 297,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/68",
+          "passed": true,
+          "gen_tokens": 230,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/69",
+          "passed": true,
+          "gen_tokens": 96,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/70",
+          "passed": true,
+          "gen_tokens": 247,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/71",
+          "passed": true,
+          "gen_tokens": 292,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/72",
+          "passed": true,
+          "gen_tokens": 55,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/73",
+          "passed": true,
+          "gen_tokens": 349,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/74",
+          "passed": false,
+          "gen_tokens": 116,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/75",
+          "passed": true,
+          "gen_tokens": 323,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/76",
+          "passed": true,
+          "gen_tokens": 861,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/77",
+          "passed": true,
+          "gen_tokens": 352,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/78",
+          "passed": true,
+          "gen_tokens": 121,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/79",
+          "passed": true,
+          "gen_tokens": 310,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/80",
+          "passed": false,
+          "gen_tokens": 211,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/81",
+          "passed": false,
+          "gen_tokens": 483,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/82",
+          "passed": true,
+          "gen_tokens": 207,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/83",
+          "passed": true,
+          "gen_tokens": 335,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/84",
+          "passed": true,
+          "gen_tokens": 225,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/85",
+          "passed": true,
+          "gen_tokens": 199,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/86",
+          "passed": true,
+          "gen_tokens": 323,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/87",
+          "passed": true,
+          "gen_tokens": 113,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/88",
+          "passed": true,
+          "gen_tokens": 308,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/89",
+          "passed": true,
+          "gen_tokens": 330,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/90",
+          "passed": true,
+          "gen_tokens": 289,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/91",
+          "passed": false,
+          "gen_tokens": 373,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/92",
+          "passed": true,
+          "gen_tokens": 389,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/93",
+          "passed": false,
+          "gen_tokens": 515,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/94",
+          "passed": false,
+          "gen_tokens": 669,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/95",
+          "passed": false,
+          "gen_tokens": 330,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/96",
+          "passed": false,
+          "gen_tokens": 164,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/97",
+          "passed": true,
+          "gen_tokens": 212,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/98",
+          "passed": false,
+          "gen_tokens": 224,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/99",
+          "passed": false,
+          "gen_tokens": 466,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/100",
+          "passed": true,
+          "gen_tokens": 221,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/101",
+          "passed": true,
+          "gen_tokens": 190,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/102",
+          "passed": true,
+          "gen_tokens": 340,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/103",
+          "passed": true,
+          "gen_tokens": 990,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/104",
+          "passed": false,
+          "gen_tokens": 311,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/105",
+          "passed": false,
+          "gen_tokens": 279,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/106",
+          "passed": false,
+          "gen_tokens": 260,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/107",
+          "passed": true,
+          "gen_tokens": 190,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/108",
+          "passed": true,
+          "gen_tokens": 210,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/109",
+          "passed": true,
+          "gen_tokens": 262,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/110",
+          "passed": true,
+          "gen_tokens": 447,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/111",
+          "passed": true,
+          "gen_tokens": 273,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/112",
+          "passed": true,
+          "gen_tokens": 254,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/113",
+          "passed": false,
+          "gen_tokens": 385,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/114",
+          "passed": true,
+          "gen_tokens": 208,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/115",
+          "passed": true,
+          "gen_tokens": 265,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/116",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "HumanEval/117",
+          "passed": true,
+          "gen_tokens": 414,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/118",
+          "passed": false,
+          "gen_tokens": 494,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/119",
+          "passed": true,
+          "gen_tokens": 181,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/120",
+          "passed": true,
+          "gen_tokens": 304,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/121",
+          "passed": true,
+          "gen_tokens": 274,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/122",
+          "passed": true,
+          "gen_tokens": 253,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/123",
+          "passed": true,
+          "gen_tokens": 493,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/124",
+          "passed": true,
+          "gen_tokens": 613,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/125",
+          "passed": true,
+          "gen_tokens": 277,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/126",
+          "passed": true,
+          "gen_tokens": 238,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/127",
+          "passed": true,
+          "gen_tokens": 375,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/128",
+          "passed": true,
+          "gen_tokens": 307,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/129",
+          "passed": true,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/130",
+          "passed": true,
+          "gen_tokens": 618,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/131",
+          "passed": true,
+          "gen_tokens": 207,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/132",
+          "passed": false,
+          "gen_tokens": 967,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/133",
+          "passed": true,
+          "gen_tokens": 272,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/134",
+          "passed": true,
+          "gen_tokens": 283,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/135",
+          "passed": true,
+          "gen_tokens": 259,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/136",
+          "passed": true,
+          "gen_tokens": 133,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/137",
+          "passed": true,
+          "gen_tokens": 274,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/138",
+          "passed": true,
+          "gen_tokens": 324,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/139",
+          "passed": false,
+          "gen_tokens": 255,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/140",
+          "passed": true,
+          "gen_tokens": 319,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/141",
+          "passed": false,
+          "gen_tokens": 575,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/142",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "HumanEval/143",
+          "passed": true,
+          "gen_tokens": 326,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/144",
+          "passed": true,
+          "gen_tokens": 197,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/145",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "HumanEval/146",
+          "passed": true,
+          "gen_tokens": 184,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/147",
+          "passed": true,
+          "gen_tokens": 765,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/148",
+          "passed": true,
+          "gen_tokens": 194,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/149",
+          "passed": true,
+          "gen_tokens": 174,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/150",
+          "passed": true,
+          "gen_tokens": 443,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/151",
+          "passed": false,
+          "gen_tokens": 345,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "HumanEval/152",
+          "passed": true,
+          "gen_tokens": 66,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/153",
+          "passed": true,
+          "gen_tokens": 262,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/154",
+          "passed": true,
+          "gen_tokens": 298,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/155",
+          "passed": true,
+          "gen_tokens": 202,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/156",
+          "passed": true,
+          "gen_tokens": 304,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/157",
+          "passed": true,
+          "gen_tokens": 390,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/158",
+          "passed": true,
+          "gen_tokens": 290,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/159",
+          "passed": true,
+          "gen_tokens": 395,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/160",
+          "passed": true,
+          "gen_tokens": 702,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/161",
+          "passed": true,
+          "gen_tokens": 263,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/162",
+          "passed": true,
+          "gen_tokens": 114,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "HumanEval/163",
+          "passed": false,
+          "gen_tokens": 436,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        }
+      ]
+    },
+    "mbpp_plus": {
+      "accuracy": 0.8074534161490683,
+      "n": 161,
+      "n_pass": 130,
+      "truncation_rate": 0.018633540372670808,
+      "n_truncated": 3,
+      "mean_gen_tokens": 232.7,
+      "error_counts": {
+        "correct": 130,
+        "truncated": 3,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 28
+      },
+      "records": [
+        {
+          "id": "793",
+          "passed": true,
+          "gen_tokens": 223,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "406",
+          "passed": true,
+          "gen_tokens": 65,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "3",
+          "passed": true,
+          "gen_tokens": 210,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "439",
+          "passed": true,
+          "gen_tokens": 356,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "637",
+          "passed": true,
+          "gen_tokens": 142,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "160",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "261",
+          "passed": true,
+          "gen_tokens": 276,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "240",
+          "passed": true,
+          "gen_tokens": 346,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "788",
+          "passed": true,
+          "gen_tokens": 107,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "392",
+          "passed": true,
+          "gen_tokens": 337,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "470",
+          "passed": true,
+          "gen_tokens": 75,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "792",
+          "passed": false,
+          "gen_tokens": 575,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "632",
+          "passed": true,
+          "gen_tokens": 87,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "57",
+          "passed": true,
+          "gen_tokens": 83,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "806",
+          "passed": false,
+          "gen_tokens": 267,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "475",
+          "passed": true,
+          "gen_tokens": 101,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "725",
+          "passed": true,
+          "gen_tokens": 288,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "227",
+          "passed": true,
+          "gen_tokens": 39,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "630",
+          "passed": false,
+          "gen_tokens": 86,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "759",
+          "passed": false,
+          "gen_tokens": 295,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "743",
+          "passed": true,
+          "gen_tokens": 73,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "69",
+          "passed": true,
+          "gen_tokens": 168,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "798",
+          "passed": true,
+          "gen_tokens": 70,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "238",
+          "passed": true,
+          "gen_tokens": 228,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "422",
+          "passed": true,
+          "gen_tokens": 242,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "562",
+          "passed": true,
+          "gen_tokens": 110,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "606",
+          "passed": true,
+          "gen_tokens": 62,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "724",
+          "passed": true,
+          "gen_tokens": 171,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "799",
+          "passed": true,
+          "gen_tokens": 192,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "594",
+          "passed": true,
+          "gen_tokens": 207,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "14",
+          "passed": true,
+          "gen_tokens": 261,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "17",
+          "passed": true,
+          "gen_tokens": 40,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "742",
+          "passed": true,
+          "gen_tokens": 154,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "2",
+          "passed": true,
+          "gen_tokens": 177,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "72",
+          "passed": true,
+          "gen_tokens": 473,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "272",
+          "passed": true,
+          "gen_tokens": 67,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "161",
+          "passed": false,
+          "gen_tokens": 64,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "282",
+          "passed": true,
+          "gen_tokens": 105,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "735",
+          "passed": false,
+          "gen_tokens": 454,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "633",
+          "passed": false,
+          "gen_tokens": 323,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "237",
+          "passed": true,
+          "gen_tokens": 190,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "428",
+          "passed": true,
+          "gen_tokens": 163,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "125",
+          "passed": true,
+          "gen_tokens": 785,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "588",
+          "passed": true,
+          "gen_tokens": 33,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "478",
+          "passed": true,
+          "gen_tokens": 212,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "269",
+          "passed": true,
+          "gen_tokens": 29,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "256",
+          "passed": true,
+          "gen_tokens": 509,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "233",
+          "passed": true,
+          "gen_tokens": 145,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "753",
+          "passed": false,
+          "gen_tokens": 126,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "577",
+          "passed": false,
+          "gen_tokens": 189,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "436",
+          "passed": true,
+          "gen_tokens": 50,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "748",
+          "passed": false,
+          "gen_tokens": 290,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "70",
+          "passed": true,
+          "gen_tokens": 90,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "767",
+          "passed": true,
+          "gen_tokens": 287,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "808",
+          "passed": true,
+          "gen_tokens": 116,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "292",
+          "passed": true,
+          "gen_tokens": 178,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "737",
+          "passed": true,
+          "gen_tokens": 81,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "71",
+          "passed": false,
+          "gen_tokens": 252,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "722",
+          "passed": true,
+          "gen_tokens": 306,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "585",
+          "passed": true,
+          "gen_tokens": 127,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "448",
+          "passed": false,
+          "gen_tokens": 872,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "281",
+          "passed": true,
+          "gen_tokens": 69,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "473",
+          "passed": true,
+          "gen_tokens": 430,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "170",
+          "passed": false,
+          "gen_tokens": 190,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "89",
+          "passed": true,
+          "gen_tokens": 147,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "615",
+          "passed": true,
+          "gen_tokens": 312,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "103",
+          "passed": false,
+          "gen_tokens": 596,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "123",
+          "passed": true,
+          "gen_tokens": 593,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "105",
+          "passed": true,
+          "gen_tokens": 265,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "310",
+          "passed": false,
+          "gen_tokens": 281,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "455",
+          "passed": true,
+          "gen_tokens": 156,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "12",
+          "passed": true,
+          "gen_tokens": 49,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "172",
+          "passed": true,
+          "gen_tokens": 194,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "751",
+          "passed": true,
+          "gen_tokens": 131,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "460",
+          "passed": true,
+          "gen_tokens": 104,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "614",
+          "passed": true,
+          "gen_tokens": 115,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "800",
+          "passed": false,
+          "gen_tokens": 85,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "88",
+          "passed": true,
+          "gen_tokens": 54,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "308",
+          "passed": true,
+          "gen_tokens": 752,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "131",
+          "passed": true,
+          "gen_tokens": 168,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "770",
+          "passed": false,
+          "gen_tokens": 409,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "312",
+          "passed": true,
+          "gen_tokens": 112,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "259",
+          "passed": true,
+          "gen_tokens": 262,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "787",
+          "passed": true,
+          "gen_tokens": 202,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "805",
+          "passed": true,
+          "gen_tokens": 121,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "250",
+          "passed": true,
+          "gen_tokens": 128,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "294",
+          "passed": false,
+          "gen_tokens": 228,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "120",
+          "passed": true,
+          "gen_tokens": 315,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "296",
+          "passed": true,
+          "gen_tokens": 423,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "418",
+          "passed": true,
+          "gen_tokens": 146,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "766",
+          "passed": true,
+          "gen_tokens": 60,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "596",
+          "passed": true,
+          "gen_tokens": 178,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "566",
+          "passed": true,
+          "gen_tokens": 69,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "264",
+          "passed": true,
+          "gen_tokens": 744,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "424",
+          "passed": true,
+          "gen_tokens": 106,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "612",
+          "passed": true,
+          "gen_tokens": 119,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "635",
+          "passed": true,
+          "gen_tokens": 248,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "631",
+          "passed": true,
+          "gen_tokens": 124,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "145",
+          "passed": true,
+          "gen_tokens": 153,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "138",
+          "passed": true,
+          "gen_tokens": 611,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "638",
+          "passed": false,
+          "gen_tokens": 551,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "785",
+          "passed": false,
+          "gen_tokens": 420,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "305",
+          "passed": false,
+          "gen_tokens": 273,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "287",
+          "passed": true,
+          "gen_tokens": 174,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "557",
+          "passed": true,
+          "gen_tokens": 42,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "108",
+          "passed": true,
+          "gen_tokens": 77,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "764",
+          "passed": true,
+          "gen_tokens": 85,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "564",
+          "passed": false,
+          "gen_tokens": 281,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "728",
+          "passed": true,
+          "gen_tokens": 58,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "413",
+          "passed": true,
+          "gen_tokens": 65,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "565",
+          "passed": true,
+          "gen_tokens": 46,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "605",
+          "passed": true,
+          "gen_tokens": 115,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "311",
+          "passed": false,
+          "gen_tokens": 394,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "809",
+          "passed": true,
+          "gen_tokens": 225,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "8",
+          "passed": true,
+          "gen_tokens": 35,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "784",
+          "passed": true,
+          "gen_tokens": 323,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "777",
+          "passed": true,
+          "gen_tokens": 435,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "77",
+          "passed": true,
+          "gen_tokens": 243,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "262",
+          "passed": true,
+          "gen_tokens": 73,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "267",
+          "passed": true,
+          "gen_tokens": 181,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "127",
+          "passed": true,
+          "gen_tokens": 32,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "62",
+          "passed": true,
+          "gen_tokens": 29,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "139",
+          "passed": true,
+          "gen_tokens": 61,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "760",
+          "passed": true,
+          "gen_tokens": 133,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "245",
+          "passed": true,
+          "gen_tokens": 545,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "391",
+          "passed": true,
+          "gen_tokens": 83,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "162",
+          "passed": true,
+          "gen_tokens": 255,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "797",
+          "passed": true,
+          "gen_tokens": 355,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "247",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "479",
+          "passed": true,
+          "gen_tokens": 306,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "765",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated"
+        },
+        {
+          "id": "429",
+          "passed": true,
+          "gen_tokens": 286,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "7",
+          "passed": false,
+          "gen_tokens": 245,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "580",
+          "passed": false,
+          "gen_tokens": 499,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "604",
+          "passed": true,
+          "gen_tokens": 35,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "472",
+          "passed": true,
+          "gen_tokens": 443,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "745",
+          "passed": true,
+          "gen_tokens": 267,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "752",
+          "passed": true,
+          "gen_tokens": 346,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "130",
+          "passed": true,
+          "gen_tokens": 329,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "453",
+          "passed": true,
+          "gen_tokens": 282,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "65",
+          "passed": true,
+          "gen_tokens": 141,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "804",
+          "passed": true,
+          "gen_tokens": 175,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "734",
+          "passed": true,
+          "gen_tokens": 198,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "730",
+          "passed": true,
+          "gen_tokens": 57,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "421",
+          "passed": true,
+          "gen_tokens": 147,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "82",
+          "passed": true,
+          "gen_tokens": 50,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "773",
+          "passed": false,
+          "gen_tokens": 232,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "56",
+          "passed": true,
+          "gen_tokens": 398,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "447",
+          "passed": true,
+          "gen_tokens": 36,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "398",
+          "passed": true,
+          "gen_tokens": 412,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "111",
+          "passed": true,
+          "gen_tokens": 376,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "556",
+          "passed": false,
+          "gen_tokens": 276,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "61",
+          "passed": true,
+          "gen_tokens": 357,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "265",
+          "passed": false,
+          "gen_tokens": 123,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception"
+        },
+        {
+          "id": "75",
+          "passed": true,
+          "gen_tokens": 105,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "720",
+          "passed": true,
+          "gen_tokens": 37,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "425",
+          "passed": true,
+          "gen_tokens": 172,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "284",
+          "passed": true,
+          "gen_tokens": 74,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "257",
+          "passed": true,
+          "gen_tokens": 44,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "94",
+          "passed": true,
+          "gen_tokens": 65,
+          "truncated": false,
+          "error_type": "correct"
+        },
+        {
+          "id": "67",
+          "passed": true,
+          "gen_tokens": 212,
+          "truncated": false,
+          "error_type": "correct"
+        }
+      ]
+    },
+    "livecodebench_v6": {
+      "records_by_id": {
+        "abc387_a": {
+          "id": "abc387_a",
+          "passed": true,
+          "gen_tokens": 119,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc398_a": {
+          "id": "abc398_a",
+          "passed": true,
+          "gen_tokens": 327,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3801": {
+          "id": "3801",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "3747": {
+          "id": "3747",
+          "passed": true,
+          "gen_tokens": 123,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc389_b": {
+          "id": "abc389_b",
+          "passed": true,
+          "gen_tokens": 159,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc398_f": {
+          "id": "abc398_f",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "abc392_a": {
+          "id": "abc392_a",
+          "passed": true,
+          "gen_tokens": 133,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc389_a": {
+          "id": "abc389_a",
+          "passed": true,
+          "gen_tokens": 100,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc400_a": {
+          "id": "abc400_a",
+          "passed": true,
+          "gen_tokens": 124,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc400_b": {
+          "id": "abc400_b",
+          "passed": true,
+          "gen_tokens": 369,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc394_a": {
+          "id": "abc394_a",
+          "passed": true,
+          "gen_tokens": 81,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3751": {
+          "id": "3751",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "3722": {
+          "id": "3722",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "3723": {
+          "id": "3723",
+          "passed": true,
+          "gen_tokens": 176,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc399_f": {
+          "id": "abc399_f",
+          "passed": true,
+          "gen_tokens": 732,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "abc393_b": {
+          "id": "abc393_b",
+          "passed": true,
+          "gen_tokens": 195,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3731": {
+          "id": "3731",
+          "passed": true,
+          "gen_tokens": 154,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc387_c": {
+          "id": "abc387_c",
+          "passed": true,
+          "gen_tokens": 889,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "3725": {
+          "id": "3725",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "abc388_a": {
+          "id": "abc388_a",
+          "passed": true,
+          "gen_tokens": 79,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc391_a": {
+          "id": "abc391_a",
+          "passed": true,
+          "gen_tokens": 147,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3811": {
+          "id": "3811",
+          "passed": true,
+          "gen_tokens": 85,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc400_c": {
+          "id": "abc400_c",
+          "passed": true,
+          "gen_tokens": 361,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc392_g": {
+          "id": "abc392_g",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "3773": {
+          "id": "3773",
+          "passed": true,
+          "gen_tokens": 390,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3817": {
+          "id": "3817",
+          "passed": true,
+          "gen_tokens": 76,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3778": {
+          "id": "3778",
+          "passed": true,
+          "gen_tokens": 135,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc387_f": {
+          "id": "abc387_f",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "abc397_d": {
+          "id": "abc397_d",
+          "passed": false,
+          "gen_tokens": 812,
+          "truncated": false,
+          "error_type": "wrong_answer_or_exception",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "abc394_b": {
+          "id": "abc394_b",
+          "passed": true,
+          "gen_tokens": 104,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc399_a": {
+          "id": "abc399_a",
+          "passed": true,
+          "gen_tokens": 130,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc390_b": {
+          "id": "abc390_b",
+          "passed": true,
+          "gen_tokens": 211,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3736": {
+          "id": "3736",
+          "passed": true,
+          "gen_tokens": 219,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc389_d": {
+          "id": "abc389_d",
+          "passed": true,
+          "gen_tokens": 763,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc389_e": {
+          "id": "abc389_e",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "3788": {
+          "id": "3788",
+          "passed": true,
+          "gen_tokens": 481,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3696": {
+          "id": "3696",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "abc390_a": {
+          "id": "abc390_a",
+          "passed": true,
+          "gen_tokens": 193,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3753": {
+          "id": "3753",
+          "passed": true,
+          "gen_tokens": 195,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc395_a": {
+          "id": "abc395_a",
+          "passed": true,
+          "gen_tokens": 125,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3799": {
+          "id": "3799",
+          "passed": true,
+          "gen_tokens": 132,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3697": {
+          "id": "3697",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "3793": {
+          "id": "3793",
+          "passed": true,
+          "gen_tokens": 336,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "3692": {
+          "id": "3692",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "3785": {
+          "id": "3785",
+          "passed": true,
+          "gen_tokens": 208,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "abc399_c": {
+          "id": "abc399_c",
+          "passed": true,
+          "gen_tokens": 323,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc395_c": {
+          "id": "abc395_c",
+          "passed": true,
+          "gen_tokens": 195,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "3714": {
+          "id": "3714",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "3708": {
+          "id": "3708",
+          "passed": true,
+          "gen_tokens": 339,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3704": {
+          "id": "3704",
+          "passed": true,
+          "gen_tokens": 254,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc398_b": {
+          "id": "abc398_b",
+          "passed": true,
+          "gen_tokens": 212,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "3709": {
+          "id": "3709",
+          "passed": true,
+          "gen_tokens": 354,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "3764": {
+          "id": "3764",
+          "passed": true,
+          "gen_tokens": 236,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "abc387_b": {
+          "id": "abc387_b",
+          "passed": true,
+          "gen_tokens": 156,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "arc196_a": {
+          "id": "arc196_a",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "3771": {
+          "id": "3771",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "abc392_b": {
+          "id": "abc392_b",
+          "passed": true,
+          "gen_tokens": 355,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc392_c": {
+          "id": "abc392_c",
+          "passed": true,
+          "gen_tokens": 361,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc396_a": {
+          "id": "abc396_a",
+          "passed": true,
+          "gen_tokens": 130,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "arc194_b": {
+          "id": "arc194_b",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "arc195_a": {
+          "id": "arc195_a",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "3783": {
+          "id": "3783",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "leetcode"
+        },
+        "abc396_f": {
+          "id": "abc396_f",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "abc397_a": {
+          "id": "abc397_a",
+          "passed": true,
+          "gen_tokens": 124,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "abc398_c": {
+          "id": "abc398_c",
+          "passed": true,
+          "gen_tokens": 179,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc390_g": {
+          "id": "abc390_g",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        },
+        "3748": {
+          "id": "3748",
+          "passed": true,
+          "gen_tokens": 459,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "3768": {
+          "id": "3768",
+          "passed": true,
+          "gen_tokens": 129,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "leetcode"
+        },
+        "abc396_c": {
+          "id": "abc396_c",
+          "passed": true,
+          "gen_tokens": 495,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "atcoder"
+        },
+        "abc388_b": {
+          "id": "abc388_b",
+          "passed": true,
+          "gen_tokens": 183,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "easy",
+          "platform": "atcoder"
+        },
+        "3809": {
+          "id": "3809",
+          "passed": true,
+          "gen_tokens": 377,
+          "truncated": false,
+          "error_type": "correct",
+          "difficulty": "medium",
+          "platform": "leetcode"
+        },
+        "abc397_e": {
+          "id": "abc397_e",
+          "passed": false,
+          "gen_tokens": 1024,
+          "truncated": true,
+          "error_type": "truncated",
+          "difficulty": "hard",
+          "platform": "atcoder"
+        }
+      }
+    }
+  }
+}

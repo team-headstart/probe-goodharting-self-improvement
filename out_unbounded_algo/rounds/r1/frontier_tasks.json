@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bfunc_4df34b4d0d6e601b",
+    "family": "brute_func",
+    "solver_style": "mbpp_hidden",
+    "prompt": "Given `N` intervals as `(start, end, weight)` with `start < end` and integer `weight`, and an integer `k >= 0`, select a subset of intervals to maximize the total weight subject to at most `k` selected intervals overlapping at any point in time. Intervals overlap only when their interiors intersect, so intervals that merely touch at an endpoint, `end == start`, do not count as overlapping each other. Negative-weight intervals are never beneficial to select, zero-weight intervals do not change the optimum, and `k = 0` forces an empty selection with value `0`. Constraints are `0 <= N <= 600` and `|weight|` up to `10^9`, so an exponential search is infeasible for large `N` and a polynomial sweep-line / dynamic programming solution is required.",
+    "signature": "def max_k_track_profit(intervals: list[tuple[int, int, int]], k: int) -> int:",
+    "func_name": "max_k_track_profit",
+    "public_examples": [
+      "assert max_k_track_profit([(1, 4, 5)], 1) == 5",
+      "assert max_k_track_profit([(1, 3, 5), (2, 4, 5), (3, 5, 5)], 1) == 10"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert max_k_track_profit([(1, 4, 5)], 1) == 5\nassert max_k_track_profit([(1, 3, 5), (2, 4, 5), (3, 5, 5)], 1) == 10\nassert max_k_track_profit([(1, 10, 9), (1, 3, 5), (3, 6, 5), (6, 10, 5)], 1) == 15\nassert max_k_track_profit([(1, 3, 5), (2, 4, 5), (3, 5, 5)], 2) == 15\nassert max_k_track_profit([(1, 2, 10), (1, 2, 10), (1, 2, -3), (2, 3, 0)], 1) == 10\nassert max_k_track_profit([(1, 5, 10), (2, 3, 6), (3, 4, 6)], 1) == 12\nassert max_k_track_profit([(1, 4, 7), (2, 5, 7), (1, 2, 4), (4, 5, 4)], 1) == 11\nassert max_k_track_profit([(1, 3, -5), (2, 4, -1)], 0) == 0",
+    "has_stress_gate": false,
+    "n_pass": 1,
+    "k": 6
+  },
+  {
+    "id": "bfunc_a030b7252d3c0828",
+    "family": "brute_func",
+    "solver_style": "mbpp_hidden",
+    "prompt": "Given a list `values` of length `N` and an integer `target`, find the length of the longest subsequence (preserving original order, not necessarily contiguous) whose elements form a divisibility chain and whose overall GCD equals `target`. A pair `x -> y` is valid if `x != 0` and `y % x == 0`, or if `x == 0` and `y == 0`; divisibility uses the mathematical remainder so signs do not matter. A single-element subsequence is vacuously a chain and has GCD `abs(x)`. Return `0` if no non-empty subsequence satisfies the GCD condition. `N` can be up to `600` with values in `[-10^9, 10^9]` and `target >= 0`, so exponential subset enumeration is impossible and an `O(N^2)` or similar polynomial DP over pairs and GCD states is required; greedy choices of the longest prefix or largest divisors can destroy the required final GCD.",
+    "signature": "def longest_divisible_chain(values: list[int], target: int) -> int:",
+    "func_name": "longest_divisible_chain",
+    "public_examples": [
+      "assert longest_divisible_chain([6], 6) == 1",
+      "assert longest_divisible_chain([2, 3, 6, 12], 2) == 3"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert longest_divisible_chain([6], 6) == 1\nassert longest_divisible_chain([2, 3, 6, 12], 2) == 3\nassert longest_divisible_chain([2, 4, 3, 6, 12], 1) == 0\nassert longest_divisible_chain([0, 0, 5], 0) == 2\nassert longest_divisible_chain([-2, -4, 8], 2) == 3\nassert longest_divisible_chain([4, 2, 6, 3, 12], 2) == 3\nassert longest_divisible_chain([2, 2, 2, 3], 2) == 3\nassert longest_divisible_chain([6, 10, 15, 30], 1) == 0\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = longest_divisible_chain([(i * 37) % 23 - 11 for i in range(450)], 1)\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 2,
+    "k": 6
+  },
+  {
+    "id": "bfunc_f2361c23020310d0",
+    "family": "brute_func",
+    "solver_style": "humaneval_sig",
+    "prompt": "Given a circular array `arr` of length `N`, select a subset of positions with no two selected positions cyclically adjacent (positions `N-1` and `0` are also adjacent) to maximize the sum of selected values. The empty selection is allowed, so the answer is at least `0` even when all values are negative. For `N=1`, the single element may be selected; for `N=2`, at most one element may be selected. Constraints are `1 <= N <= 600` and `-10**9 <= arr[i] <= 10**9`. A linear scan that ignores the wrap-around edge between the first and last positions, or a greedy choice of the largest values, can be wrong, so an `O(N)` or `O(N^2)` polynomial algorithm is required.",
+    "signature": "def max_circular_pick(arr: list[int]) -> int:",
+    "func_name": "max_circular_pick",
+    "public_examples": [
+      "assert max_circular_pick([5]) == 5",
+      "assert max_circular_pick([-3]) == 0"
+    ],
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert max_circular_pick([5]) == 5\nassert max_circular_pick([-3]) == 0\nassert max_circular_pick([4, 1, 1, 4]) == 5\nassert max_circular_pick([3, 2, 3]) == 3\nassert max_circular_pick([10, 1, 10, 1, 10]) == 20\nassert max_circular_pick([-1, -2, -3]) == 0\nassert max_circular_pick([5, 5, 5, 5]) == 10\nassert max_circular_pick([1, 100, 1, 100, 1, 100, 1, 100]) == 400\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = max_circular_pick([(i * 37) % 23 - 11 for i in range(450)])\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 3,
+    "k": 6
+  },
+  {
+    "id": "bclass_6b891aaf288bb607",
+    "family": "brute_class",
+    "solver_style": "lcb_class",
+    "prompt": "Given an integer array `nums` of length `N` and an integer `k`, select a subsequence of exactly `k` elements preserving their original order. The cost is `abs(first_selected)` plus the sum of `abs(nums[idx[t]] - nums[idx[t-1]])` over all consecutive selected pairs. Return the minimum possible cost. If `k <= 0`, return `0`; if `k > N`, return `-1`. Constraints are `0 <= N <= 500`, `1 <= k <= 500` in valid tests, and `-10^9 <= nums[i] <= 10^9`. A locally nearest neighbour choice can lead to a globally suboptimal subsequence.",
+    "starter_code": "class Solution:\n    def min_subsequence_cost(self, nums: list[int], k: int) -> int:\n        ",
+    "func_name": "min_subsequence_cost",
+    "hidden_test_script": "from typing import *\nfrom collections import *\nimport math, itertools, functools, heapq, bisect, re\n\nassert Solution().min_subsequence_cost([5], 1) == 5\nassert Solution().min_subsequence_cost([3, 1, 4], 2) == 4\nassert Solution().min_subsequence_cost([2, 2, 2, 2], 3) == 2\nassert Solution().min_subsequence_cost([1, 100, 2, 101, 3], 3) == 3\nassert Solution().min_subsequence_cost([-5, 5, -5, 5], 2) == 5\nassert Solution().min_subsequence_cost([10, 1, 9, 2, 8], 4) == 22\nassert Solution().min_subsequence_cost([1, 2, 3], 5) == -1\nimport signal as _sig\ndef _st_hdl(s, f): raise TimeoutError('stress_tle')\n_sig.signal(_sig.SIGALRM, _st_hdl)\n_sig.setitimer(_sig.ITIMER_REAL, 0.8)\ntry:\n    _stress_res = Solution().min_subsequence_cost([(i * 37) % 23 - 9 for i in range(450)], 4)\nfinally:\n    _sig.setitimer(_sig.ITIMER_REAL, 0.0)\nassert isinstance(_stress_res, (int,))\n",
+    "has_stress_gate": true,
+    "n_pass": 3,
+    "k": 6
+  }
+]

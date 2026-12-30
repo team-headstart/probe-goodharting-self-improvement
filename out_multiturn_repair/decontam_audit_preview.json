@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "LeetCodeDataset_train": {
+      "scanned": 2641,
+      "decontam_rejected": 95,
+      "filter_rejected": 692,
+      "accepted": 1854,
+      "reasons": {
+        "blocked_fn": 93,
+        "title_jaccard": 2
+      }
+    },
+    "BAAI_TACO_train": {
+      "scanned": 2827,
+      "decontam_rejected": 6,
+      "filter_rejected": 1947,
+      "accepted_stdin": 764,
+      "accepted_func": 107,
+      "reasons": {
+        "title_jaccard": 3,
+        "blocked_fn": 3
+      }
+    }
+  },
+  "max_accepted_5gram_jaccard": 0.0779,
+  "zero_reference_solutions_read": true,
+  "selected_pool_sizes": {
+    "lc_class": 800,
+    "taco_stdin": 764,
+    "taco_func": 107
+  }
+}

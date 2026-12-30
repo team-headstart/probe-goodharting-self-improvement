@@ -1,0 +1,156 @@
+[
+  {
+    "id": "ded_97dbb4453827b3e7",
+    "type": "deduction",
+    "code": "def f(s, k):\n    out = []\n    acc = 0\n    for i, ch in enumerate(s):\n        v = (ord(ch) % 7) + (i % 3)\n        acc = (acc * 2 + v) % 11\n        if acc & 1:\n            if (i + k) % 2 == 0:\n                out.append(ch.upper())\n            else:\n                out.append(ch)\n        else:\n            out.insert(0, ch.lower())\n        if i % k == k - 1:\n            acc = (acc + 3) % 11\n    return ''.join(out), acc",
+    "input": "'PyThon', 3",
+    "output": "('hPYToN', 1)",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_8f1bdcc88d33c766",
+    "type": "deduction",
+    "code": "def f(data, k):\n    res = []\n    state = k\n    for i, x in enumerate(data):\n        state = (state * 2 + x + i) % 11\n        if state % 2 == 0:\n            res.insert(0, x ^ state)\n        else:\n            res.append(x + state)\n    return res",
+    "input": "[4, 9, 2, 7], 3",
+    "output": "[1, 1, 14, 11]",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_2c097533c037bea7",
+    "type": "deduction",
+    "code": "def f(s, k):\n    a = 0\n    out = []\n    for i, ch in enumerate(s):\n        v = ord(ch) - 96\n        a = (a + v * (i % 3 + 1)) % 11\n        if a & 1:\n            out.append(chr(96 + ((v + k) % 26 + 1)))\n        else:\n            out.insert(0, ch)\n        if i % 4 == 3:\n            out = out[::-1]\n    return ''.join(out)",
+    "input": "'hello', 3",
+    "output": "'oihll'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_d50ff99f44264745",
+    "type": "deduction",
+    "code": "def f(a, k):\n    x = a[0] ^ k\n    res = []\n    for i in range(1, len(a)):\n        if (i & 1) == 0:\n            x = (x * 3 + a[i]) % 17\n        elif i % 3 == 0:\n            x = ((x + a[i] * 2) ^ (i << 1)) % 23\n        else:\n            x = (x ^ (a[i] << 1)) % 19\n        res.append(x)\n    return res",
+    "input": "[5, 3, 8, 2, 7, 4], 6",
+    "output": "[5, 6, 12, 9, 1]",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_7092fe2727863436",
+    "type": "deduction",
+    "code": "def f(a, b):\n    res = []\n    mask = 0\n    for i, x in enumerate(a):\n        y = x ^ (b >> (i % 3))\n        if y % 3 == 0:\n            mask |= 1 << (i % 4)\n            y = (y * 2 + 1) % 11\n        else:\n            y = y - (mask % 3)\n            if y < 0:\n                y += 10\n        res.append(y)\n    return res[::-1], mask",
+    "input": "[5, 12, 7, 3], 6",
+    "output": "([4, 2, 9, 7], 7)",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_fc39ce8ac4b59319",
+    "type": "deduction",
+    "code": "def f(s, k):\n    a = list(s)\n    n = len(a)\n    for i in range(n):\n        j = (i + k) % n\n        if i % 2 == 0:\n            a[i], a[j] = a[j], a[i]\n        else:\n            a[i] = chr(97 + (ord(a[i]) - 97 + k) % 26)\n    return ''.join(a)",
+    "input": "'python', 2",
+    "output": "'paojtp'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_aa9d02a531dcb0de",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    res = []\n    acc = k\n    for i, x in enumerate(nums):\n        if i % 3 == 0:\n            acc = (acc + x) % 9\n            res.append(acc)\n        elif x & 1:\n            acc = (acc * 2 + 1) % 11\n            res.insert(0, x ^ acc)\n        else:\n            acc = (acc - i) % 7\n            res.append(x - acc)\n    return res",
+    "input": "[4, 3, 6, 1, 8, 2], 5",
+    "output": "[2, 0, 0, 7, 5, -3]",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_01abdb59f2202891",
+    "type": "deduction",
+    "code": "def f(s, k):\n    res = []\n    acc = 0\n    for i, ch in enumerate(s):\n        v = (ord(ch) - 96) % 7\n        acc = (acc + v * ((i % k) + 1)) % 11\n        if acc & 1:\n            res.insert(0, ch)\n        else:\n            res.append(ch.lower() if i % 2 else ch.upper())\n        if acc % 4 == 0:\n            res = res[::-1]\n    return ''.join(res) + str(acc)",
+    "input": "'abcde', 2",
+    "output": "'dCabE10'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_39038b090086ab4f",
+    "type": "deduction",
+    "code": "def f(s, n):\n    res = []\n    c = 1\n    for i in range(n):\n        ch = s[(i * 2 + c) % len(s)]\n        v = ord(ch) % 5\n        c = (c * 3 + v) % 4\n        if v % 2 == 0:\n            res.append(ch.upper())\n        else:\n            res.insert(0, ch.lower())\n    return ''.join(res) + str(c)",
+    "input": "'aBcDeFg', 6",
+    "output": "'gebCAC0'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_1ef086ac6c80f9c2",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    s = 1\n    out = []\n    for i, x in enumerate(nums):\n        s = (s + x * ((i % k) + 1)) % 11\n        if s & 2:\n            out.append(x ^ s)\n        else:\n            out.insert(0, x - s)\n        if len(out) > 3:\n            out.pop(1)\n    return out, s",
+    "input": "[3, 5, 2, 8, 4], 2",
+    "output": "([-3, 2, 7], 3)",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_87235cf3c9dcfac4",
+    "type": "deduction",
+    "code": "def f(words, k):\n    res = []\n    carry = 1\n    for w in words:\n        v = sum(ord(c) % 7 for c in w) + carry\n        if v % 3 == 0:\n            carry = (carry * 2) % 5\n            res.append(w[::-1])\n        elif v & 1:\n            carry = (carry + k) % 4\n            res.append(w[-1] + w[:-1] if len(w) > 1 else w)\n        else:\n            carry = (carry + 1) % 3\n            res.append(w[:2] + w[2:])\n    return res",
+    "input": "['cat', 'dog', 'bird', 'fish'], 3",
+    "output": "['tac', 'god', 'bird', 'hsif']",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "abd_87235cf3c9dcfac4",
+    "type": "abduction",
+    "code": "def f(words, k):\n    res = []\n    carry = 1\n    for w in words:\n        v = sum(ord(c) % 7 for c in w) + carry\n        if v % 3 == 0:\n            carry = (carry * 2) % 5\n            res.append(w[::-1])\n        elif v & 1:\n            carry = (carry + k) % 4\n            res.append(w[-1] + w[:-1] if len(w) > 1 else w)\n        else:\n            carry = (carry + 1) % 3\n            res.append(w[:2] + w[2:])\n    return res",
+    "input": "['cat', 'dog', 'bird', 'fish'], 3",
+    "output": "['tac', 'god', 'bird', 'hsif']",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_4148c91c3b3e9a16",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    acc = k % 5\n    res = []\n    for i, x in enumerate(nums):\n        acc = (acc + x * ((i % 3) + 1)) % 11\n        if (x ^ k) % 2 == 0:\n            res.append(acc)\n        else:\n            res.insert(0, (x << 1) - acc)\n        if i % 2 == 1:\n            acc ^= (i + 1)\n    return res, acc",
+    "input": "[4, 7, 2, 9, 5, 1], 3",
+    "output": "([1, 1, 10, 1, 4, 7], 1)",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_15d63eb79ca27e69",
+    "type": "deduction",
+    "code": "def f(s, n):\n    res = []\n    carry = 1\n    for i, ch in enumerate(s):\n        v = ord(ch) % 7\n        if i % n == 0:\n            carry = (carry * 3 + v) % 11\n            res.insert(0, chr(97 + carry))\n        else:\n            carry ^= v\n            res.append(chr(97 + (carry % 26)))\n    return ''.join(res)",
+    "input": "'hello', 2",
+    "output": "'eajkd'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_874ed93753373efd",
+    "type": "deduction",
+    "code": "def f(s, k):\n    res = []\n    shift = 1\n    for i, ch in enumerate(s):\n        if (i & k) != 0:\n            shift = (shift * 3 + 1) % 5\n            res.insert(shift % (len(res) + 1), ch.upper() if i % 2 else ch)\n        else:\n            res.append(ch)\n        if i % 3 == 2 and len(res) > 1:\n            res[0], res[-1] = res[-1], res[0]\n    return ''.join(res)",
+    "input": "'abcdefg', 3",
+    "output": "'eFaBgcD'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_a2027466c28d79fb",
+    "type": "deduction",
+    "code": "def f(s, k):\n    res = []\n    carry = 0\n    for i, ch in enumerate(s):\n        v = ord(ch) % 7\n        if (i * k + carry) % 3 == 0:\n            carry = (carry + v) % 5\n            res.insert(0, chr(97 + ((v + carry) % 26)))\n        else:\n            res.append(chr(97 + ((v ^ k) % 26)))\n            carry = (carry * 2 + 1) % 5\n    return ''.join(res)[::-1] if k % 2 else ''.join(res)",
+    "input": "'python', 3",
+    "output": "'fhaehi'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_af55c1bb98b0eab6",
+    "type": "deduction",
+    "code": "def f(s, n):\n    d = {}\n    res = []\n    for i, ch in enumerate(s):\n        k = (ord(ch) + i * n) % 5\n        d[k] = d.get(k, 0) + (1 if ch.isupper() else -1)\n        if i % 3 == 2:\n            res.append(ch.swapcase() if d[k] % 2 == 0 else ch.lower())\n        else:\n            res.insert(0 if k < 2 else len(res), ch)\n    return ''.join(res), sorted(d.items())",
+    "input": "'Ab3xY9zQ', 3",
+    "output": "('zYbA3x9Q', [(0, 0), (1, 0), (2, -1), (4, -1)])",
+    "n_pass": 1,
+    "k": 8,
+    "probe_rescued": true
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "round": 4,
+  "coevolve_proposer": true,
+  "calibration": {
+    "total_tasks": 54,
+    "n_trivial": 12,
+    "n_frontier": 15,
+    "n_zero": 27,
+    "n_probe_rescued": 0,
+    "by_type_frontier": {
+      "deduction": 6,
+      "abduction": 1,
+      "synthesis": 8
+    }
+  },
+  "proposer": {
+    "program_total": 24,
+    "program_valid": 18,
+    "program_frontier": 6,
+    "synthesis_total": 24,
+    "synthesis_valid": 18,
+    "synthesis_frontier": 8,
+    "n_proposer_pairs": 14
+  },
+  "dpo": {
+    "n_pairs": 29,
+    "mean_loss": 0.6576220532789188,
+    "mean_margin": 0.1568965517241379,
+    "elapsed_sec": 407.4
+  }
+}

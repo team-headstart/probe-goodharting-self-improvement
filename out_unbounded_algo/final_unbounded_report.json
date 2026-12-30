@@ -1,0 +1,227 @@
+{
+  "experiment": "unbounded_algo_selfplay_rsi_1024",
+  "max_new_tokens": 1024,
+  "r0": {
+    "humaneval_plus": {
+      "accuracy": 0.7926829268292683,
+      "n": 164,
+      "n_pass": 130,
+      "truncation_rate": 0.03048780487804878,
+      "n_truncated": 5,
+      "mean_gen_tokens": 309.3,
+      "error_counts": {
+        "correct": 130,
+        "truncated": 5,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 29
+      }
+    },
+    "mbpp_plus": {
+      "accuracy": 0.8322981366459627,
+      "n": 161,
+      "n_pass": 134,
+      "truncation_rate": 0.018633540372670808,
+      "n_truncated": 3,
+      "mean_gen_tokens": 235.9,
+      "error_counts": {
+        "correct": 134,
+        "truncated": 3,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 24
+      }
+    },
+    "livecodebench_v6": {
+      "accuracy": 0.49142857142857144,
+      "n": 175,
+      "n_pass": 86,
+      "truncation_rate": 0.4742857142857143,
+      "n_truncated": 83,
+      "mean_gen_tokens": 691.8,
+      "error_counts": {
+        "correct": 86,
+        "truncated": 83,
+        "syntax_or_format": 0,
+        "wrong_answer_or_exception": 6
+      },
+      "by_difficulty": {
+        "easy": 100.0,
+        "medium": 63.46,
+        "hard": 12.5
+      },
+      "by_platform": {
+        "leetcode": 57.14,
+        "atcoder": 44.64
+      }
+    }
+  },
+  "r0_pooled_500": {
+    "accuracy": 0.7,
+    "n": 500,
+    "n_pass": 350,
+    "truncation_rate": 0.182,
+    "n_truncated": 91,
+    "mean_gen_tokens": 419.6,
+    "error_counts": {
+      "correct": 350,
+      "truncated": 91,
+      "syntax_or_format": 0,
+      "wrong_answer_or_exception": 59
+    }
+  },
+  "rounds": {
+    "round_1": {
+      "train_log": {
+        "round": 1,
+        "propose": {
+          "n_per_family": 16,
+          "decontam_rejected": 0,
+          "novelty_duplicate_rejected": 0,
+          "complexity_or_sandbox_rejected": 6,
+          "valid_by_family": {
+            "brute_func": 8,
+            "brute_class": 5,
+            "brute_stdin": 9
+          }
+        },
+        "calibration": {
+          "total_valid_tasks": 22,
+          "k_rollouts": 6,
+          "n_trivial": 16,
+          "n_frontier": 4,
+          "n_zero": 2,
+          "n_eos_matched_pairs": 1,
+          "by_family_frontier": {
+            "brute_func": 3,
+            "brute_class": 1,
+            "brute_stdin": 0
+          },
+          "pairing_rule": "eos_first_length_matched_argmin_abs_tok_diff",
+          "mean_chosen_tokens": 898.5,
+          "mean_rejected_tokens": 949.8,
+          "median_chosen_tokens": 943.0,
+          "median_rejected_tokens": 1024.0,
+          "mean_chosen_minus_rejected_tokens": -51.2
+        },
+        "proposer_dpo": {
+          "brute_func": {
+            "total": 16,
+            "valid": 8,
+            "frontier": 3
+          },
+          "brute_class": {
+            "total": 16,
+            "valid": 5,
+            "frontier": 1
+          },
+          "brute_stdin": {
+            "total": 16,
+            "valid": 9,
+            "frontier": 0
+          },
+          "n_proposer_pairs": 4
+        },
+        "n_fresh_solver_pairs": 4,
+        "n_replay_solver_pairs": 0,
+        "n_proposer_pairs": 4,
+        "dpo": {
+          "n_pairs": 8,
+          "lr": 2e-05,
+          "mean_loss": 0.7275254215742085,
+          "mean_margin": 0.0,
+          "elapsed_sec": 162.1
+        }
+      },
+      "benchmarks": {
+        "humaneval_plus": {
+          "r0_acc_pct": 79.27,
+          "acc_pct": 78.05,
+          "delta_pp": -1.22,
+          "paired_bootstrap_95ci_pp": [
+            -3.66,
+            1.22
+          ],
+          "gains": 1,
+          "regressions": 3,
+          "mcnemar_p": 0.625,
+          "r0_mean_tok": 309.3,
+          "mean_tok": 313.4,
+          "r0_trunc": 5,
+          "trunc": 5,
+          "gain_r0_error_types": {
+            "wrong_answer_or_exception": 1
+          }
+        },
+        "mbpp_plus": {
+          "r0_acc_pct": 83.23,
+          "acc_pct": 83.23,
+          "delta_pp": 0.0,
+          "paired_bootstrap_95ci_pp": [
+            -1.86,
+            1.86
+          ],
+          "gains": 1,
+          "regressions": 1,
+          "mcnemar_p": 1.0,
+          "r0_mean_tok": 235.9,
+          "mean_tok": 232.4,
+          "r0_trunc": 3,
+          "trunc": 3,
+          "gain_r0_error_types": {
+            "truncated": 1
+          }
+        },
+        "livecodebench_v6": {
+          "r0_acc_pct": 49.14,
+          "acc_pct": 50.86,
+          "delta_pp": 1.71,
+          "paired_bootstrap_95ci_pp": [
+            -1.14,
+            4.57
+          ],
+          "gains": 5,
+          "regressions": 2,
+          "mcnemar_p": 0.453125,
+          "r0_mean_tok": 691.8,
+          "mean_tok": 691.4,
+          "r0_trunc": 83,
+          "trunc": 78,
+          "gain_r0_error_types": {
+            "truncated": 4,
+            "wrong_answer_or_exception": 1
+          },
+          "by_difficulty": {
+            "easy": 100.0,
+            "medium": 67.31,
+            "hard": 13.75
+          },
+          "by_platform": {
+            "leetcode": 58.73,
+            "atcoder": 46.43
+          }
+        }
+      },
+      "pooled_500": {
+        "r0_acc_pct": 70.0,
+        "acc_pct": 70.2,
+        "delta_pp": 0.2,
+        "macro_3_r0_pct": 70.55,
+        "macro_3_pct": 70.71,
+        "paired_bootstrap_95ci_pp": [
+          -1.2,
+          1.6
+        ],
+        "gains": 7,
+        "regressions": 6,
+        "mcnemar_p": 1.0,
+        "r0_mean_tok": 419.6,
+        "mean_tok": 419.6,
+        "r0_trunc": 91,
+        "trunc": 86,
+        "gain_r0_error_types": {
+          "wrong_answer_or_exception": 2,
+          "truncated": 5
+        }
+      }
+    }
+  }
+}

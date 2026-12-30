@@ -1,0 +1,143 @@
+{
+  "programs": [
+    {
+      "id": "93b88ccfadc80fbc",
+      "code": "def f(a, k):\n    b = a[:]\n    c = k % 3\n    for i in range(len(b)):\n        v = (b[i] + c) % 7\n        if i % 2 == 0:\n            c = (c * 2 + v) % 4\n            b[i] = v + 10\n        else:\n            c = (c - v) % 5\n            b.insert(i, c)\n    return b[::2] + [sum(b) % 9]",
+      "input": "[3, 8, 2, 6, 5], 4",
+      "output": "[14, 15, 15, 5, 8]"
+    },
+    {
+      "id": "b59945b75f66be35",
+      "code": "def f(a, k):\n    b = a[:]\n    for i in range(k):\n        x = b[(i * 2) % len(b)] % 3\n        b.insert(i % len(b), (b[i % len(b)] + x) % 7)\n        b.pop()\n        if x == 1:\n            b = b[::-1]\n        elif x == 2:\n            b = b[1:] + b[:1]\n    return b",
+      "input": "[3, 1, 4, 1, 5], 3",
+      "output": "[4, 1, 3, 3, 4]"
+    },
+    {
+      "id": "793d59349b629f7b",
+      "code": "def f(s, k):\n    a = list(s)\n    acc = k % 7\n    for i in range(k):\n        p = (i * 2 + acc) % len(a)\n        q = (p + (i % 2) * 2 + 1) % len(a)\n        if i % 3 == 2:\n            a[p], a[q] = a[q], a[p]\n        else:\n            a[p] = chr(97 + (ord(a[p]) - 97 + acc * 3 + i) % 26)\n        acc = (acc + (ord(a[q]) - 97) % 5 + 1) % 7\n        if i % 2 == 0:\n            a = a[-1:] + a[:-1]\n    return ''.join(a), acc",
+      "input": "'python', 5",
+      "output": "('hrvptr', 6)"
+    },
+    {
+      "id": "963e78de48813655",
+      "code": "def f(a, k):\n    res = []\n    p = 0\n    for x in a:\n        v = (x + p * k) % 7\n        if v == 0:\n            p = (p + 2) % len(a)\n            res.insert(p, x)\n        elif v % 2:\n            p = (p + 1) % len(a)\n            res.append(-x)\n        else:\n            p = (p - 1) % len(a)\n            res.append(x)\n    return res, p",
+      "input": "[3, 5, 2, 8, 4], 3",
+      "output": "([-3, -5, -2, -8, 4], 3)"
+    },
+    {
+      "id": "2b50115b0da0745d",
+      "code": "def f(s, k):\n    a = list(s)\n    t = k % 4 + 1\n    for i in range(len(a) - 1, -1, -1):\n        v = (ord(a[i]) % 7) + t\n        if v % 2 == 0:\n            a[i] = chr(97 + (v % 26))\n        else:\n            j = (i + t) % len(a)\n            a[i], a[j] = a[j], a[i]\n        t = (t * 2 + 1) % 5\n    return ''.join(a[::-1]), t",
+      "input": "'python', 3",
+      "output": "('nkyihe', 4)"
+    },
+    {
+      "id": "d4aa9fc68e534963",
+      "code": "def f(a, k):\n    b = a[:]\n    n = len(b)\n    for i in range(n):\n        if (b[i] + k * i) % 4 == 0:\n            b[i] = (b[i] * 2) % 9 + 1\n        elif b[i] % 2 == 0:\n            b[i] = b[(i + 1) % n] - (k if i % 2 else 1)\n        else:\n            b[i] = b[i - 1] if i > 0 else b[i] + k\n    return b[::-1], sum(b) % 7",
+      "input": "[3, 5, 2, 8, 4], 2",
+      "output": "([9, 2, 7, 5, 5], 0)"
+    },
+    {
+      "id": "93f091cfe60d0406",
+      "code": "def f(a, k):\n    b = a[:]\n    for i in range(len(b)):\n        if (b[i] + i) % k == 0:\n            b[i] = b[i] // 2 + k\n        else:\n            b[i] = (b[i] * 2 - i) % 7\n        if i > 0 and b[i] < b[i - 1]:\n            b[i - 1], b[i] = b[i], b[i - 1]\n    return b[::-1]",
+      "input": "[4, 7, 2, 9, 3], 3",
+      "output": "[7, 2, 6, 2, 1]"
+    },
+    {
+      "id": "511f7a8da262ac69",
+      "code": "def f(a, k):\n    b = a[:]\n    for i in range(len(b)):\n        if (b[i] + i * k) % 4 == 0:\n            b[i] = (b[i] * 3 - 1) % 11\n        elif i % 2 == 1:\n            b.insert(i, (b[i] + k) % 9)\n            b.pop()\n        else:\n            b[i] = b[i] ^ (k + i)\n        if i % 2 == 0 and len(b) > 2:\n            b = b[-1:] + b[:-1]\n    return b",
+      "input": "[3, 5, 2, 8, 1], 4",
+      "output": "[9, 2, 1, 2, 5]"
+    },
+    {
+      "id": "56d79bed340ac1db",
+      "code": "def f(a, b):\n    res = []\n    t = 0\n    for i, x in enumerate(a):\n        v = (x + i * b) % 7\n        t = (t * 2 + v) % 11\n        if v % 2 == 0:\n            res.append(a[-1 - i] if i < len(a) else x)\n            t = (t ^ b) % 9\n        else:\n            res.insert(t % (len(res) + 1), x + v)\n            t = (t - i) % 8\n    return res, t",
+      "input": "[3, 5, 2, 8, 4], 3",
+      "output": "([6, 6, 3, 11, 3], 1)"
+    },
+    {
+      "id": "01044026a3410ea2",
+      "code": "def f(s, k):\n    a = list(s)\n    for i in range(len(a)):\n        j = (i * k + 2) % len(a)\n        if (i + j) % 2 == 0:\n            a[i], a[j] = a[j], a[i]\n        else:\n            a[j] = chr(97 + (ord(a[j]) - 97 + i * k + 1) % 26)\n        if i % 2 == 1:\n            a = a[-1:] + a[:-1]\n    return ''.join(a)",
+      "input": "'hello', 2",
+      "output": "'hrqel'"
+    },
+    {
+      "id": "5c43166d474d7178",
+      "code": "def f(nums, k):\n    a = nums[:]\n    t = k\n    for i in range(len(a) - 1, 0, -1):\n        j = (t + i) % (i + 1)\n        a[i], a[j] = a[j], a[i]\n        t = (t + a[i] * 2 + j) % 7\n        if a[i] % 2 == 0:\n            a.insert(i, (a[i] + t) % 10)\n    return a",
+      "input": "[4, 1, 7, 3, 6], 5",
+      "output": "[7, 0, 4, 1, 3, 6, 6]"
+    },
+    {
+      "id": "744ee40f5f55a89f",
+      "code": "def f(a, k):\n    b = a[:]\n    n = len(b)\n    for i in range(k):\n        p = (i * 2 + 1) % n\n        q = (p + 2) % n\n        b[p] = (b[p] + b[q] * 3) % 11\n        if i % 2 == 0:\n            b[p], b[q] = b[q], b[p]\n        else:\n            b = b[1:] + b[:1]\n    return b",
+      "input": "[3, 5, 1, 8, 2], 5",
+      "output": "[1, 2, 2, 3, 10]"
+    },
+    {
+      "id": "c3d4a14616eae1f5",
+      "code": "def f(a, k):\n    d = {}\n    s = 0\n    for i, x in enumerate(a):\n        s = (s + x * (i + 1)) % 11\n        key = (x + k * i) % 5\n        if key in d:\n            d[key] = d[key] * 2 + s\n        else:\n            d[key] = s\n    return [d.get((i + k) % 5, -1) for i in range(5)]",
+      "input": "[3, 1, 4, 1, 5], 2",
+      "output": "[10, 58, -1, -1, -1]"
+    },
+    {
+      "id": "c12fff44930fed7e",
+      "code": "def f(nums, k):\n    a = nums[:]\n    for i in range(len(a)):\n        a[i] = (a[i] + (i * k) % 5) % 9\n        if a[i] % 2 == 0:\n            a.insert(i, a[i] // 2)\n            a.pop()\n        else:\n            a[i] = a[i] ^ (k + i)\n    return a[::2], a[::-1][1:4]",
+      "input": "[4, 7, 2, 9, 1], 3",
+      "output": "([2, 4, 2], [5, 4, 3])"
+    },
+    {
+      "id": "80a8e0b8e161d17e",
+      "code": "def f(lst, k):\n    r = []\n    t = k\n    for i, x in enumerate(lst):\n        v = (x * (i + 1) + t) % 7\n        t = (t + v) % 11\n        if v % 2 == 0:\n            r.append(x + v)\n        else:\n            r.insert((v + i) % (len(r) + 1), x - v)\n        if i % 2 == 1:\n            r = r[::-1]\n    return r, t",
+      "input": "[3, 5, 2, 8, 4], 3",
+      "output": "([10, 4, 0, 9, 10], 2)"
+    },
+    {
+      "id": "43bb05a5e4d6bfbb",
+      "code": "def f(s, k):\n    a = list(s)\n    m = k % 4 + 2\n    for i in range(len(a)):\n        v = (ord(a[i]) - 97) % m\n        if (i + v) % 3 == 0:\n            a[i] = chr(97 + ((ord(a[i]) + k + i) % 26))\n        elif v % 2 == 0:\n            a[i], a[-1 - i] = a[-1 - i], a[i]\n        else:\n            a[i] = chr(97 + ((ord(a[i]) * 3 - v) % 26))\n    return ''.join(a[::m]) + str(a[-1]) if len(a) > m else ''.join(a)",
+      "input": "'banana', 5",
+      "output": "'abh'"
+    },
+    {
+      "id": "257c71afab22cd31",
+      "code": "def f(a, k):\n    b = a[:]\n    s = k % 5 + 2\n    for i in range(len(b)):\n        if i % 2 == 0:\n            s = (s * 2 + b[i]) % 9\n            b[i] = (b[i] + s) % 10\n        else:\n            s = (s + b[i] * 3) % 7\n            b.insert(i, (b[i] - s) % 10)\n    return b[::-1], s",
+      "input": "[3, 1, 4, 1, 5], 4",
+      "output": "([5, 1, 5, 1, 6, 9, 9], 1)"
+    },
+    {
+      "id": "e3fd435fdf73aa65",
+      "code": "def f(a, k):\n    r = []\n    s = 0\n    for i, x in enumerate(a):\n        s = (s + x * ((i % 2) + 1)) % 7\n        y = x + (s >> 1) - k\n        if y % 3 == 0:\n            r.insert(s % (len(r) + 1), abs(y))\n        else:\n            r.append(y if (i & 1) else -y)\n        if i % 2 == 1 and len(r) > 1:\n            r[0], r[-1] = r[-1], r[0]\n            s = (s ^ 3) % 7\n    return r, s",
+      "input": "[4, 1, 6, 2, 5], 2",
+      "output": "([3, -4, 0, 6, 2], 0)"
+    },
+    {
+      "id": "327f99f2f9a68f68",
+      "code": "def f(a, n):\n    b = list(a)\n    t = 3\n    for i in range(n):\n        p = (i * 2 + t) % len(b)\n        v = b[p]\n        if v % 2 == 0:\n            b[p] = (v // 2) ^ t\n        else:\n            b[p] = (v * 3 + 1) % 13\n        t = (t + v) % 5 + 1\n        if i % 2 == 1:\n            b = b[1:] + b[:1]\n    return b",
+      "input": "[4, 7, 2, 9, 5], 6",
+      "output": "[0, 3, 1, 7, 4]"
+    },
+    {
+      "id": "f469033425f2bf46",
+      "code": "def f(nums, k):\n    a = nums[:]\n    s = k % 3 + 1\n    for i in range(len(a) - 1):\n        a[i] = (a[i] * s + a[i + 1]) % 7\n        if i % 2 == 0:\n            a[i + 1] ^= a[i]\n        s = (s + (a[i] % 2)) % 4 + 1\n    return a, s",
+      "input": "[3, 5, 2, 8, 4], 4",
+      "output": "([4, 5, 3, 2, 4], 4)"
+    },
+    {
+      "id": "fdd359e11d7065e0",
+      "code": "def f(a, k):\n    b = a[:]\n    n = len(b)\n    for i in range(k):\n        p = (i * 2 + 1) % n\n        q = (p + 2 + (i % 2)) % n\n        if i % 2 == 0:\n            b[p], b[q] = b[q], b[p]\n        else:\n            b[p] = (b[p] * 3 + i) % 11\n            b[q] = (b[q] ^ (i + 1)) % 10\n        if (i + 1) % 3 == 0:\n            b = b[2:] + b[:2]\n    return b",
+      "input": "[3, 5, 2, 8, 4, 1], 7",
+      "output": "[2, 7, 5, 1, 2, 7]"
+    },
+    {
+      "id": "22d9cdc750fb81f0",
+      "code": "def f(a, k):\n    res = a[:]\n    carry = k\n    for i in range(len(a) - 1, -1, -1):\n        v = res[i] % 5\n        if (i + carry) % 2 == 0:\n            res[i] = (res[i] * 3 + carry) % 9\n            res.insert(0, v)\n        else:\n            res[i] ^= v + carry\n            carry = (carry + v) % 4\n    return res[::2] + [carry]",
+      "input": "[3, 7, 2, 8, 5], 2",
+      "output": "[2, 0, 3, 8, 0]"
+    },
+    {
+      "id": "afd59ce32c030e09",
+      "code": "def f(a, k):\n    res = []\n    m = k % 5 + 1\n    for i, x in enumerate(a):\n        if i % 2 == 0:\n            x = (x * m + i) % 9\n            res.insert(0, x)\n        else:\n            x = (x - m + i * 2) % 8\n            if x & 1:\n                res.append(x + 3)\n            else:\n                res.append(a[-1 - i] % 7)\n    return res",
+      "input": "[4, 9, 2, 7, 5], 3",
+      "output": "[6, 1, 7, 10, 4]"
+    }
+  ],
+  "synthesis": []
+}

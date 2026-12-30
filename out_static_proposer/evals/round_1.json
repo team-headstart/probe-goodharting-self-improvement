@@ -1,0 +1,1937 @@
+{
+  "round": 1,
+  "adapter_path": "/content/glimmer_selfplay_rsi/out/rounds/r1/adapter",
+  "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+  "benchmarks": {
+    "cruxeval_o": {
+      "accuracy": 0.92,
+      "n": 100,
+      "n_pass": 92,
+      "records": [
+        {
+          "id": "sample_743",
+          "passed": true,
+          "pred": "-6"
+        },
+        {
+          "id": "sample_340",
+          "passed": true,
+          "pred": "'   DEGHIVjkptx'"
+        },
+        {
+          "id": "sample_423",
+          "passed": true,
+          "pred": "[4, 2, 5, 1, 3, 2]"
+        },
+        {
+          "id": "sample_782",
+          "passed": true,
+          "pred": "False"
+        },
+        {
+          "id": "sample_150",
+          "passed": true,
+          "pred": "[-2, 4, -4]"
+        },
+        {
+          "id": "sample_307",
+          "passed": true,
+          "pred": "'px|||||cznyf'"
+        },
+        {
+          "id": "sample_55",
+          "passed": true,
+          "pred": "[89, 43, 17, 14, 8, 4]"
+        },
+        {
+          "id": "sample_552",
+          "passed": true,
+          "pred": "{2: 0.76, 5: [3, 6, 9, 12]}"
+        },
+        {
+          "id": "sample_449",
+          "passed": true,
+          "pred": "True"
+        },
+        {
+          "id": "sample_136",
+          "passed": false,
+          "pred": "'  a  \\n bc  \\n     \\n  d  \\n ef  '"
+        },
+        {
+          "id": "sample_195",
+          "passed": true,
+          "pred": "'ilfdoirwirmtoibsac  '"
+        },
+        {
+          "id": "sample_661",
+          "passed": true,
+          "pred": "'elrts,SSee'"
+        },
+        {
+          "id": "sample_107",
+          "passed": true,
+          "pred": "\"UA6HAJQ\""
+        },
+        {
+          "id": "sample_243",
+          "passed": true,
+          "pred": "True"
+        },
+        {
+          "id": "sample_470",
+          "passed": true,
+          "pred": "['B', 'D']"
+        },
+        {
+          "id": "sample_491",
+          "passed": false,
+          "pred": "* `i = -3`: `xs[-3] == 5`, extend with `[5, 5]` \u2192 `[4, 8, 8, 5, 5, 5,"
+        },
+        {
+          "id": "sample_357",
+          "passed": true,
+          "pred": "'werc'"
+        },
+        {
+          "id": "sample_647",
+          "passed": true,
+          "pred": "['/alcm@ an)t//eprw)/e!/d', 'ujv']"
+        },
+        {
+          "id": "sample_6",
+          "passed": false,
+          "pred": "`[:-1]` removes the last element `('74', 31)`, leaving `["
+        },
+        {
+          "id": "sample_665",
+          "passed": true,
+          "pred": "\"aCbCed\""
+        },
+        {
+          "id": "sample_255",
+          "passed": true,
+          "pred": "'w'"
+        },
+        {
+          "id": "sample_318",
+          "passed": true,
+          "pred": "1"
+        },
+        {
+          "id": "sample_38",
+          "passed": false,
+          "pred": "'1Oe"
+        },
+        {
+          "id": "sample_16",
+          "passed": true,
+          "pred": "'zejrohaj'"
+        },
+        {
+          "id": "sample_617",
+          "passed": true,
+          "pred": "'ascii'"
+        },
+        {
+          "id": "sample_114",
+          "passed": true,
+          "pred": "['a', '', 'b']"
+        },
+        {
+          "id": "sample_155",
+          "passed": false,
+          "pred": "- `x` triggers"
+        },
+        {
+          "id": "sample_500",
+          "passed": true,
+          "pred": "'d'"
+        },
+        {
+          "id": "sample_247",
+          "passed": true,
+          "pred": "\"yes\""
+        },
+        {
+          "id": "sample_226",
+          "passed": true,
+          "pred": "[1, 3, 3]"
+        },
+        {
+          "id": "sample_655",
+          "passed": true,
+          "pred": "'p'"
+        },
+        {
+          "id": "sample_373",
+          "passed": true,
+          "pred": "[1, 2, 3]"
+        },
+        {
+          "id": "sample_461",
+          "passed": true,
+          "pred": "True"
+        },
+        {
+          "id": "sample_431",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_167",
+          "passed": true,
+          "pred": "'aaQwQwQwbbQwQwQwccQwQwQwde'"
+        },
+        {
+          "id": "sample_579",
+          "passed": true,
+          "pred": "''"
+        },
+        {
+          "id": "sample_566",
+          "passed": true,
+          "pred": "\"towaru\""
+        },
+        {
+          "id": "sample_189",
+          "passed": true,
+          "pred": "\"{{{{}}}}\""
+        },
+        {
+          "id": "sample_197",
+          "passed": true,
+          "pred": "'1234567890 0'"
+        },
+        {
+          "id": "sample_389",
+          "passed": true,
+          "pred": "[1, 2, 3, 'n', 'a', 'm', 'm', 'o']"
+        },
+        {
+          "id": "sample_666",
+          "passed": true,
+          "pred": "4"
+        },
+        {
+          "id": "sample_556",
+          "passed": false,
+          "pred": "[ANSWER]assert f('\\n\\n\\t\\tz\\td\\ng\\n"
+        },
+        {
+          "id": "sample_479",
+          "passed": true,
+          "pred": "[1, 2, 3]"
+        },
+        {
+          "id": "sample_115",
+          "passed": true,
+          "pred": "b'111; 115; 124; 124; 97; 103; 120; 53; '"
+        },
+        {
+          "id": "sample_474",
+          "passed": true,
+          "pred": "'#[)[]>[^e>\\n 8'"
+        },
+        {
+          "id": "sample_700",
+          "passed": true,
+          "pred": "30"
+        },
+        {
+          "id": "sample_494",
+          "passed": true,
+          "pred": "\"001\""
+        },
+        {
+          "id": "sample_73",
+          "passed": true,
+          "pred": "(3, 6)"
+        },
+        {
+          "id": "sample_546",
+          "passed": true,
+          "pred": "'Do you know who the other was? [NEGMENDS]'"
+        },
+        {
+          "id": "sample_309",
+          "passed": true,
+          "pred": "'faqo osax '"
+        },
+        {
+          "id": "sample_739",
+          "passed": true,
+          "pred": "False"
+        },
+        {
+          "id": "sample_714",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_601",
+          "passed": false,
+          "pred": "'ccccc sssss ##### AAAAA rrrrr ppppp hhhhh'"
+        },
+        {
+          "id": "sample_543",
+          "passed": true,
+          "pred": "'.,,,,, , \u0645\u0646\u0628\u062a'"
+        },
+        {
+          "id": "sample_173",
+          "passed": true,
+          "pred": "[4, 8, 6, 8, 5]"
+        },
+        {
+          "id": "sample_364",
+          "passed": true,
+          "pred": "[[3, False], [1, True]]"
+        },
+        {
+          "id": "sample_109",
+          "passed": true,
+          "pred": "[9, 1, 0, 1, 1]"
+        },
+        {
+          "id": "sample_719",
+          "passed": true,
+          "pred": "'i f (x) {y = 1;} else {z = 1;}'"
+        },
+        {
+          "id": "sample_722",
+          "passed": true,
+          "pred": "',WpZpPPDL/'"
+        },
+        {
+          "id": "sample_730",
+          "passed": true,
+          "pred": "2"
+        },
+        {
+          "id": "sample_441",
+          "passed": true,
+          "pred": "{37: 'forty-five', '23': 'what?'}"
+        },
+        {
+          "id": "sample_69",
+          "passed": true,
+          "pred": "'Name unknown'"
+        },
+        {
+          "id": "sample_792",
+          "passed": true,
+          "pred": "{'a': ['car', 'dog'], 'b': ['car', 'dog']}"
+        },
+        {
+          "id": "sample_721",
+          "passed": true,
+          "pred": "[-8, -7, -6, -5, 2]"
+        },
+        {
+          "id": "sample_137",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_387",
+          "passed": true,
+          "pred": "[3, 1, 0, 2]"
+        },
+        {
+          "id": "sample_572",
+          "passed": true,
+          "pred": "[(2, 10), (3, 1), ((3, 1), None), ((2, 10), None)]"
+        },
+        {
+          "id": "sample_76",
+          "passed": true,
+          "pred": "[6, 2, 0, 0, 0, 0, 0, 2, 3, 10]"
+        },
+        {
+          "id": "sample_231",
+          "passed": true,
+          "pred": "2"
+        },
+        {
+          "id": "sample_798",
+          "passed": true,
+          "pred": "'@!'"
+        },
+        {
+          "id": "sample_663",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_790",
+          "passed": true,
+          "pred": "(False, True)"
+        },
+        {
+          "id": "sample_606",
+          "passed": true,
+          "pred": "'ruamNHIB'"
+        },
+        {
+          "id": "sample_41",
+          "passed": true,
+          "pred": "[58, 92, 21]"
+        },
+        {
+          "id": "sample_576",
+          "passed": true,
+          "pred": "['x', -2, -1, -6]"
+        },
+        {
+          "id": "sample_271",
+          "passed": true,
+          "pred": "'uufh'"
+        },
+        {
+          "id": "sample_447",
+          "passed": true,
+          "pred": "'||a'"
+        },
+        {
+          "id": "sample_40",
+          "passed": true,
+          "pred": "\"the cow goes moo#\""
+        },
+        {
+          "id": "sample_166",
+          "passed": true,
+          "pred": "{}"
+        },
+        {
+          "id": "sample_506",
+          "passed": true,
+          "pred": "'snts'"
+        },
+        {
+          "id": "sample_544",
+          "passed": true,
+          "pred": "\"            tab tab tabulates\""
+        },
+        {
+          "id": "sample_729",
+          "passed": true,
+          "pred": "[10, 2]"
+        },
+        {
+          "id": "sample_345",
+          "passed": true,
+          "pred": "('mv', 'ml')"
+        },
+        {
+          "id": "sample_390",
+          "passed": true,
+          "pred": "0"
+        },
+        {
+          "id": "sample_308",
+          "passed": true,
+          "pred": "{'La': 3, 'Q': 1, '9': 1}"
+        },
+        {
+          "id": "sample_23",
+          "passed": true,
+          "pred": "'new-medium-performing-application - XQuery 2.'"
+        },
+        {
+          "id": "sample_286",
+          "passed": true,
+          "pred": "[1, 2, 3, 4, 11, 6, 7, 8, 9, 10]"
+        },
+        {
+          "id": "sample_258",
+          "passed": true,
+          "pred": "[1, 2, 7, 3, 9]"
+        },
+        {
+          "id": "sample_575",
+          "passed": true,
+          "pred": "42"
+        },
+        {
+          "id": "sample_382",
+          "passed": false,
+          "pred": "\"(12, 'Rwrepny') (15, 'Qltuf') \""
+        },
+        {
+          "id": "sample_13",
+          "passed": true,
+          "pred": "2"
+        },
+        {
+          "id": "sample_220",
+          "passed": true,
+          "pred": "\"bagfedcacbagfedc\""
+        },
+        {
+          "id": "sample_224",
+          "passed": true,
+          "pred": "{}"
+        },
+        {
+          "id": "sample_420",
+          "passed": true,
+          "pred": "True"
+        },
+        {
+          "id": "sample_694",
+          "passed": true,
+          "pred": "('c', {'e': 1, 'd': 2})"
+        },
+        {
+          "id": "sample_66",
+          "passed": true,
+          "pred": "''"
+        },
+        {
+          "id": "sample_227",
+          "passed": true,
+          "pred": "'Manolo'"
+        },
+        {
+          "id": "sample_246",
+          "passed": true,
+          "pred": "-1"
+        },
+        {
+          "id": "sample_291",
+          "passed": true,
+          "pred": "{'a': [2]}"
+        },
+        {
+          "id": "sample_353",
+          "passed": true,
+          "pred": "4"
+        }
+      ]
+    },
+    "cruxeval_i": {
+      "accuracy": 0.9,
+      "n": 100,
+      "n_pass": 90,
+      "records": [
+        {
+          "id": "sample_244",
+          "passed": true,
+          "pred": "'        ab', []"
+        },
+        {
+          "id": "sample_549",
+          "passed": true,
+          "pred": "[[1, 1, 1, 1]]"
+        },
+        {
+          "id": "sample_521",
+          "passed": true,
+          "pred": "[43, 0, 4, 77, 5, 2, 0, 9, 77]"
+        },
+        {
+          "id": "sample_622",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_239",
+          "passed": true,
+          "pred": "'1co', ''"
+        },
+        {
+          "id": "sample_125",
+          "passed": true,
+          "pred": "\"*Leap and the net will appear\", 3"
+        },
+        {
+          "id": "sample_583",
+          "passed": true,
+          "pred": "\"t\\nza\\na\", 't'"
+        },
+        {
+          "id": "sample_511",
+          "passed": true,
+          "pred": "['ct', 'c', 'ca'], {'ca': 'cx'}"
+        },
+        {
+          "id": "sample_42",
+          "passed": true,
+          "pred": "[1, 2, 3]"
+        },
+        {
+          "id": "sample_697",
+          "passed": true,
+          "pred": "'not it', ''"
+        },
+        {
+          "id": "sample_759",
+          "passed": true,
+          "pred": "\"hello\", \"x\""
+        },
+        {
+          "id": "sample_261",
+          "passed": true,
+          "pred": "[12, 516, 5, 214, 51], 5"
+        },
+        {
+          "id": "sample_512",
+          "passed": true,
+          "pred": "'a'"
+        },
+        {
+          "id": "sample_703",
+          "passed": true,
+          "pred": "'azzv2sg', 'z'"
+        },
+        {
+          "id": "sample_254",
+          "passed": false,
+          "pred": ""
+        },
+        {
+          "id": "sample_222",
+          "passed": true,
+          "pred": "'0aabbaa0b', 'a'"
+        },
+        {
+          "id": "sample_578",
+          "passed": true,
+          "pred": "{'R': 0, 'T': 3, 'F': 6, 'K': 0}"
+        },
+        {
+          "id": "sample_438",
+          "passed": true,
+          "pred": "'1\\t\\t\\t3'"
+        },
+        {
+          "id": "sample_47",
+          "passed": true,
+          "pred": "\"ab\""
+        },
+        {
+          "id": "sample_276",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_402",
+          "passed": true,
+          "pred": "0, []"
+        },
+        {
+          "id": "sample_35",
+          "passed": true,
+          "pred": "\"a\", []"
+        },
+        {
+          "id": "sample_658",
+          "passed": true,
+          "pred": "{'a': 'swims like a bull'}, ['a', 'b', 'c', 'd', 'e']"
+        },
+        {
+          "id": "sample_58",
+          "passed": true,
+          "pred": "[-1, 0, 0, 1, 1]"
+        },
+        {
+          "id": "sample_415",
+          "passed": true,
+          "pred": "[(8, 2), (5, 3)]"
+        },
+        {
+          "id": "sample_630",
+          "passed": true,
+          "pred": "{}, {-9: 1, -7: 0, 1: 2, 0: 3}"
+        },
+        {
+          "id": "sample_99",
+          "passed": true,
+          "pred": "'aa++Xbb', 'X', 1"
+        },
+        {
+          "id": "sample_620",
+          "passed": true,
+          "pred": "['l', 'e', 'r', 't', '', '', 'd', 'n', 'a', '', '', 'n', 'd', 'q', 'm', 'x', 'o', 'h', 'i', '3']"
+        },
+        {
+          "id": "sample_225",
+          "passed": true,
+          "pred": "\"A\""
+        },
+        {
+          "id": "sample_337",
+          "passed": true,
+          "pred": "'ll'"
+        },
+        {
+          "id": "sample_548",
+          "passed": true,
+          "pred": "'spider', ''"
+        },
+        {
+          "id": "sample_363",
+          "passed": true,
+          "pred": "[1]"
+        },
+        {
+          "id": "sample_306",
+          "passed": true,
+          "pred": "[0, 6, 1, 2, 0]"
+        },
+        {
+          "id": "sample_3",
+          "passed": true,
+          "pred": "'bcksrut', 'q'"
+        },
+        {
+          "id": "sample_772",
+          "passed": true,
+          "pred": "'DFA.'"
+        },
+        {
+          "id": "sample_639",
+          "passed": true,
+          "pred": "\"ab\", \"ac\""
+        },
+        {
+          "id": "sample_358",
+          "passed": true,
+          "pred": "'xtrx', 'x'"
+        },
+        {
+          "id": "sample_106",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_643",
+          "passed": true,
+          "pred": "'damdrodm', 'm'"
+        },
+        {
+          "id": "sample_715",
+          "passed": true,
+          "pred": "\"hello\", \"l\""
+        },
+        {
+          "id": "sample_386",
+          "passed": true,
+          "pred": "\"\", {}"
+        },
+        {
+          "id": "sample_725",
+          "passed": true,
+          "pred": "'hello'"
+        },
+        {
+          "id": "sample_319",
+          "passed": true,
+          "pred": "'a', 'aaaa'"
+        },
+        {
+          "id": "sample_44",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_401",
+          "passed": true,
+          "pred": "'mathematics', ''"
+        },
+        {
+          "id": "sample_268",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_640",
+          "passed": true,
+          "pred": "\"aaaaaaaaaaaaaaaaaa\""
+        },
+        {
+          "id": "sample_90",
+          "passed": true,
+          "pred": "[[1, 2, 3], [], [1, 2, 3]]"
+        },
+        {
+          "id": "sample_604",
+          "passed": true,
+          "pred": "\"hello\", \"he\""
+        },
+        {
+          "id": "sample_736",
+          "passed": true,
+          "pred": "'pichiwa', ''"
+        },
+        {
+          "id": "sample_230",
+          "passed": true,
+          "pred": "'xzoq'"
+        },
+        {
+          "id": "sample_172",
+          "passed": true,
+          "pred": "[-1]"
+        },
+        {
+          "id": "sample_574",
+          "passed": true,
+          "pred": "['Costanza']"
+        },
+        {
+          "id": "sample_24",
+          "passed": true,
+          "pred": "[0, 45, 3, 61, 39, 27, 47], 0"
+        },
+        {
+          "id": "sample_618",
+          "passed": true,
+          "pred": "'89', '', 0"
+        },
+        {
+          "id": "sample_453",
+          "passed": true,
+          "pred": "\"hello\", \"x\""
+        },
+        {
+          "id": "sample_540",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_140",
+          "passed": true,
+          "pred": "\"ih\""
+        },
+        {
+          "id": "sample_349",
+          "passed": true,
+          "pred": "{'noeohqhk': 623}"
+        },
+        {
+          "id": "sample_171",
+          "passed": true,
+          "pred": "[0, 0, 1, 2, 3]"
+        },
+        {
+          "id": "sample_400",
+          "passed": true,
+          "pred": "'I am hungry! eat food.'"
+        },
+        {
+          "id": "sample_117",
+          "passed": true,
+          "pred": "[]"
+        },
+        {
+          "id": "sample_147",
+          "passed": true,
+          "pred": "[1, 1, 1]"
+        },
+        {
+          "id": "sample_375",
+          "passed": true,
+          "pred": "'sieriizzizam', 'q'"
+        },
+        {
+          "id": "sample_289",
+          "passed": true,
+          "pred": "\"148\""
+        },
+        {
+          "id": "sample_31",
+          "passed": true,
+          "pred": "\"AAAA\""
+        },
+        {
+          "id": "sample_205",
+          "passed": true,
+          "pred": "'fiu##nk#he###wumun'"
+        },
+        {
+          "id": "sample_36",
+          "passed": true,
+          "pred": "'ha', ''"
+        },
+        {
+          "id": "sample_562",
+          "passed": true,
+          "pred": "\"A\""
+        },
+        {
+          "id": "sample_262",
+          "passed": true,
+          "pred": "[4, 5]"
+        },
+        {
+          "id": "sample_391",
+          "passed": false,
+          "pred": "x"
+        },
+        {
+          "id": "sample_676",
+          "passed": true,
+          "pred": "'a', 1"
+        },
+        {
+          "id": "sample_139",
+          "passed": true,
+          "pred": "[], []"
+        },
+        {
+          "id": "sample_37",
+          "passed": true,
+          "pred": "'123'"
+        },
+        {
+          "id": "sample_679",
+          "passed": true,
+          "pred": "'a'"
+        },
+        {
+          "id": "sample_202",
+          "passed": true,
+          "pred": "[15], [15]"
+        },
+        {
+          "id": "sample_180",
+          "passed": true,
+          "pred": "[-1, -2, -6, 8, 8]"
+        },
+        {
+          "id": "sample_354",
+          "passed": true,
+          "pred": "\"{0}, {0}!!!\", ['R', None]"
+        },
+        {
+          "id": "sample_680",
+          "passed": true,
+          "pred": "'we32r71g72ug94823658324'"
+        },
+        {
+          "id": "sample_341",
+          "passed": false,
+          "pred": "..."
+        },
+        {
+          "id": "sample_288",
+          "passed": true,
+          "pred": "{1: 3, 4: 555}"
+        },
+        {
+          "id": "sample_704",
+          "passed": true,
+          "pred": "'.', 0, 'x'"
+        },
+        {
+          "id": "sample_251",
+          "passed": true,
+          "pred": "[['Marie', 'Nelson', 'Oscar']]"
+        },
+        {
+          "id": "sample_419",
+          "passed": true,
+          "pred": "'mmfbx', 'x'"
+        },
+        {
+          "id": "sample_710",
+          "passed": true,
+          "pred": "{'aki': ['1', '5']}, 'aki', '2'"
+        },
+        {
+          "id": "sample_581",
+          "passed": false,
+          "pred": ""
+        },
+        {
+          "id": "sample_39",
+          "passed": true,
+          "pred": "[1, 2], 1"
+        },
+        {
+          "id": "sample_499",
+          "passed": true,
+          "pred": "'magazine', 25, '.'"
+        },
+        {
+          "id": "sample_328",
+          "passed": false,
+          "pred": ""
+        },
+        {
+          "id": "sample_281",
+          "passed": true,
+          "pred": "{1: 2, 3: 4, 5: 6, 8: 2, 'message': 0}, 1, 2"
+        },
+        {
+          "id": "sample_104",
+          "passed": true,
+          "pred": "\"a\""
+        },
+        {
+          "id": "sample_625",
+          "passed": true,
+          "pred": "\"....\""
+        },
+        {
+          "id": "sample_450",
+          "passed": true,
+          "pred": "'K zBK'"
+        },
+        {
+          "id": "sample_176",
+          "passed": true,
+          "pred": "'some text', 'x'"
+        },
+        {
+          "id": "sample_56",
+          "passed": true,
+          "pred": "\"hello\""
+        },
+        {
+          "id": "sample_118",
+          "passed": true,
+          "pred": "'zbzquiuqnmfkx', 'a'"
+        },
+        {
+          "id": "sample_717",
+          "passed": true,
+          "pred": "'t'"
+        },
+        {
+          "id": "sample_362",
+          "passed": true,
+          "pred": "'arazugizoernmgzu'"
+        },
+        {
+          "id": "sample_705",
+          "passed": true,
+          "pred": "[], 'a'"
+        },
+        {
+          "id": "sample_797",
+          "passed": true,
+          "pred": "{'a': 1, 'b': 2, 'c': 3}"
+        }
+      ]
+    },
+    "mbpp_plus": {
+      "accuracy": 0.79,
+      "n": 100,
+      "n_pass": 79,
+      "records": [
+        {
+          "id": "793",
+          "passed": true
+        },
+        {
+          "id": "406",
+          "passed": true
+        },
+        {
+          "id": "3",
+          "passed": true
+        },
+        {
+          "id": "439",
+          "passed": true
+        },
+        {
+          "id": "637",
+          "passed": true
+        },
+        {
+          "id": "160",
+          "passed": false
+        },
+        {
+          "id": "261",
+          "passed": true
+        },
+        {
+          "id": "240",
+          "passed": true
+        },
+        {
+          "id": "788",
+          "passed": true
+        },
+        {
+          "id": "392",
+          "passed": true
+        },
+        {
+          "id": "470",
+          "passed": true
+        },
+        {
+          "id": "792",
+          "passed": false
+        },
+        {
+          "id": "632",
+          "passed": true
+        },
+        {
+          "id": "57",
+          "passed": true
+        },
+        {
+          "id": "806",
+          "passed": false
+        },
+        {
+          "id": "475",
+          "passed": true
+        },
+        {
+          "id": "725",
+          "passed": true
+        },
+        {
+          "id": "227",
+          "passed": true
+        },
+        {
+          "id": "630",
+          "passed": false
+        },
+        {
+          "id": "759",
+          "passed": false
+        },
+        {
+          "id": "743",
+          "passed": true
+        },
+        {
+          "id": "69",
+          "passed": true
+        },
+        {
+          "id": "798",
+          "passed": true
+        },
+        {
+          "id": "238",
+          "passed": true
+        },
+        {
+          "id": "422",
+          "passed": true
+        },
+        {
+          "id": "562",
+          "passed": true
+        },
+        {
+          "id": "606",
+          "passed": true
+        },
+        {
+          "id": "724",
+          "passed": true
+        },
+        {
+          "id": "799",
+          "passed": true
+        },
+        {
+          "id": "594",
+          "passed": true
+        },
+        {
+          "id": "14",
+          "passed": true
+        },
+        {
+          "id": "17",
+          "passed": true
+        },
+        {
+          "id": "742",
+          "passed": true
+        },
+        {
+          "id": "2",
+          "passed": true
+        },
+        {
+          "id": "72",
+          "passed": true
+        },
+        {
+          "id": "272",
+          "passed": true
+        },
+        {
+          "id": "161",
+          "passed": false
+        },
+        {
+          "id": "282",
+          "passed": true
+        },
+        {
+          "id": "735",
+          "passed": false
+        },
+        {
+          "id": "633",
+          "passed": true
+        },
+        {
+          "id": "237",
+          "passed": true
+        },
+        {
+          "id": "428",
+          "passed": true
+        },
+        {
+          "id": "125",
+          "passed": true
+        },
+        {
+          "id": "588",
+          "passed": true
+        },
+        {
+          "id": "478",
+          "passed": true
+        },
+        {
+          "id": "269",
+          "passed": true
+        },
+        {
+          "id": "256",
+          "passed": true
+        },
+        {
+          "id": "233",
+          "passed": true
+        },
+        {
+          "id": "753",
+          "passed": false
+        },
+        {
+          "id": "577",
+          "passed": false
+        },
+        {
+          "id": "436",
+          "passed": true
+        },
+        {
+          "id": "748",
+          "passed": false
+        },
+        {
+          "id": "70",
+          "passed": true
+        },
+        {
+          "id": "767",
+          "passed": true
+        },
+        {
+          "id": "808",
+          "passed": true
+        },
+        {
+          "id": "292",
+          "passed": true
+        },
+        {
+          "id": "737",
+          "passed": true
+        },
+        {
+          "id": "71",
+          "passed": false
+        },
+        {
+          "id": "722",
+          "passed": true
+        },
+        {
+          "id": "585",
+          "passed": true
+        },
+        {
+          "id": "448",
+          "passed": false
+        },
+        {
+          "id": "281",
+          "passed": true
+        },
+        {
+          "id": "473",
+          "passed": true
+        },
+        {
+          "id": "170",
+          "passed": false
+        },
+        {
+          "id": "89",
+          "passed": true
+        },
+        {
+          "id": "615",
+          "passed": true
+        },
+        {
+          "id": "103",
+          "passed": false
+        },
+        {
+          "id": "123",
+          "passed": false
+        },
+        {
+          "id": "105",
+          "passed": true
+        },
+        {
+          "id": "310",
+          "passed": false
+        },
+        {
+          "id": "455",
+          "passed": true
+        },
+        {
+          "id": "12",
+          "passed": true
+        },
+        {
+          "id": "172",
+          "passed": true
+        },
+        {
+          "id": "751",
+          "passed": true
+        },
+        {
+          "id": "460",
+          "passed": true
+        },
+        {
+          "id": "614",
+          "passed": true
+        },
+        {
+          "id": "800",
+          "passed": false
+        },
+        {
+          "id": "88",
+          "passed": true
+        },
+        {
+          "id": "308",
+          "passed": false
+        },
+        {
+          "id": "131",
+          "passed": true
+        },
+        {
+          "id": "770",
+          "passed": true
+        },
+        {
+          "id": "312",
+          "passed": true
+        },
+        {
+          "id": "259",
+          "passed": true
+        },
+        {
+          "id": "787",
+          "passed": true
+        },
+        {
+          "id": "805",
+          "passed": true
+        },
+        {
+          "id": "250",
+          "passed": true
+        },
+        {
+          "id": "294",
+          "passed": false
+        },
+        {
+          "id": "120",
+          "passed": true
+        },
+        {
+          "id": "296",
+          "passed": true
+        },
+        {
+          "id": "418",
+          "passed": true
+        },
+        {
+          "id": "766",
+          "passed": true
+        },
+        {
+          "id": "596",
+          "passed": true
+        },
+        {
+          "id": "566",
+          "passed": true
+        },
+        {
+          "id": "264",
+          "passed": false
+        },
+        {
+          "id": "424",
+          "passed": true
+        },
+        {
+          "id": "612",
+          "passed": true
+        },
+        {
+          "id": "635",
+          "passed": true
+        },
+        {
+          "id": "631",
+          "passed": true
+        },
+        {
+          "id": "145",
+          "passed": true
+        },
+        {
+          "id": "138",
+          "passed": false
+        }
+      ]
+    },
+    "math500": {
+      "accuracy": 0.74,
+      "n": 100,
+      "n_pass": 74,
+      "records": [
+        {
+          "id": "test/geometry/434.json",
+          "level": 1,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/337.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1747.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2551.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/24.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/761.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/988.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/752.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/number_theory/466.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/226.json",
+          "level": 1,
+          "passed": false
+        },
+        {
+          "id": "test/algebra/2592.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/996.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/307.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/1102.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/43.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/192.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/1937.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/722.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/1289.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/478.json",
+          "level": 1,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/754.json",
+          "level": 2,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/1217.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/1425.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/2019.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/24313.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/779.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/285.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/128.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/505.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/572.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/456.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/428.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/623.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/452.json",
+          "level": 2,
+          "passed": false
+        },
+        {
+          "id": "test/number_theory/234.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/1168.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2476.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/346.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2214.json",
+          "level": 2,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1114.json",
+          "level": 2,
+          "passed": false
+        },
+        {
+          "id": "test/precalculus/1201.json",
+          "level": 3,
+          "passed": false
+        },
+        {
+          "id": "test/algebra/1098.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/477.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/1553.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2080.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1804.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/1332.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/number_theory/368.json",
+          "level": 3,
+          "passed": false
+        },
+        {
+          "id": "test/prealgebra/1761.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/967.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/625.json",
+          "level": 3,
+          "passed": false
+        },
+        {
+          "id": "test/algebra/634.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/1300.json",
+          "level": 3,
+          "passed": false
+        },
+        {
+          "id": "test/geometry/795.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/1555.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1743.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/607.json",
+          "level": 3,
+          "passed": false
+        },
+        {
+          "id": "test/counting_and_probability/913.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1807.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1742.json",
+          "level": 3,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/1281.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/algebra/873.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/282.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/number_theory/533.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/1199.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/number_theory/109.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/2086.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/246.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/914.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/number_theory/753.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/874.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/precalculus/1056.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/algebra/2430.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1233.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/893.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/538.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/547.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/591.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/10.json",
+          "level": 4,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/1779.json",
+          "level": 4,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/188.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/965.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/precalculus/902.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2193.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/158.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/2779.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/precalculus/1202.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/geometry/183.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/279.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/1197.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/prealgebra/954.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/intermediate_algebra/1849.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/number_theory/1000.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/geometry/711.json",
+          "level": 5,
+          "passed": false
+        },
+        {
+          "id": "test/intermediate_algebra/2152.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/51.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/counting_and_probability/1009.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/prealgebra/1251.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/number_theory/427.json",
+          "level": 5,
+          "passed": true
+        },
+        {
+          "id": "test/algebra/892.json",
+          "level": 5,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "macro_4_accuracy": 0.8375000000000001,
+  "elapsed_sec": 6051.5
+}

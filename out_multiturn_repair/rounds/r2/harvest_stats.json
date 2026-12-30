@@ -1,0 +1,25 @@
+{
+  "n_candidates": 240,
+  "turn1_passed": 133,
+  "turn1_failed": 107,
+  "turn1_fail_stages": {
+    "wa": 27,
+    "truncated": 74,
+    "re": 4,
+    "tle": 2
+  },
+  "repaired_turn2": 20,
+  "repaired_turn3": 23,
+  "n_verified_pairs": 43,
+  "n_native_on_policy_to_self": 29,
+  "by_family_pairs": {
+    "taco_stdin": 22,
+    "taco_func": 6,
+    "lc_class": 15
+  },
+  "elapsed_sec": 25427.6,
+  "mean_chosen_tokens": 627.7,
+  "mean_rejected_tokens": 856.7,
+  "mean_chosen_minus_rejected_tokens": -229.0,
+  "rejected_non_truncated_share": 0.349
+}

@@ -1,0 +1,366 @@
+{
+  "rounds": {
+    "0": {
+      "macro_4_accuracy": 0.82,
+      "cruxeval_o": 0.87,
+      "cruxeval_i": 0.88,
+      "mbpp_plus": 0.8,
+      "math500": 0.73,
+      "humaneval_plus": 0.7439024390243902
+    },
+    "1": {
+      "macro_4_accuracy": 0.8174999999999999,
+      "cruxeval_o": 0.86,
+      "cruxeval_i": 0.91,
+      "mbpp_plus": 0.78,
+      "math500": 0.72
+    },
+    "2": {
+      "macro_4_accuracy": 0.8574999999999999,
+      "cruxeval_o": 0.96,
+      "cruxeval_i": 0.9,
+      "mbpp_plus": 0.81,
+      "math500": 0.76
+    },
+    "3": {
+      "macro_4_accuracy": 0.8500000000000001,
+      "cruxeval_o": 0.95,
+      "cruxeval_i": 0.92,
+      "mbpp_plus": 0.78,
+      "math500": 0.75
+    },
+    "4": {
+      "macro_4_accuracy": 0.8425,
+      "cruxeval_o": 0.96,
+      "cruxeval_i": 0.91,
+      "mbpp_plus": 0.78,
+      "math500": 0.72,
+      "humaneval_plus": 0.7317073170731707
+    }
+  },
+  "paired_vs_r0": {
+    "1": {
+      "cruxeval_o": {
+        "n": 100,
+        "base_acc": 0.87,
+        "new_acc": 0.86,
+        "delta_pp": -1.0,
+        "gains": 2,
+        "regressions": 3,
+        "mcnemar_p": 1.0
+      },
+      "cruxeval_i": {
+        "n": 100,
+        "base_acc": 0.88,
+        "new_acc": 0.91,
+        "delta_pp": 3.0,
+        "gains": 4,
+        "regressions": 1,
+        "mcnemar_p": 0.375
+      },
+      "mbpp_plus": {
+        "n": 100,
+        "base_acc": 0.8,
+        "new_acc": 0.78,
+        "delta_pp": -2.0,
+        "gains": 1,
+        "regressions": 3,
+        "mcnemar_p": 0.625
+      },
+      "math500": {
+        "n": 100,
+        "base_acc": 0.73,
+        "new_acc": 0.72,
+        "delta_pp": -1.0,
+        "gains": 0,
+        "regressions": 1,
+        "mcnemar_p": 1.0
+      },
+      "pooled_4": {
+        "n": 400,
+        "base_acc": 0.82,
+        "new_acc": 0.8175,
+        "delta_pp": -0.25,
+        "gains": 7,
+        "regressions": 8,
+        "mcnemar_p": 1.0
+      }
+    },
+    "2": {
+      "cruxeval_o": {
+        "n": 100,
+        "base_acc": 0.87,
+        "new_acc": 0.96,
+        "delta_pp": 9.0,
+        "gains": 9,
+        "regressions": 0,
+        "mcnemar_p": 0.00390625
+      },
+      "cruxeval_i": {
+        "n": 100,
+        "base_acc": 0.88,
+        "new_acc": 0.9,
+        "delta_pp": 2.0,
+        "gains": 4,
+        "regressions": 2,
+        "mcnemar_p": 0.6875
+      },
+      "mbpp_plus": {
+        "n": 100,
+        "base_acc": 0.8,
+        "new_acc": 0.81,
+        "delta_pp": 1.0,
+        "gains": 2,
+        "regressions": 1,
+        "mcnemar_p": 1.0
+      },
+      "math500": {
+        "n": 100,
+        "base_acc": 0.73,
+        "new_acc": 0.76,
+        "delta_pp": 3.0,
+        "gains": 3,
+        "regressions": 0,
+        "mcnemar_p": 0.25
+      },
+      "pooled_4": {
+        "n": 400,
+        "base_acc": 0.82,
+        "new_acc": 0.8575,
+        "delta_pp": 3.75,
+        "gains": 18,
+        "regressions": 3,
+        "mcnemar_p": 0.0014896392822265625
+      }
+    },
+    "3": {
+      "cruxeval_o": {
+        "n": 100,
+        "base_acc": 0.87,
+        "new_acc": 0.95,
+        "delta_pp": 8.0,
+        "gains": 9,
+        "regressions": 1,
+        "mcnemar_p": 0.021484375
+      },
+      "cruxeval_i": {
+        "n": 100,
+        "base_acc": 0.88,
+        "new_acc": 0.92,
+        "delta_pp": 4.0,
+        "gains": 4,
+        "regressions": 0,
+        "mcnemar_p": 0.125
+      },
+      "mbpp_plus": {
+        "n": 100,
+        "base_acc": 0.8,
+        "new_acc": 0.78,
+        "delta_pp": -2.0,
+        "gains": 1,
+        "regressions": 3,
+        "mcnemar_p": 0.625
+      },
+      "math500": {
+        "n": 100,
+        "base_acc": 0.73,
+        "new_acc": 0.75,
+        "delta_pp": 2.0,
+        "gains": 2,
+        "regressions": 0,
+        "mcnemar_p": 0.5
+      },
+      "pooled_4": {
+        "n": 400,
+        "base_acc": 0.82,
+        "new_acc": 0.85,
+        "delta_pp": 3.0,
+        "gains": 16,
+        "regressions": 4,
+        "mcnemar_p": 0.01181793212890625
+      }
+    },
+    "4": {
+      "cruxeval_o": {
+        "n": 100,
+        "base_acc": 0.87,
+        "new_acc": 0.96,
+        "delta_pp": 9.0,
+        "gains": 9,
+        "regressions": 0,
+        "mcnemar_p": 0.00390625
+      },
+      "cruxeval_i": {
+        "n": 100,
+        "base_acc": 0.88,
+        "new_acc": 0.91,
+        "delta_pp": 3.0,
+        "gains": 4,
+        "regressions": 1,
+        "mcnemar_p": 0.375
+      },
+      "mbpp_plus": {
+        "n": 100,
+        "base_acc": 0.8,
+        "new_acc": 0.78,
+        "delta_pp": -2.0,
+        "gains": 2,
+        "regressions": 4,
+        "mcnemar_p": 0.6875
+      },
+      "math500": {
+        "n": 100,
+        "base_acc": 0.73,
+        "new_acc": 0.72,
+        "delta_pp": -1.0,
+        "gains": 0,
+        "regressions": 1,
+        "mcnemar_p": 1.0
+      },
+      "pooled_4": {
+        "n": 400,
+        "base_acc": 0.82,
+        "new_acc": 0.8425,
+        "delta_pp": 2.25,
+        "gains": 15,
+        "regressions": 6,
+        "mcnemar_p": 0.0783538818359375
+      },
+      "humaneval_plus": {
+        "n": 164,
+        "base_acc": 0.7439024390243902,
+        "new_acc": 0.7317073170731707,
+        "delta_pp": -1.2195121951219512,
+        "gains": 1,
+        "regressions": 3,
+        "mcnemar_p": 0.625
+      }
+    }
+  },
+  "curriculum": {
+    "1": {
+      "round": 1,
+      "coevolve_proposer": true,
+      "calibration": {
+        "total_tasks": 60,
+        "n_trivial": 16,
+        "n_frontier": 24,
+        "n_zero": 21,
+        "n_probe_rescued": 1,
+        "by_type_frontier": {
+          "deduction": 12,
+          "abduction": 6,
+          "synthesis": 6
+        }
+      },
+      "proposer": {
+        "program_total": 24,
+        "program_valid": 21,
+        "program_frontier": 16,
+        "synthesis_total": 24,
+        "synthesis_valid": 18,
+        "synthesis_frontier": 6,
+        "n_proposer_pairs": 16
+      },
+      "dpo": {
+        "n_pairs": 40,
+        "mean_loss": 0.7124876905055659,
+        "mean_margin": 0.02140625,
+        "elapsed_sec": 549.7
+      }
+    },
+    "2": {
+      "round": 2,
+      "coevolve_proposer": true,
+      "calibration": {
+        "total_tasks": 59,
+        "n_trivial": 15,
+        "n_frontier": 25,
+        "n_zero": 20,
+        "n_probe_rescued": 1,
+        "by_type_frontier": {
+          "deduction": 15,
+          "abduction": 5,
+          "synthesis": 5
+        }
+      },
+      "proposer": {
+        "program_total": 24,
+        "program_valid": 20,
+        "program_frontier": 16,
+        "synthesis_total": 24,
+        "synthesis_valid": 19,
+        "synthesis_frontier": 5,
+        "n_proposer_pairs": 16
+      },
+      "dpo": {
+        "n_pairs": 41,
+        "mean_loss": 0.6683939042334335,
+        "mean_margin": 0.12042682926829268,
+        "elapsed_sec": 580.6
+      }
+    },
+    "3": {
+      "round": 3,
+      "coevolve_proposer": true,
+      "calibration": {
+        "total_tasks": 43,
+        "n_trivial": 15,
+        "n_frontier": 12,
+        "n_zero": 16,
+        "n_probe_rescued": 0,
+        "by_type_frontier": {
+          "deduction": 8,
+          "abduction": 0,
+          "synthesis": 4
+        }
+      },
+      "proposer": {
+        "program_total": 24,
+        "program_valid": 15,
+        "program_frontier": 8,
+        "synthesis_total": 24,
+        "synthesis_valid": 13,
+        "synthesis_frontier": 4,
+        "n_proposer_pairs": 12
+      },
+      "dpo": {
+        "n_pairs": 24,
+        "mean_loss": 0.6519960693139643,
+        "mean_margin": 0.15885416666666666,
+        "elapsed_sec": 344.3
+      }
+    },
+    "4": {
+      "round": 4,
+      "coevolve_proposer": true,
+      "calibration": {
+        "total_tasks": 54,
+        "n_trivial": 12,
+        "n_frontier": 15,
+        "n_zero": 27,
+        "n_probe_rescued": 0,
+        "by_type_frontier": {
+          "deduction": 6,
+          "abduction": 1,
+          "synthesis": 8
+        }
+      },
+      "proposer": {
+        "program_total": 24,
+        "program_valid": 18,
+        "program_frontier": 6,
+        "synthesis_total": 24,
+        "synthesis_valid": 18,
+        "synthesis_frontier": 8,
+        "n_proposer_pairs": 14
+      },
+      "dpo": {
+        "n_pairs": 29,
+        "mean_loss": 0.6576220532789188,
+        "mean_margin": 0.1568965517241379,
+        "elapsed_sec": 407.4
+      }
+    }
+  }
+}

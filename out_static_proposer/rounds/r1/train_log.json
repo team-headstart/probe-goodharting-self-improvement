@@ -1,0 +1,14 @@
+{
+  "round": 1,
+  "calibration": {
+    "resumed_from_cache": true,
+    "n_frontier": 17,
+    "n_pairs": 17
+  },
+  "dpo": {
+    "n_pairs": 17,
+    "mean_loss": 0.7001118691779317,
+    "mean_margin": 0.016911764705882355,
+    "elapsed_sec": 242.5
+  }
+}

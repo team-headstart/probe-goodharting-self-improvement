@@ -1,0 +1,263 @@
+[
+  {
+    "id": "ded_6297c2ffba190a6b",
+    "type": "deduction",
+    "code": "def f(s, k):\n    out = []\n    for i in range(len(s)):\n        c = s[i]\n        if (i + k) % 3 == 0:\n            out.append(s[-1 - i])\n        elif c in s[i + 1:]:\n            out.insert(0, c.upper())\n        else:\n            out.append(c)\n    return ''.join(out)",
+    "input": "'abacaba', 2",
+    "output": "'AAbcaba'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_bc3a518cb55a5eee",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    a = nums[:]\n    for i in range(len(a) - 1, 0, -1):\n        if a[i] % k > a[i - 1] % k:\n            a[i], a[i - 1] = a[i - 1], a[i]\n        a[i] = (a[i] * 2 + a[i - 1]) % 9\n    return a[::-1][1:]",
+    "input": "[4, 1, 6, 2, 5], 3",
+    "output": "[5, 4, 1, 2]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_d4465567eccf579b",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    a = nums[::-1]\n    for i in range(len(a)):\n        if i % 2 == 0:\n            a[i] = (a[i] + k) % 7\n        else:\n            a[i] = (a[i] * 2 - k) % 7\n        if a[i] == 0:\n            a[i] = 9\n    return a[1:] + a[:1]",
+    "input": "[3, 6, 1, 4, 2], 3",
+    "output": "[5, 4, 2, 6, 5]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "abd_d4465567eccf579b",
+    "type": "abduction",
+    "code": "def f(nums, k):\n    a = nums[::-1]\n    for i in range(len(a)):\n        if i % 2 == 0:\n            a[i] = (a[i] + k) % 7\n        else:\n            a[i] = (a[i] * 2 - k) % 7\n        if a[i] == 0:\n            a[i] = 9\n    return a[1:] + a[:1]",
+    "input": "[3, 6, 1, 4, 2], 3",
+    "output": "[5, 4, 2, 6, 5]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_3255366e5e649855",
+    "type": "deduction",
+    "code": "def f(s, n):\n    a = list(s)\n    for i in range(n):\n        if i % 2 == 0:\n            a = a[1:] + a[:1]\n        else:\n            a = a[::-1]\n        for j in range(len(a)):\n            if (ord(a[j]) + j) % 3 == 0:\n                a[j] = chr((ord(a[j]) - 97 + 1) % 26 + 97)\n    return \"\".join(a)",
+    "input": "\"python\", 3",
+    "output": "'prhvaq'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "abd_3255366e5e649855",
+    "type": "abduction",
+    "code": "def f(s, n):\n    a = list(s)\n    for i in range(n):\n        if i % 2 == 0:\n            a = a[1:] + a[:1]\n        else:\n            a = a[::-1]\n        for j in range(len(a)):\n            if (ord(a[j]) + j) % 3 == 0:\n                a[j] = chr((ord(a[j]) - 97 + 1) % 26 + 97)\n    return \"\".join(a)",
+    "input": "\"python\", 3",
+    "output": "'prhvaq'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_09e628bc49932b9c",
+    "type": "deduction",
+    "code": "def f(nums, k):\n    a = nums[:]\n    for step in range(k):\n        a = a[1:] + a[:1]\n        for i in range(len(a)):\n            if (a[i] + step) % 2 == 0:\n                a[i] = (a[i] * 3 + i) % 10\n            else:\n                a[i] = (a[i] - i) % 7\n    return a",
+    "input": "[3, 8, 5, 2, 9], 3",
+    "output": "[0, 3, 1, 3, 6]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_8e28340cbb4ec69e",
+    "type": "deduction",
+    "code": "def f(a, k):\n    out = []\n    for i in range(len(a) - 1, -1, -1):\n        v = a[i] + (a[(i + k) % len(a)] if i % 2 == 0 else a[i // 2])\n        if v % 3 == 0:\n            out.insert(0, v // 3)\n        elif (v >> 1) % 2 == 1:\n            out.append(v - k)\n        else:\n            out.append(a[:i + 1][-1] * 2 - v)\n    return out",
+    "input": "[4, 7, 2, 9, 5], 2",
+    "output": "[2, 4, 2, 5, 9]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_8117146077e4a255",
+    "type": "deduction",
+    "code": "def f(a, k):\n    a = a[:]\n    for i in range(len(a)):\n        if i % 2 == 0:\n            a[i] = (a[i] * k + i) % 9 + 1\n        else:\n            a[i] = (a[i] - k + i) % 7\n        if a[i] % 2 == 0:\n            a = a[:i] + a[i + 1:] + [a[i]]\n    return a",
+    "input": "[4, 2, 7, 5, 3], 2",
+    "output": "[9, 1, 5, 8, 4]",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_ec1fe8e9714c5913",
+    "type": "deduction",
+    "code": "def f(s, a):\n    r = s[::-1]\n    out = []\n    for i in range(len(a)):\n        c = r[(a[i] + i) % len(r)]\n        if a[i] % 2 == 0:\n            out.append(chr(ord(c) - 1))\n        else:\n            out.insert(0, c.upper())\n    return ''.join(out)",
+    "input": "'python', [2, 0, 3, 1, 4]",
+    "output": "'YPgng'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "abd_ec1fe8e9714c5913",
+    "type": "abduction",
+    "code": "def f(s, a):\n    r = s[::-1]\n    out = []\n    for i in range(len(a)):\n        c = r[(a[i] + i) % len(r)]\n        if a[i] % 2 == 0:\n            out.append(chr(ord(c) - 1))\n        else:\n            out.insert(0, c.upper())\n    return ''.join(out)",
+    "input": "'python', [2, 0, 3, 1, 4]",
+    "output": "'YPgng'",
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "ded_26e375a5653ff973",
+    "type": "deduction",
+    "code": "def f(s, k):\n    t = list(s)\n    for i in range(len(t) - 1, -1, -1):\n        if i % 2 == 0:\n            t[i] = chr((ord(t[i]) - 97 + k + i) % 26 + 97)\n        else:\n            t[i] = t[(i + k) % len(t)]\n    return ''.join(t)",
+    "input": "\"python\", 3",
+    "output": "'svypvt'",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_5ac3ee42786ab570",
+    "type": "deduction",
+    "code": "def f(s, k):\n    out = []\n    for i, c in enumerate(s):\n        if (i + k) % 3 == 0:\n            out.append(s[-(i % len(s) + 1)])\n        else:\n            out.append(chr((ord(c) - 97 + (k - i) % 5) % 26 + 97))\n    return ''.join(out)[::-1 if k % 2 else 1]",
+    "input": "'banana', 2",
+    "output": "'dnneac'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "abd_2286343c64e1a37f",
+    "type": "abduction",
+    "code": "def f(s, k):\n    t = list(s)\n    for i in range(len(t) - 1, 0, -1):\n        if (ord(t[i]) - ord(t[i - 1])) % 3 == k % 3:\n            t[i], t[i - 1] = t[i - 1], t[i]\n            t[i] = chr((ord(t[i]) + 1) % 26 + 97) if ord(t[i]) < 122 else 'a'\n    return ''.join(t)",
+    "input": "'cabdf', 1",
+    "output": "'cbudf'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_c7ab3bda7250ada6",
+    "type": "deduction",
+    "code": "def f(s, n):\n    t = list(s)\n    for i in range(len(t) - 1, -1, -1):\n        if (i + n) % 3 == 0:\n            t[i] = chr((ord(t[i]) - 96 + i) % 26 + 97)\n        else:\n            t[i], t[(i + n) % len(t)] = t[(i + n) % len(t)], t[i]\n    return \"\".join(t[::2]) + t[-1] * (n % 3)",
+    "input": "\"pythonx\", 4",
+    "output": "'ywxhh'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_dead4f265d1eceb9",
+    "type": "deduction",
+    "code": "def f(a, k):\n    a = a[:]\n    for i in range(len(a)):\n        a[i] = (a[i] + k * (i % 2)) % 7\n        j = (i + 1) % len(a)\n        if a[i] < a[j]:\n            a[i], a[j] = a[j], a[i]\n    return a",
+    "input": "[2, 5, 1, 6, 3], 2",
+    "output": "[3, 4, 6, 3, 5]",
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "ded_23bd20c5b8d1aae1",
+    "type": "deduction",
+    "code": "def f(s, k):\n    out = \"\"\n    for i in range(len(s)):\n        c = s[i]\n        if (i + k) % 3 == 0:\n            out += chr((ord(c) - 97 + i * 2) % 26 + 97)\n        elif c in \"aeiou\":\n            out = out[:-1] + c.upper() if out else c.upper()\n        else:\n            out += s[-1 - i]\n    return out[::-1] if k % 2 else out",
+    "input": "\"banana\", 4",
+    "output": "'AAak'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_fdd82aa7eda87d66",
+    "type": "deduction",
+    "code": "def f(s, k):\n    t = s[1::2] + s[::2]\n    out = []\n    for i, ch in enumerate(t):\n        if (ord(ch) + i) % k == 0:\n            out.insert(0, ch)\n        else:\n            out.append(chr((ord(ch) - 97 + i) % 26 + 97))\n    return ''.join(out)",
+    "input": "'abcdefg', 3",
+    "output": "'behdgjm'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "abd_fdd82aa7eda87d66",
+    "type": "abduction",
+    "code": "def f(s, k):\n    t = s[1::2] + s[::2]\n    out = []\n    for i, ch in enumerate(t):\n        if (ord(ch) + i) % k == 0:\n            out.insert(0, ch)\n        else:\n            out.append(chr((ord(ch) - 97 + i) % 26 + 97))\n    return ''.join(out)",
+    "input": "'abcdefg', 3",
+    "output": "'behdgjm'",
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "syn_943b0d90d7b59fc5",
+    "type": "synthesis",
+    "prompt": "Write a function `longest_k_alternating_subarray(nums: list[int], k: int) -> int` that returns the length of the longest contiguous subarray in which the number of indices `i` (within the subarray) with `nums[i] != nums[i-1]` is at most `k`; return `0` for an empty list or `k < 0`.",
+    "test": "assert longest_k_alternating_subarray([], 3) == 0\nassert longest_k_alternating_subarray([5], 0) == 1\nassert longest_k_alternating_subarray([1, 1, 1, 1], 0) == 4\nassert longest_k_alternating_subarray([1, 2, 1, 2, 1, 2], 2) == 3\nassert longest_k_alternating_subarray([1, 2, 2, 1, 1, 2, 2, 1], 1) == 4\nassert longest_k_alternating_subarray([1, 2, 3, 4, 5], 10) == 5",
+    "test_list": [
+      "assert longest_k_alternating_subarray([], 3) == 0",
+      "assert longest_k_alternating_subarray([5], 0) == 1",
+      "assert longest_k_alternating_subarray([1, 1, 1, 1], 0) == 4",
+      "assert longest_k_alternating_subarray([1, 2, 1, 2, 1, 2], 2) == 3",
+      "assert longest_k_alternating_subarray([1, 2, 2, 1, 1, 2, 2, 1], 1) == 4",
+      "assert longest_k_alternating_subarray([1, 2, 3, 4, 5], 10) == 5"
+    ],
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "syn_6017f047efebc9f4",
+    "type": "synthesis",
+    "prompt": "Write a function `longest_balanced_substring(s: str) -> int` that returns the length of the longest contiguous substring of `s` that is a correct balanced parentheses sequence using only `'('` and `')'`, where any other character breaks a substring.",
+    "test": "assert longest_balanced_substring(\"\") == 0\nassert longest_balanced_substring(\"()\") == 2\nassert longest_balanced_substring(\"(()\") == 2\nassert longest_balanced_substring(\")()())\") == 4\nassert longest_balanced_substring(\"((()))\") == 6\nassert longest_balanced_substring(\"(()())\") == 6",
+    "test_list": [
+      "assert longest_balanced_substring(\"\") == 0",
+      "assert longest_balanced_substring(\"()\") == 2",
+      "assert longest_balanced_substring(\"(()\") == 2",
+      "assert longest_balanced_substring(\")()())\") == 4",
+      "assert longest_balanced_substring(\"((()))\") == 6",
+      "assert longest_balanced_substring(\"(()())\") == 6"
+    ],
+    "n_pass": 2,
+    "k": 4
+  },
+  {
+    "id": "syn_412c04489e8e7355",
+    "type": "synthesis",
+    "prompt": "Write a function `decode_string(s: str) -> str` that decodes a string where a pattern `k[encoded]` means the decoded `encoded` repeated `k` times (k is a non-negative integer, possibly multi-digit), with arbitrarily nested brackets. Plain characters are copied as-is, empty brackets produce an empty string, and the input is guaranteed to be well-formed.",
+    "test": "assert decode_string(\"3[a]2[bc]\") == 'aaabcbc'\nassert decode_string(\"3[a2[c]]\") == 'accaccacc'\nassert decode_string(\"2[abc]3[cd]ef\") == 'abcabccdcdcdef'\nassert decode_string(\"10[a]\") == 'aaaaaaaaaa'\nassert decode_string(\"abc\") == 'abc'\nassert decode_string(\"2[]3[a]\") == 'aaa'",
+    "test_list": [
+      "assert decode_string(\"3[a]2[bc]\") == 'aaabcbc'",
+      "assert decode_string(\"3[a2[c]]\") == 'accaccacc'",
+      "assert decode_string(\"2[abc]3[cd]ef\") == 'abcabccdcdcdef'",
+      "assert decode_string(\"10[a]\") == 'aaaaaaaaaa'",
+      "assert decode_string(\"abc\") == 'abc'",
+      "assert decode_string(\"2[]3[a]\") == 'aaa'"
+    ],
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "syn_270f8193d9a2388c",
+    "type": "synthesis",
+    "prompt": "Write a function `min_insertions_to_palindrome(s: str) -> int` that returns the minimum number of single-character insertions needed to make string `s` a palindrome.",
+    "test": "assert min_insertions_to_palindrome(\"\") == 0\nassert min_insertions_to_palindrome(\"a\") == 0\nassert min_insertions_to_palindrome(\"aa\") == 0\nassert min_insertions_to_palindrome(\"ab\") == 1\nassert min_insertions_to_palindrome(\"racecar\") == 0\nassert min_insertions_to_palindrome(\"abca\") == 1",
+    "test_list": [
+      "assert min_insertions_to_palindrome(\"\") == 0",
+      "assert min_insertions_to_palindrome(\"a\") == 0",
+      "assert min_insertions_to_palindrome(\"aa\") == 0",
+      "assert min_insertions_to_palindrome(\"ab\") == 1",
+      "assert min_insertions_to_palindrome(\"racecar\") == 0",
+      "assert min_insertions_to_palindrome(\"abca\") == 1"
+    ],
+    "n_pass": 3,
+    "k": 4
+  },
+  {
+    "id": "syn_dcac4519bc1a268a",
+    "type": "synthesis",
+    "prompt": "Write a function `count_distinct_palindromic_substrings(s: str) -> int` that returns the number of distinct palindromic substrings of `s`, where distinctness is by string value rather than by position.",
+    "test": "assert count_distinct_palindromic_substrings(\"\") == 0\nassert count_distinct_palindromic_substrings(\"a\") == 1\nassert count_distinct_palindromic_substrings(\"ab\") == 2\nassert count_distinct_palindromic_substrings(\"aa\") == 2\nassert count_distinct_palindromic_substrings(\"aaa\") == 3\nassert count_distinct_palindromic_substrings(\"abba\") == 4",
+    "test_list": [
+      "assert count_distinct_palindromic_substrings(\"\") == 0",
+      "assert count_distinct_palindromic_substrings(\"a\") == 1",
+      "assert count_distinct_palindromic_substrings(\"ab\") == 2",
+      "assert count_distinct_palindromic_substrings(\"aa\") == 2",
+      "assert count_distinct_palindromic_substrings(\"aaa\") == 3",
+      "assert count_distinct_palindromic_substrings(\"abba\") == 4"
+    ],
+    "n_pass": 1,
+    "k": 4
+  },
+  {
+    "id": "ded_90816b290dd4899b",
+    "type": "deduction",
+    "code": "def f(s, k):\n    t = list(s)\n    for i in range(len(t)):\n        if (ord(t[i]) + i * k) % 4 == 0:\n            t[i] = chr((ord(t[i]) - 97 + k) % 26 + 97)\n        elif i % 2 == 1:\n            t[i] = t[i].upper()\n        t = t[1:] + t[:1]\n    return ''.join(t)[::-1]",
+    "input": "'python', 2",
+    "output": "'nOhpyt'",
+    "n_pass": 1,
+    "k": 8,
+    "probe_rescued": true
+  }
+]

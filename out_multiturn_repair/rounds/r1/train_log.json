@@ -1,0 +1,40 @@
+{
+  "round": 1,
+  "harvest": {
+    "n_candidates": 240,
+    "turn1_passed": 135,
+    "turn1_failed": 105,
+    "turn1_fail_stages": {
+      "re": 5,
+      "truncated": 72,
+      "wa": 27,
+      "tle": 1
+    },
+    "repaired_turn2": 35,
+    "repaired_turn3": 14,
+    "n_verified_pairs": 49,
+    "by_family_pairs": {
+      "taco_func": 7,
+      "lc_class": 18,
+      "taco_stdin": 24
+    },
+    "elapsed_sec": 11292.3,
+    "mean_chosen_tokens": 450.3,
+    "mean_rejected_tokens": 842.6,
+    "mean_chosen_minus_rejected_tokens": -392.3,
+    "rejected_non_truncated_share": 0.327
+  },
+  "rpo": {
+    "n_fresh_pairs": 49,
+    "n_replay_pairs": 0,
+    "n_total_pairs": 49,
+    "epochs": 2,
+    "base_lr": 1.5e-05,
+    "rpo_alpha": 0.35,
+    "dpo_beta": 0.1,
+    "mean_loss": 0.5653,
+    "final_window_margin": 2.2997,
+    "final_window_nll": 0.4911,
+    "elapsed_sec": 1988.5
+  }
+}
